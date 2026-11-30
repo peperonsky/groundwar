@@ -15,7 +15,7 @@
 /places/surat-bombay-state /places/surat-gujarat 301
 /places/szekesfehervar-austria-hungary /places/szekesfehervar-hungary 301
 /places/tripoli-italian-libya /places/tripoli-libya 301
-/places/tucson-arizona /places/tucson-united-states 301
+/places/tucson-united-states /places/tucson-arizona 301
 /places/yangon-british-rule-in-myanmar /places/yangon-myanmar 301
 /places/aalsmeer-netherlands /?lat=52.2639&lon=4.7625&label=Aalsmeer%2C%20Netherlands&r=25 302
 /places/achern-germany /?lat=48.6314&lon=8.0739&label=Achern%2C%20Germany&r=25 302
@@ -50,6 +50,7 @@
 /places/bossolasco-italy /?lat=44.5333&lon=8.05&label=Bossolasco%2C%20Italy&r=25 302
 /places/bretteville-sur-laize-france /?lat=49.045&lon=-0.325&label=Bretteville-sur-Laize%2C%20France&r=25 302
 /places/bruay-la-buissiere-france /?lat=50.4811&lon=2.5478&label=Bruay-la-Buissi%C3%A8re%2C%20France&r=25 302
+/places/bruchsal-germany /?lat=49.1333&lon=8.6&label=Bruchsal%2C%20Germany&r=25 302
 /places/brunoy-france /?lat=48.6981&lon=2.5033&label=Brunoy%2C%20France&r=25 302
 /places/bucha-ukraine /?lat=50.5486&lon=30.2208&label=Bucha%2C%20Ukraine&r=25 302
 /places/busalla-italy /?lat=44.571&lon=8.9453&label=Busalla%2C%20Italy&r=25 302
@@ -61,9 +62,11 @@
 /places/capernaum-israel /?lat=32.8811&lon=35.575&label=Capernaum%2C%20Israel&r=25 302
 /places/carignan-france /?lat=49.6325&lon=5.1681&label=Carignan%2C%20France&r=25 302
 /places/casarile-italy /?lat=45.3167&lon=9.1&label=Casarile%2C%20Italy&r=25 302
+/places/castel-gandolfo-italy /?lat=41.7469&lon=12.6519&label=Castel%20Gandolfo%2C%20Italy&r=25 302
 /places/castel-san-giovanni-italy /?lat=45.0591&lon=9.4342&label=Castel%20San%20Giovanni%2C%20Italy&r=25 302
 /places/castelspina-italy /?lat=44.8072&lon=8.5842&label=Castelspina%2C%20Italy&r=25 302
 /places/cella-dati-italy /?lat=45.1&lon=10.2167&label=Cella%20Dati%2C%20Italy&r=25 302
+/places/ceret-france /?lat=42.4881&lon=2.7514&label=C%C3%A9ret%2C%20France&r=25 302
 /places/cervinara-italy /?lat=41.0214&lon=14.6153&label=Cervinara%2C%20Italy&r=25 302
 /places/chiclana-de-la-frontera-spain /?lat=36.4167&lon=-6.15&label=Chiclana%20de%20la%20Frontera%2C%20Spain&r=25 302
 /places/ciudad-nezahualcoyotl-state-of-mexico /?lat=19.4006&lon=-99.0148&label=Ciudad%20Nezahualc%C3%B3yotl%2C%20State%20of%20Mexico&r=25 302
@@ -72,6 +75,7 @@
 /places/conde-en-brie-france /?lat=49.0042&lon=3.5614&label=Cond%C3%A9-en-Brie%2C%20France&r=25 302
 /places/corana-italy /?lat=45.0667&lon=8.9667&label=Corana%2C%20Italy&r=25 302
 /places/courseulles-sur-mer-france /?lat=49.3328&lon=-0.4578&label=Courseulles-sur-Mer%2C%20France&r=25 302
+/places/deauville-france /?lat=49.3592&lon=0.0744&label=Deauville%2C%20France&r=25 302
 /places/delaware-county-pennsylvania /?lat=39.92&lon=-75.4&label=Delaware%20County%2C%20Pennsylvania&r=25 302
 /places/desvres-france /?lat=50.6678&lon=1.8344&label=Desvres%2C%20France&r=25 302
 /places/doetinchem-netherlands /?lat=51.9667&lon=6.2833&label=Doetinchem%2C%20Netherlands&r=25 302
@@ -83,6 +87,7 @@
 /places/edo-japan /?lat=35.6839&lon=139.7744&label=Edo%2C%20Japan&r=25 302
 /places/elefsina-greece /?lat=38.0414&lon=23.5453&label=Elefsina%2C%20Greece&r=25 302
 /places/erbezzo-italy /?lat=45.6396&lon=11.0006&label=Erbezzo%2C%20Italy&r=25 302
+/places/erd-hungary /?lat=47.3783&lon=18.9219&label=%C3%89rd%2C%20Hungary&r=25 302
 /places/erie-county-new-york /?lat=42.75&lon=-78.78&label=Erie%20County%2C%20New%20York&r=25 302
 /places/esperia-italy /?lat=41.3833&lon=13.6833&label=Esperia%2C%20Italy&r=25 302
 /places/eupen-belgium /?lat=50.6333&lon=6.0333&label=Eupen%2C%20Belgium&r=25 302
@@ -92,6 +97,9 @@
 /places/filottrano-italy /?lat=43.4344&lon=13.3503&label=Filottrano%2C%20Italy&r=25 302
 /places/finale-emilia-italy /?lat=44.8319&lon=11.2957&label=Finale%20Emilia%2C%20Italy&r=25 302
 /places/floridia-italy /?lat=37.0833&lon=15.15&label=Floridia%2C%20Italy&r=25 302
+/places/funabashi-japan /?lat=35.6946&lon=139.9826&label=Funabashi%2C%20Japan&r=25 302
+/places/gandesa-spain /?lat=41.0521&lon=0.4389&label=Gandesa%2C%20Spain&r=25 302
+/places/genk-belgium /?lat=50.9662&lon=5.5021&label=Genk%2C%20Belgium&r=25 302
 /places/getaria-spain /?lat=43.3045&lon=-2.2037&label=Getaria%2C%20Spain&r=25 302
 /places/gonzaga-italy /?lat=44.95&lon=10.8167&label=Gonzaga%2C%20Italy&r=25 302
 /places/gorgonzola-italy /?lat=45.5333&lon=9.4&label=Gorgonzola%2C%20Italy&r=25 302
@@ -132,6 +140,7 @@
 /places/musashino-japan /?lat=35.7177&lon=139.5661&label=Musashino%2C%20Japan&r=25 302
 /places/naucalpan-state-of-mexico /?lat=19.47&lon=-99.29&label=Naucalpan%2C%20State%20of%20Mexico&r=25 302
 /places/newton-massachusetts /?lat=42.3369&lon=-71.2097&label=Newton%2C%20Massachusetts&r=25 302
+/places/niagara-falls-new-york /?lat=43.0939&lon=-79.0169&label=Niagara%20Falls%2C%20New%20York&r=25 302
 /places/norfolk-county-massachusetts /?lat=42.1992&lon=-71.1544&label=Norfolk%20County%2C%20Massachusetts&r=25 302
 /places/novi-ligure-italy /?lat=44.7592&lon=8.7856&label=Novi%20Ligure%2C%20Italy&r=25 302
 /places/okazaki-japan /?lat=34.9547&lon=137.173&label=Okazaki%2C%20Japan&r=25 302
@@ -158,6 +167,7 @@
 /places/saint-jean-pied-de-port-france /?lat=43.1632&lon=-1.2381&label=Saint-Jean-Pied-de-Port%2C%20France&r=25 302
 /places/saint-remy-de-provence-france /?lat=43.7894&lon=4.8317&label=Saint-R%C3%A9my-de-Provence%2C%20France&r=25 302
 /places/sainte-genevieve-des-bois-france /?lat=48.6378&lon=2.3322&label=Sainte-Genevi%C3%A8ve-des-Bois%2C%20France&r=25 302
+/places/salamis-island-greece /?lat=37.9333&lon=23.5&label=Salamis%20Island%2C%20Greece&r=25 302
 /places/sandy-springs-georgia /?lat=33.9375&lon=-84.3686&label=Sandy%20Springs%2C%20Georgia&r=25 302
 /places/sant-agata-bolognese-italy /?lat=44.6667&lon=11.1333&label=Sant&#39;Agata%20Bolognese%2C%20Italy&r=25 302
 /places/sant-agata-de-goti-italy /?lat=41.0893&lon=14.4974&label=Sant&#39;Agata%20de&#39;%20Goti%2C%20Italy&r=25 302
@@ -181,6 +191,7 @@
 /places/verviers-belgium /?lat=50.5833&lon=5.85&label=Verviers%2C%20Belgium&r=25 302
 /places/vicolungo-italy /?lat=45.4833&lon=8.4667&label=Vicolungo%2C%20Italy&r=25 302
 /places/viersen-germany /?lat=51.2556&lon=6.3917&label=Viersen%2C%20Germany&r=25 302
+/places/vignola-italy /?lat=44.4808&lon=11.0022&label=Vignola%2C%20Italy&r=25 302
 /places/viladecans-spain /?lat=41.3158&lon=2.0194&label=Viladecans%2C%20Spain&r=25 302
 /places/villafranca-di-verona-italy /?lat=45.35&lon=10.85&label=Villafranca%20di%20Verona%2C%20Italy&r=25 302
 /places/villers-bocage-france /?lat=49.0789&lon=-0.6564&label=Villers-Bocage%2C%20France&r=25 302

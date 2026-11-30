@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/aalst-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/aberdeen-scotland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/acerra-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -85,6 +85,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://groundwar.app/places/agra-uttar-pradesh</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/ahmedabad-gujarat</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://groundwar.app/places/ajaccio-france</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -104,19 +116,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/albert-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/alcaniz-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/aleppo-syria</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -134,7 +146,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/alexandria-egypt</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -158,7 +170,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/almodovar-del-rio-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -170,7 +182,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/amman-jordan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -188,25 +200,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ancona-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/andernach-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/angers-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/anghiari-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -224,7 +236,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ankara-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -254,7 +266,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/aquileia-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -278,7 +290,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/argenteuil-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -290,7 +302,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/arlon-belgium</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -308,7 +320,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/arnhem-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -320,7 +332,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/arras-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -374,7 +386,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/athens-greece</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -404,7 +416,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/aulnay-sous-bois-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -416,7 +428,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/auschwitz-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -434,19 +446,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/avellino-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/aversa-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/avignon-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/avranches-france</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -464,7 +482,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bad-homburg-vor-der-hohe-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -476,13 +494,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/baden-austria</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/baghdad-iraq</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -506,7 +524,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/baku-azerbaijan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -518,25 +536,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/balashikha-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/balkh-afghanistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/balmaseda-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/baltimore-maryland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -566,7 +584,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bapaume-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -578,13 +596,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/barcelona-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/barfleur-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -596,13 +614,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bascara-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/basel-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -644,13 +662,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bautzen-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bayeux-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -662,7 +680,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/beaucaire-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -680,7 +698,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/beaune-la-rolande-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -692,19 +710,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/beijing-people-s-republic-of-china</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/beirut-lebanon</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/beit-she-an-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -722,7 +740,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/belgrade-serbia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/ben-tre-vietnam</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -758,13 +782,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/berlin-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bern-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -782,7 +806,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/beverly-hills-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -794,19 +818,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/beziers-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bharatpur-rajasthan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bien-hoa-vietnam</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -824,13 +848,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bilbao-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/birmingham-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -866,13 +890,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bocholt-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bogota-colombia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -884,19 +908,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bologna-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bolton-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bonn-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -920,7 +944,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/boston-massachusetts</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -950,7 +974,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/bratislava-slovakia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -992,7 +1016,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/brielle-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1016,7 +1040,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/brovary-ukraine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1027,50 +1051,44 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/bruchsal-germany</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://groundwar.app/places/brunete-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/brussels-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/bucharest-romania</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/budapest-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/buenos-aires-argentina</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/buffalo-new-york</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/burbank-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1118,13 +1136,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cadiz-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/caen-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1142,7 +1160,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cairo-egypt</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1178,13 +1196,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/canakkale-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/canterbury-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1196,7 +1214,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/capistrello-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1214,13 +1232,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cardiff-wales</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/carentan-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1262,7 +1280,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/casablanca-morocco</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1279,12 +1297,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/castel-gandolfo-italy</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://groundwar.app/places/castelnaudary-france</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1292,12 +1304,6 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/centuripe-italy</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://groundwar.app/places/ceret-france</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1334,7 +1340,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/chaeronea-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1346,13 +1352,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/champigny-sur-marne-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/chandannagar-west-bengal</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1370,13 +1376,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/chantonnay-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/charleston-south-carolina</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1394,7 +1400,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/chartres-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1418,7 +1424,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/chester-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1478,7 +1484,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cirencester-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1532,13 +1538,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/collioure-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/colmar-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1574,7 +1580,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/compton-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1598,19 +1604,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/copenhagen-denmark</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/coquitlam-british-columbia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/cordoba-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1622,13 +1628,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/corinth-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/cork-ireland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1694,7 +1700,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cumae-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1706,7 +1712,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/cusco-peru</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1718,7 +1724,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/dachau-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1748,7 +1754,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/damascus-syria</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1777,12 +1783,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/deauville-france</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://groundwar.app/places/dego-italy</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1796,13 +1796,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/delhi-national-capital-territory-of-delhi</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/den-helder-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1820,7 +1820,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/desio-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1844,13 +1844,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/dieppe-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/diest-belgium</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1874,7 +1874,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/diriyah-saudi-arabia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1916,31 +1916,31 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/douai-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/douma-syria</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/dover-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/dresden-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/dreux-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1970,7 +1970,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/dumbarton-scotland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1982,7 +1982,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/durango-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2012,7 +2012,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ecser-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2042,7 +2042,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/eger-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2083,20 +2083,20 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/erd-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://groundwar.app/places/eretria-greece</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/eretria-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://groundwar.app/places/erzurum-turkey</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/esch-sur-alzette-luxembourg</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2108,7 +2108,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/esztergom-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2132,31 +2132,31 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/evry-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/exeter-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/faenza-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/fairfax-virginia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/falaise-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2168,7 +2168,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fallujah-iraq</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2186,7 +2186,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/feldkirch-austria</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2204,13 +2204,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fez-morocco</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/figueres-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2222,13 +2222,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/flirey-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/florence-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2246,7 +2246,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fontainebleau-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2258,7 +2258,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fort-de-france-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2288,7 +2288,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fougeres-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2301,6 +2301,12 @@
   <url>
     <loc>https://groundwar.app/places/franklin-tennessee</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/frascati-italy</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2318,13 +2324,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/fucecchio-italy</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://groundwar.app/places/funabashi-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2359,12 +2359,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/gandesa-spain</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://groundwar.app/places/ganja-azerbaijan</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -2378,7 +2372,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/garni-armenia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2396,13 +2390,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/gdansk-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/gdynia-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2426,13 +2420,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/geneva-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://groundwar.app/places/genk-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2450,7 +2438,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/getafe-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2462,13 +2450,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ghaziabad-uttar-pradesh</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/ghent-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2480,13 +2468,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/gifu-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/girona-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2510,7 +2498,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/gloucester-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2528,7 +2516,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/goes-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2558,7 +2546,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/gothenburg-sweden</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2570,7 +2558,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/goyang-south-korea</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2583,6 +2571,12 @@
   <url>
     <loc>https://groundwar.app/places/granollers-spain</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/granville-france</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2618,13 +2612,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/groningen-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/grozny-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2654,13 +2648,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/guernica-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/guidonia-montecelio-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2672,7 +2666,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/gyor-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2684,7 +2678,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/hadera-israel</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2726,7 +2720,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/hanau-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2756,25 +2750,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/hasselt-belgium</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/hastings-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/havana-cuba</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/havrincourt-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2786,31 +2780,31 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/hebuterne-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/heerlen-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/heidelberg-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/heilbronn-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/hel-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2846,7 +2840,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ho-chi-minh-city-vietnam</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2858,7 +2852,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/homs-syria</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2882,7 +2876,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/honolulu-hawaii</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2894,13 +2888,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/huddersfield-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/hue-vietnam</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2936,25 +2930,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/independence-missouri</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/inglewood-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/inverness-scotland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/irpin-ukraine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2984,7 +2978,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/istanbul-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2996,7 +2990,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/izmir-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3032,7 +3026,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/jenin-palestine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3044,19 +3038,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/jericho-palestine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/jerusalem-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/jesi-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3080,7 +3074,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/johannesburg-south-africa</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3098,7 +3092,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/jurmala-latvia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3134,7 +3128,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kalamata-greece</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3146,7 +3140,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kamakura-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3170,7 +3164,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kansas-city-missouri</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3188,7 +3182,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kars-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3200,7 +3194,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kathmandu-nepal</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3224,25 +3218,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kawagoe-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/kharkiv-ukraine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/khartoum-sudan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/khimki-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3260,13 +3254,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/khujand-tajikistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/kidal-mali</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3278,7 +3272,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kingisepp-russia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3302,13 +3296,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kiryat-shmona-israel</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/kiyosu-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3338,19 +3332,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kolkata-west-bengal</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/komarom-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/konigsberg</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3428,13 +3422,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/kyiv-ukraine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/la-caine-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3494,7 +3488,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lahore-pakistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3506,7 +3500,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/landau-in-der-pfalz-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3518,7 +3512,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/landriano-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3542,7 +3536,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/las-vegas-nevada</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3554,7 +3548,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/laval-quebec</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3572,7 +3566,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/le-havre-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3590,7 +3584,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/leeds-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3608,49 +3602,49 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/leiden-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/leipzig-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lens-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/leucate-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/leuven-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lewes-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lexington-massachusetts</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lichfield-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3662,13 +3656,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lidice-czech-republic</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/liege-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3686,7 +3680,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lima-peru</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3716,19 +3710,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lisburn-northern-ireland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/liverpool-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lleida-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3746,7 +3740,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/london-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3764,7 +3758,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/los-angeles-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3794,13 +3788,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lucena-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/lund-sweden</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3818,7 +3812,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lutzen-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3830,7 +3824,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lviv-ukraine</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3854,13 +3848,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/lyubertsy-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/maastricht-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3872,19 +3866,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/madrid-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/maella-spain</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/magenta-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/maidstone-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3896,13 +3896,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/mainz-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/majadahonda-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3932,25 +3932,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/malmo-sweden</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/manassas-virginia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/manchester-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/manila-philippines</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4028,7 +4028,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/mazar-i-sharif-afghanistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4040,37 +4040,37 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/mecca-saudi-arabia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mechelen-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/medemblik-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/medina-saudi-arabia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/meissen-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/melbourne-victoria</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4106,25 +4106,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/metz-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mexico-city-mexico</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/middelburg-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/milan-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4142,7 +4142,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/milwaukee-wisconsin</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4154,13 +4154,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/minneapolis-minnesota</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mirandola-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4184,19 +4184,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/modena-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mogadishu-somalia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mollerussa-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4208,7 +4208,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/monaco-monaco</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4220,7 +4220,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/monfalcone-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4256,7 +4256,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/montese-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4280,13 +4280,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/montreal-quebec</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/morlaix-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4298,19 +4298,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/moscow-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mostaganem-algeria</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/mostoles-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4322,7 +4322,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/mozhaysk-russia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4346,7 +4346,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/munich-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4358,7 +4358,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/muret-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4382,7 +4382,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/mytishchi-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4394,7 +4394,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/naarden-netherlands</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4424,7 +4424,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nairobi-kenya</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4460,37 +4460,37 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nanjing-people-s-republic-of-china</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/nantes-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/naples-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/nara-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/narbonne-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/narva-estonia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4507,6 +4507,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://groundwar.app/places/nassau-the-bahamas</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://groundwar.app/places/nauen-germany</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -4514,7 +4520,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nazareth-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4532,7 +4538,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/netanya-israel</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4550,19 +4556,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/new-orleans-louisiana</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/new-york-city-new-york</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/newark-new-jersey</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4580,25 +4586,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/newry-northern-ireland</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://groundwar.app/places/niagara-falls-new-york</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/nicaea-turkey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/nice-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4616,7 +4616,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nijmegen-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4628,19 +4628,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nocera-inferiore-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/noida-uttar-pradesh</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/nola-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4664,7 +4664,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/norwalk-connecticut</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4676,7 +4676,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/novi-sad-serbia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4688,13 +4688,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/nyon-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/oakland-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4712,7 +4712,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/odawara-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4724,7 +4724,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/odintsovo-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4743,6 +4743,12 @@
   <url>
     <loc>https://groundwar.app/places/offenburg-germany</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/ogdensburg-new-york</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4778,7 +4784,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/orly-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4802,7 +4808,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/osimo-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4820,7 +4826,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ostia-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4844,19 +4850,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/oudenaarde-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/oviedo-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/owicz-poland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4874,7 +4880,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pale-bosnia-and-herzegovina</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4892,13 +4898,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/palma-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/palmanova-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4922,7 +4928,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pancevo-serbia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4940,7 +4946,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/paris-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4970,25 +4976,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/peekskill-new-york</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/pensacola-florida</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/peronne-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/perpignan-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5006,7 +5012,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/peshawar-pakistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5018,13 +5024,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/philadelphia-pennsylvania</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/philippsburg-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5048,7 +5054,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pirna-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5072,7 +5078,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/plymouth-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5090,13 +5096,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pomezia-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/pompeii-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5114,7 +5120,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pontoise-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5138,7 +5144,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/portland-oregon</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5150,31 +5156,31 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/portsmouth-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/positano-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/potsdam-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/poznan-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/prague-czech-republic</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5186,13 +5192,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/preston-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/preveza-greece</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5204,7 +5210,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/princeton-new-jersey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5222,7 +5228,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pszczyna-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5234,13 +5240,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/pune-maharashtra</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/pylos-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5258,19 +5264,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/quebec-city-quebec</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/queens-new-york</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/quetta-pakistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5282,7 +5288,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/quilmes-argentina</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5294,7 +5300,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ra-anana-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5306,13 +5312,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/rafah-palestine</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rakvere-estonia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5324,7 +5330,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/ramallah-palestine</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5342,7 +5348,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/rastatt-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5360,7 +5366,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/reading-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5384,13 +5390,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/reims-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/remagen-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5402,19 +5408,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/reus-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/reykjavik-iceland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rheinberg-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5426,7 +5432,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/rho-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5444,7 +5450,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/riga-latvia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5456,13 +5462,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/rio-de-janeiro-brazil</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rishon-lezion-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5474,13 +5480,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/rockville-maryland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rome-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5492,19 +5498,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/roses-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rotterdam-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/rouen-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5528,25 +5534,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sabadell-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/sacramento-california</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/safed-israel</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/sagunto-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5564,13 +5570,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/saint-lo-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/saint-malo-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5594,7 +5600,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/saint-petersburg-russia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5612,7 +5618,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/saitama-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5629,26 +5635,20 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/salamis-island-greece</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://groundwar.app/places/sale-morocco</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/salem-massachusetts</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/salerno-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5672,13 +5672,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/san-francisco-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/san-gabriel-california</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5696,7 +5696,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/san-sebastian-de-los-reyes-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5708,13 +5708,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sanaa-yemen</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/sant-llorenc-de-la-muga-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5726,7 +5726,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/santa-fe-new-mexico</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5750,13 +5750,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/santo-domingo-dominican-republic</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/sarajevo-bosnia-and-herzegovina</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5774,7 +5774,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/savannah-georgia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5846,13 +5846,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/selestat-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/seoul-south-korea</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5888,7 +5888,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/shanghai-people-s-republic-of-china</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5918,7 +5918,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sidon-lebanon</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5930,7 +5930,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sillamae-estonia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5960,7 +5960,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sinsheim-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5972,7 +5972,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sint-truiden-belgium</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5984,7 +5984,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sirmium-serbia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6002,7 +6002,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/sluis-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6020,7 +6020,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/soissons-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6050,7 +6050,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/spanish-fort-alabama</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6080,13 +6080,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/st-albans-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/st-louis-missouri</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6098,7 +6098,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/staten-island-new-york</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6110,13 +6110,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/stockerau-austria</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/stockholm-sweden</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6140,7 +6140,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/surat-gujarat</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6164,7 +6164,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/szekesfehervar-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6176,13 +6176,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tabriz-iran</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tallinn-estonia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6195,6 +6195,12 @@
   <url>
     <loc>https://groundwar.app/places/taormina-italy</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://groundwar.app/places/tapa-estonia</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6218,19 +6224,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tarragona-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tartu-estonia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tashkent-uzbekistan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6242,7 +6248,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/taunton-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6254,13 +6260,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tehran-iran</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tel-aviv-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6272,19 +6278,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/the-bronx-new-york</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/the-hague-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/thebes-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6308,13 +6314,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tiberias-israel</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tikrit-iraq</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6350,7 +6356,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tokyo-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6392,7 +6398,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/toronto-ontario</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6410,7 +6416,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tortosa-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6434,7 +6440,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/toulouse-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6476,19 +6482,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/trenton-new-jersey</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/trieste-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tripoli-greece</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6500,7 +6506,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tripoli-libya</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6517,8 +6523,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://groundwar.app/places/tucson-united-states</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://groundwar.app/places/tucson-arizona</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6530,7 +6536,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tulkarm-palestine</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6554,7 +6560,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/turku-finland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6578,13 +6584,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/tychy-poland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/tyre-lebanon</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6608,7 +6614,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/uji-japan</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6620,25 +6626,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/uppsala-sweden</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/utrecht-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/vac-hungary</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/valencia-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6668,7 +6674,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/vancouver-british-columbia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6698,13 +6704,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/vasteras-sweden</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/veii-italy</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6716,7 +6722,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/velletri-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6734,7 +6740,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/verdun-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6746,7 +6752,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/versailles-france</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6764,13 +6770,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/vienna-austria</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://groundwar.app/places/vignola-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6782,13 +6782,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/viljandi-estonia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/villers-bretonneux-france</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6812,7 +6812,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/viterbo-italy</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6872,19 +6872,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/warrington-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/warsaw-poland</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/washington-d-c-district-of-columbia</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6896,25 +6896,25 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/waterloo-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/wavre-belgium</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/weiterstadt-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/wellington-new-zealand</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6932,7 +6932,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/white-plains-new-york</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6944,13 +6944,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/wiesloch-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/wigan-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6968,7 +6968,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/winchester-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6980,7 +6980,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/winterthur-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7010,7 +7010,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/wolverhampton-england</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7040,19 +7040,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/wurzburg-germany</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/xanten-germany</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/xativa-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7082,7 +7082,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/yerevan-armenia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7094,19 +7094,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/yokohama-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/yokosuka-japan</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/york-england</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7136,7 +7136,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/zagreb-croatia</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7154,19 +7154,19 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/zaragoza-spain</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/zarautz-spain</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/zenica-bosnia-and-herzegovina</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7184,13 +7184,13 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/zug-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://groundwar.app/places/zurich-switzerland</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7202,7 +7202,7 @@
   </url>
   <url>
     <loc>https://groundwar.app/places/zutphen-netherlands</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
