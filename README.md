@@ -56,6 +56,8 @@ from Wikipedia. There's no database or backend of its own.
   <town>" pages for search engines), `data/onthisday/`, `sitemap.xml`,
   `_redirects` and the homepage's "Famous battlefields" links; see **Place
   pages**.
+- `scripts/qlever.mjs` — how all four builds wait out QLever's rate limits;
+  see **Where the data comes from**.
 - `.github/workflows/build-tiles.yml` — re-runs all four builds weekly and
   commits the result only if something changed.
 - `wrangler.jsonc`, `.assetsignore`, `_headers` — config for the
@@ -426,6 +428,15 @@ outages where it rate-limits clients to one request per minute; QLever
 keeps the weekly rebuild working through those. QLever's copy can lag
 Wikidata by a week or two, which doesn't matter for history.
 
+QLever has limits of its own: each client gets a budget of query time per
+hour (600 seconds in any 3,600 as of December 2026), and past it a query
+is refused with a message saying when to retry. GitHub's runners share
+their addresses with other people's jobs, so the budget can be gone
+before a build starts: on 7 December 2026 all four builds gave up after
+four minutes of refusals. `scripts/qlever.mjs` now holds the retry rule
+all four use: wait as long as QLever asks (plus a few seconds), or back
+off on its own when it doesn't say, for up to an hour per query.
+
 ### Place search
 
 The search box's suggestions come from `data/places/`, not from a
@@ -522,11 +533,19 @@ today's on the homepage, at the top of the footer, and on `/places/`.
 `_headers` caches those files for a day, not a year like the rest of
 `data/`, since they're fetched without a version hash.
 
-Search engines penalise sites for masses of thin, templated pages, so watch
-Search Console's indexing report after these go live. If many land in
-"Crawled - currently not indexed", raise the thresholds rather than adding
-more. `EXPLAIN="Hastings,Waterloo" node scripts/build-place-pages.mjs` shows
-why a given town did or didn't get a page.
+Search engines penalise sites for masses of thin, templated pages, and
+that's what happened here: by December 2026 Google had crawled most of the
+1,200 and dropped nearly all of them ("Crawled - currently not indexed"),
+and search traffic fell to almost nothing. So only the strongest 150
+(`LISTED_PAGES`) are offered to search engines: every page with a
+hand-written article, then the ones with the most battles and events
+within 25 km. The others carry `<meta name="robots" content="noindex,
+follow">` and are left out of `sitemap.xml`, but stay on the site for
+visitors, in `/places/` and linked from nearby pages. Writing an article
+for a page puts it on the list. Watch Search Console's indexing report
+before raising the number.
+`EXPLAIN="Hastings,Waterloo" node scripts/build-place-pages.mjs` shows why
+a given town did or didn't get a page.
 
 ### Rebuilding
 
@@ -540,8 +559,11 @@ node scripts/build-places.mjs         # place-search list
 node scripts/build-place-pages.mjs    # place pages + sitemap (run last)
 ```
 
-The **Build map data** GitHub Action runs all four every Monday and commits
-only if something actually changed. You can also run it by hand from
+The **Build map data** GitHub Action runs all four every Monday, and again
+on Thursday as a second chance if Monday's couldn't get through to QLever,
+and commits only if something actually changed. Each build step may take
+up to 90 minutes (all of it waiting on QLever, at worst) and is allowed to
+fail on its own, so whatever did succeed still gets committed. You can also run it by hand from
 the Actions tab. It needs Settings → Actions → General → Workflow
 permissions set to "Read and write" so it can push.
 
