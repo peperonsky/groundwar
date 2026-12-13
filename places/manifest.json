@@ -2,43 +2,43 @@
  "pages": {
   "": {
    "id": null,
-   "hash": "f13b684ca9e1681c",
-   "lastmod": "2026-11-30"
+   "hash": "d2b007567146c274",
+   "lastmod": "2026-12-13"
   },
   "aachen-germany": {
    "id": "Q1017",
-   "hash": "a771ed3a12130717",
-   "lastmod": "2026-11-17"
+   "hash": "300a976b77db6148",
+   "lastmod": "2026-12-13"
   },
   "aalst-belgium": {
    "id": "Q13121",
-   "hash": "0c1d460006cebcc2",
-   "lastmod": "2026-11-30"
+   "hash": "539ebee9f4f125ad",
+   "lastmod": "2026-12-13"
   },
   "aarhus-denmark": {
    "id": "Q25319",
-   "hash": "5bb18999daca8946",
-   "lastmod": "2026-11-17"
+   "hash": "972a0f303fe9ef8a",
+   "lastmod": "2026-12-13"
   },
   "abadan-iran": {
    "id": "Q63049",
-   "hash": "26c2c407b30b1c8e",
-   "lastmod": "2026-11-17"
+   "hash": "b410964259cd9b79",
+   "lastmod": "2026-12-13"
   },
   "abbeville-france": {
    "id": "Q28520",
-   "hash": "43264c7babbb740f",
-   "lastmod": "2026-11-17"
+   "hash": "609f3c15994c352a",
+   "lastmod": "2026-12-13"
   },
   "aberdeen-scotland": {
    "id": "Q36405",
-   "hash": "456004a033706e3e",
-   "lastmod": "2026-11-30"
+   "hash": "3b95dfa659e299c4",
+   "lastmod": "2026-12-13"
   },
   "abuja-nigeria": {
    "id": "Q3787",
-   "hash": "720af4b6c265fe6a",
-   "lastmod": "2026-11-17"
+   "hash": "aba02d86f506ce0a",
+   "lastmod": "2026-12-13"
   },
   "acerra-italy": {
    "id": "Q71603",
@@ -52,43 +52,43 @@
   },
   "aden-yemen": {
    "id": "Q131694",
-   "hash": "7a195f0d1c951cbc",
-   "lastmod": "2026-11-17"
+   "hash": "d10aa4cde65c0db0",
+   "lastmod": "2026-12-13"
   },
   "afrin-syria": {
    "id": "Q302268",
-   "hash": "f46b4a4672b0960f",
-   "lastmod": "2026-11-17"
+   "hash": "295a7ac8c48e36f0",
+   "lastmod": "2026-12-13"
   },
   "agnadello-italy": {
    "id": "Q42983",
-   "hash": "22ac1a92aa52d89b",
-   "lastmod": "2026-11-17"
+   "hash": "7ae5135992967401",
+   "lastmod": "2026-12-13"
   },
   "agra-uttar-pradesh": {
    "id": "Q42941",
-   "hash": "2149d93aa1096127",
-   "lastmod": "2026-11-30"
+   "hash": "bd4d9e409711540d",
+   "lastmod": "2026-12-13"
   },
   "ahmedabad-gujarat": {
    "id": "Q1070",
-   "hash": "3ae8dc9af988e497",
-   "lastmod": "2026-11-30"
+   "hash": "538c3ff4ad1f69d3",
+   "lastmod": "2026-12-13"
   },
   "ajaccio-france": {
    "id": "Q40104",
-   "hash": "3f50a9d1faf8914b",
-   "lastmod": "2026-11-17"
+   "hash": "013e1265074589cc",
+   "lastmod": "2026-12-13"
   },
   "akhaltsikhe-georgia": {
    "id": "Q212546",
-   "hash": "915202955a58c566",
-   "lastmod": "2026-11-17"
+   "hash": "f6d0366b0f69ecbe",
+   "lastmod": "2026-12-13"
   },
   "al-karak-jordan": {
    "id": "Q31572",
-   "hash": "5fbdd86b10384c4f",
-   "lastmod": "2026-11-17"
+   "hash": "b0a2f52178b61552",
+   "lastmod": "2026-12-13"
   },
   "albert-france": {
    "id": "Q30940",
@@ -97,8 +97,8 @@
   },
   "alcaniz-spain": {
    "id": "Q572800",
-   "hash": "7e34b53e9128a8d5",
-   "lastmod": "2026-11-30"
+   "hash": "bb9970b538f426d7",
+   "lastmod": "2026-12-13"
   },
   "aleppo-syria": {
    "id": "Q41183",
@@ -107,18 +107,18 @@
   },
   "ales-france": {
    "id": "Q193183",
-   "hash": "8b5681ba9d746547",
-   "lastmod": "2026-11-17"
+   "hash": "7c00fc28ff267e7e",
+   "lastmod": "2026-12-13"
   },
   "alessandria-italy": {
    "id": "Q6088",
-   "hash": "705a0589f962a42b",
-   "lastmod": "2026-11-17"
+   "hash": "6fe3fbfc20368270",
+   "lastmod": "2026-12-13"
   },
   "alexandria-egypt": {
    "id": "Q87",
-   "hash": "a12e4169e7c41fdd",
-   "lastmod": "2026-11-30"
+   "hash": "0eda290dac3bf63f",
+   "lastmod": "2026-12-13"
   },
   "algiers-algeria": {
    "id": "Q3561",
@@ -127,133 +127,138 @@
   },
   "alicante-spain": {
    "id": "Q11959",
-   "hash": "8a4a38064f8cad9c",
-   "lastmod": "2026-11-17"
+   "hash": "352ee108d68dfd3d",
+   "lastmod": "2026-12-13"
   },
   "alkmaar-netherlands": {
    "id": "Q972",
-   "hash": "826876a0da3f30d6",
-   "lastmod": "2026-11-17"
+   "hash": "986a0315edb1d326",
+   "lastmod": "2026-12-13"
+  },
+  "almeria-spain": {
+   "id": "Q10400",
+   "hash": "9da02ee770088753",
+   "lastmod": "2026-12-13"
   },
   "almodovar-del-rio-spain": {
    "id": "Q854424",
-   "hash": "6811f4cd71937835",
-   "lastmod": "2026-11-30"
+   "hash": "68d2754eeb135600",
+   "lastmod": "2026-12-13"
   },
   "amiens-france": {
    "id": "Q41604",
-   "hash": "83beb43ea2b581a4",
-   "lastmod": "2026-11-17"
+   "hash": "c218ae3d8292e40b",
+   "lastmod": "2026-12-13"
   },
   "amman-jordan": {
    "id": "Q3805",
-   "hash": "2a1e42e123d61525",
-   "lastmod": "2026-11-30"
+   "hash": "ec9d820625b32033",
+   "lastmod": "2026-12-13"
   },
   "amphipolis-greece": {
    "id": "Q217414",
-   "hash": "8057e3ab415e741b",
-   "lastmod": "2026-11-17"
+   "hash": "22f6d08b9cddaebc",
+   "lastmod": "2026-12-13"
   },
   "amsterdam-netherlands": {
    "id": "Q727",
-   "hash": "c75ac4d7ce02df2c",
-   "lastmod": "2026-11-17"
+   "hash": "7b126bdd13498369",
+   "lastmod": "2026-12-13"
   },
   "ancona-italy": {
    "id": "Q3415",
-   "hash": "8a5cfa919ee946b7",
-   "lastmod": "2026-11-30"
+   "hash": "49129feacffb6d7e",
+   "lastmod": "2026-12-13"
   },
   "andernach-germany": {
    "id": "Q490058",
-   "hash": "ead16d3393e2bd2b",
-   "lastmod": "2026-11-30"
+   "hash": "7dc5d7cf0b67adad",
+   "lastmod": "2026-12-13"
   },
   "angers-france": {
    "id": "Q38380",
-   "hash": "8bd84c3b36646729",
-   "lastmod": "2026-11-30"
+   "hash": "ef92c6cee7564527",
+   "lastmod": "2026-12-13"
   },
   "anghiari-italy": {
    "id": "Q52063",
-   "hash": "93204ab211273974",
-   "lastmod": "2026-11-30"
+   "hash": "f64aefbb9252974d",
+   "lastmod": "2026-12-13"
   },
   "ani-turkey": {
    "id": "Q546010",
-   "hash": "4f32ffdcb4ed86dc",
-   "lastmod": "2026-11-17"
+   "hash": "d19f4d48e2d38f10",
+   "lastmod": "2026-12-13"
   },
   "anjar-lebanon": {
    "id": "Q60977",
-   "hash": "bb23b9a8dab25dfc",
-   "lastmod": "2026-11-17"
+   "hash": "39adcf53f3faae95",
+   "lastmod": "2026-12-13"
   },
   "ankara-turkey": {
    "id": "Q3640",
-   "hash": "ad197bd33a62afd3",
-   "lastmod": "2026-11-30"
+   "hash": "849c7df5786bcd1a",
+   "lastmod": "2026-12-13"
   },
   "antibes-france": {
    "id": "Q126898",
-   "hash": "30bb06e7f9620a4c",
-   "lastmod": "2026-11-23"
+   "hash": "e010409472c34a8f",
+   "lastmod": "2026-12-13"
   },
   "antioch-turkey": {
    "id": "Q200441",
-   "hash": "b6a078c9f7fbb5b5",
-   "lastmod": "2026-11-23"
+   "hash": "86fbd242f724fe01",
+   "lastmod": "2026-12-13"
   },
   "antwerp-belgium": {
    "id": "Q12892",
-   "hash": "d1eb29f8207ad19a",
-   "lastmod": "2026-11-23"
+   "hash": "5382c4bbbd21520c",
+   "lastmod": "2026-12-13"
   },
   "apamea-syria": {
    "id": "Q617550",
-   "hash": "c175272a4c982236",
-   "lastmod": "2026-11-17"
+   "hash": "4a1b43dc08a206bc",
+   "lastmod": "2026-12-13"
   },
   "aquileia-italy": {
    "id": "Q53216",
-   "hash": "5a76e7253adc3414",
-   "lastmod": "2026-11-30"
+   "hash": "38fbedff6c3187a1",
+   "lastmod": "2026-12-13"
   },
   "aranjuez-spain": {
    "id": "Q486792",
-   "hash": "13d73e0dcdf817af",
-   "lastmod": "2026-11-17"
+   "hash": "14cf404f27297496",
+   "lastmod": "2026-12-13"
   },
   "arcole-italy": {
    "id": "Q46490",
-   "hash": "6f9175bee2472d54",
-   "lastmod": "2026-11-17"
+   "hash": "52485a2f9fd7f7f7",
+   "lastmod": "2026-12-13"
   },
   "ardres-france": {
    "id": "Q262456",
-   "hash": "80b0023ed78b0625",
-   "lastmod": "2026-11-17"
+   "hash": "d36c2b0c5b533fd2",
+   "lastmod": "2026-12-13"
   },
   "argenteuil-france": {
    "id": "Q181946",
-   "hash": "f3b124c08ad116c6",
-   "lastmod": "2026-11-30"
+   "hash": "413960e77098a16b",
+   "lastmod": "2026-12-13"
   },
   "arles-france": {
    "id": "Q48292",
-   "hash": "a2ef9c61abf1513e",
-   "lastmod": "2026-11-17"
+   "hash": "070392696fe99f70",
+   "lastmod": "2026-12-13"
   },
   "arlon-belgium": {
    "id": "Q675960",
-   "hash": "00267bb1f85ca21f",
-   "lastmod": "2026-11-30"
+   "hash": "e14c4d1a84fbdc67",
+   "lastmod": "2026-12-13"
   },
   "armagh-northern-ireland": {
    "id": "Q193452",
-   "hash": "a78be62f774cc8e0",
-   "lastmod": "2026-11-23"
+   "hash": "19d73a26661e140c",
+   "lastmod": "2026-12-13"
   },
   "armentieres-france": {
    "id": "Q193925",
@@ -262,13 +267,13 @@
   },
   "arnhem-netherlands": {
    "id": "Q1310",
-   "hash": "68ff6c295fc228e3",
-   "lastmod": "2026-11-30"
+   "hash": "464cb817264b6a6b",
+   "lastmod": "2026-12-13"
   },
   "arracourt-france": {
    "id": "Q221252",
-   "hash": "f83affdfbfd044e9",
-   "lastmod": "2026-11-17"
+   "hash": "b284d7b4b44a2fc4",
+   "lastmod": "2026-12-13"
   },
   "arras-france": {
    "id": "Q131329",
@@ -277,8 +282,8 @@
   },
   "aschaffenburg-germany": {
    "id": "Q3942",
-   "hash": "9f7d8f9edebfb480",
-   "lastmod": "2026-11-17"
+   "hash": "95ce75fa09098854",
+   "lastmod": "2026-12-13"
   },
   "ashdod-israel": {
    "id": "Q171639",
@@ -292,83 +297,83 @@
   },
   "asiago-italy": {
    "id": "Q47066",
-   "hash": "566c2d702c8149bb",
-   "lastmod": "2026-11-17"
+   "hash": "b5b15b04ac8e401b",
+   "lastmod": "2026-12-13"
   },
   "asola-italy": {
    "id": "Q42288",
-   "hash": "709fc5aeeb4f1893",
-   "lastmod": "2026-11-17"
+   "hash": "1056757a8a24cbc8",
+   "lastmod": "2026-12-13"
   },
   "atapuerca-spain": {
    "id": "Q753459",
-   "hash": "a1f5079129d789eb",
-   "lastmod": "2026-11-17"
+   "hash": "e48e45e9d6e42b6f",
+   "lastmod": "2026-12-13"
   },
   "ath-belgium": {
    "id": "Q95096",
-   "hash": "4d97c2e93d02ffbb",
-   "lastmod": "2026-11-17"
+   "hash": "28390f03fcd6efc2",
+   "lastmod": "2026-12-13"
   },
   "athens-alabama": {
    "id": "Q79439",
-   "hash": "cf36c2af6050f835",
-   "lastmod": "2026-11-17"
+   "hash": "4f2680dec7de1cb1",
+   "lastmod": "2026-12-13"
   },
   "athens-greece": {
    "id": "Q1524",
-   "hash": "9d9ad817a921b47f",
-   "lastmod": "2026-11-30"
+   "hash": "37e58f103d4c0259",
+   "lastmod": "2026-12-13"
   },
   "athlone-ireland": {
    "id": "Q369911",
-   "hash": "e9c4846d58a9e07f",
-   "lastmod": "2026-11-17"
+   "hash": "cca8d1df9ad327dd",
+   "lastmod": "2026-12-13"
   },
   "atlanta-georgia": {
    "id": "Q23556",
-   "hash": "73c11e4c7638e275",
-   "lastmod": "2026-11-23"
+   "hash": "845df46003ea7731",
+   "lastmod": "2026-12-13"
   },
   "aubagne-france": {
    "id": "Q184047",
-   "hash": "b342c84986bbdd22",
-   "lastmod": "2026-11-23"
+   "hash": "c842dcbe89597e32",
+   "lastmod": "2026-12-13"
   },
   "augusta-italy": {
    "id": "Q194005",
-   "hash": "fe7dbf977f1eb5b5",
-   "lastmod": "2026-11-17"
+   "hash": "c30466ca75c8e2fe",
+   "lastmod": "2026-12-13"
   },
   "aulnay-sous-bois-france": {
    "id": "Q192773",
-   "hash": "71f525d4d8e8a589",
-   "lastmod": "2026-11-30"
+   "hash": "e77940ad40dd2869",
+   "lastmod": "2026-12-13"
   },
   "auray-france": {
    "id": "Q62958",
-   "hash": "df5d2a1e3ba3216e",
-   "lastmod": "2026-11-17"
+   "hash": "3c6c0f2682977b58",
+   "lastmod": "2026-12-13"
   },
   "auschwitz-poland": {
    "id": "Q7341",
-   "hash": "697b68c3295b905a",
-   "lastmod": "2026-11-30"
+   "hash": "f9de547c1eeb1fe0",
+   "lastmod": "2026-12-13"
   },
   "autun-france": {
    "id": "Q190827",
-   "hash": "ea98913350079b56",
-   "lastmod": "2026-11-17"
+   "hash": "8c98619506aee92a",
+   "lastmod": "2026-12-13"
   },
   "avdiivka-ukraine": {
    "id": "Q791673",
-   "hash": "9676aac3f26ee832",
-   "lastmod": "2026-11-17"
+   "hash": "9f78ae1266c5e3cc",
+   "lastmod": "2026-12-13"
   },
   "avellino-italy": {
    "id": "Q13433",
-   "hash": "ef213e5b4c839e2b",
-   "lastmod": "2026-11-30"
+   "hash": "1ccdc4cec067250e",
+   "lastmod": "2026-12-13"
   },
   "aversa-italy": {
    "id": "Q19279",
@@ -377,38 +382,38 @@
   },
   "avignon-france": {
    "id": "Q6397",
-   "hash": "5be735f55265ec80",
-   "lastmod": "2026-11-30"
+   "hash": "f746f291a7517526",
+   "lastmod": "2026-12-13"
   },
   "avranches-france": {
    "id": "Q204430",
-   "hash": "d74719851f32bf4b",
-   "lastmod": "2026-11-30"
+   "hash": "bc4adcfe64ce3cd9",
+   "lastmod": "2026-12-13"
   },
   "azaz-syria": {
    "id": "Q277674",
-   "hash": "3a72ca0b0749a656",
-   "lastmod": "2026-11-17"
+   "hash": "eee3268b5aa3fba9",
+   "lastmod": "2026-12-13"
   },
   "babylon-iraq": {
    "id": "Q5684",
-   "hash": "766975a72944fe0d",
-   "lastmod": "2026-11-17"
+   "hash": "dd01e0d394a4198b",
+   "lastmod": "2026-12-13"
   },
   "bad-homburg-vor-der-hohe-germany": {
    "id": "Q4165",
-   "hash": "546b99d44f4ab99d",
-   "lastmod": "2026-11-30"
+   "hash": "009b4d4dc7205394",
+   "lastmod": "2026-12-13"
   },
   "badajoz-spain": {
    "id": "Q15679",
-   "hash": "e4d6c268f88b9dfd",
-   "lastmod": "2026-11-17"
+   "hash": "bf483cd866323cdd",
+   "lastmod": "2026-12-13"
   },
   "baden-austria": {
    "id": "Q486450",
-   "hash": "24c0abb747ffd791",
-   "lastmod": "2026-11-30"
+   "hash": "1e7527b6559e1d9e",
+   "lastmod": "2026-12-13"
   },
   "baghdad-iraq": {
    "id": "Q1530",
@@ -417,28 +422,28 @@
   },
   "bagheria-italy": {
    "id": "Q27000",
-   "hash": "1080280d6960e3f0",
-   "lastmod": "2026-11-17"
+   "hash": "98749f5e8b31821a",
+   "lastmod": "2026-12-13"
   },
   "bagram-afghanistan": {
    "id": "Q814388",
-   "hash": "c9b99b3b592b4aaa",
-   "lastmod": "2026-11-17"
+   "hash": "c0ea6b7ffc58cc85",
+   "lastmod": "2026-12-13"
   },
   "bakhmut-ukraine": {
    "id": "Q706857",
-   "hash": "a333f5ecd0f18475",
-   "lastmod": "2026-11-17"
+   "hash": "56aae02da77ba7e3",
+   "lastmod": "2026-12-13"
   },
   "baku-azerbaijan": {
    "id": "Q9248",
-   "hash": "900ab83a29240220",
-   "lastmod": "2026-11-30"
+   "hash": "2c680e2cfb2a33d1",
+   "lastmod": "2026-12-13"
   },
   "balaguer-spain": {
    "id": "Q696797",
-   "hash": "df9eeb8a6ee5f206",
-   "lastmod": "2026-11-17"
+   "hash": "69c33dc259138819",
+   "lastmod": "2026-12-13"
   },
   "balashikha-russia": {
    "id": "Q104557",
@@ -447,38 +452,38 @@
   },
   "balkh-afghanistan": {
    "id": "Q182159",
-   "hash": "193ba3f4b2fc4deb",
-   "lastmod": "2026-11-30"
+   "hash": "426dc8303bc64cdf",
+   "lastmod": "2026-12-13"
   },
   "balmaseda-spain": {
    "id": "Q4480",
-   "hash": "7401380a152be4cc",
-   "lastmod": "2026-11-30"
+   "hash": "f03a8470640ea924",
+   "lastmod": "2026-12-13"
   },
   "baltimore-maryland": {
    "id": "Q5092",
-   "hash": "ca8a6d360c3dd5eb",
-   "lastmod": "2026-11-30"
+   "hash": "ebef1426dd33f53e",
+   "lastmod": "2026-12-13"
   },
   "bamako-mali": {
    "id": "Q3703",
-   "hash": "a8b9dea4cdc4a75f",
-   "lastmod": "2026-11-23"
+   "hash": "16a04806323fb673",
+   "lastmod": "2026-12-13"
   },
   "bangkok-thailand": {
    "id": "Q1861",
-   "hash": "f98a765004cf6568",
-   "lastmod": "2026-11-23"
+   "hash": "ad1b714d5972a12b",
+   "lastmod": "2026-12-13"
   },
   "baniyas-syria": {
    "id": "Q263922",
-   "hash": "f5fd5cc26065c11d",
-   "lastmod": "2026-11-17"
+   "hash": "6853ef3a5e857d3c",
+   "lastmod": "2026-12-13"
   },
   "banja-luka-bosnia-and-herzegovina": {
    "id": "Q131127",
-   "hash": "64d511a7a4104613",
-   "lastmod": "2026-11-17"
+   "hash": "53fd4e9b3ca52b81",
+   "lastmod": "2026-12-13"
   },
   "bapaume-france": {
    "id": "Q317235",
@@ -487,8 +492,8 @@
   },
   "bar-sur-aube-france": {
    "id": "Q209093",
-   "hash": "9711c6a589992d27",
-   "lastmod": "2026-11-17"
+   "hash": "e692288516edac1b",
+   "lastmod": "2026-12-13"
   },
   "barcelona-spain": {
    "id": "Q1492",
@@ -497,98 +502,98 @@
   },
   "barfleur-france": {
    "id": "Q211684",
-   "hash": "37e7b448d786e527",
-   "lastmod": "2026-11-30"
+   "hash": "64e8547532c41ebb",
+   "lastmod": "2026-12-13"
   },
   "bari-italy": {
    "id": "Q3519",
-   "hash": "5e4baad744e3e6e4",
-   "lastmod": "2026-11-17"
+   "hash": "6d737fdf6432d3d1",
+   "lastmod": "2026-12-13"
   },
   "bascara-spain": {
    "id": "Q11232",
-   "hash": "6ce7943636271cd2",
-   "lastmod": "2026-11-30"
+   "hash": "8511c800dc11ca14",
+   "lastmod": "2026-12-13"
   },
   "basel-switzerland": {
    "id": "Q78",
-   "hash": "d349ae82b9d758e1",
-   "lastmod": "2026-11-30"
+   "hash": "f4cbf02d9d8c3f70",
+   "lastmod": "2026-12-13"
   },
   "basra-iraq": {
    "id": "Q48195",
-   "hash": "a0bce82e0be87e42",
-   "lastmod": "2026-11-17"
+   "hash": "b0b80a75b43c40bc",
+   "lastmod": "2026-12-13"
   },
   "bassignana-italy": {
    "id": "Q17266",
-   "hash": "b9d60ff44d5f5b24",
-   "lastmod": "2026-11-17"
+   "hash": "79250cebe358239b",
+   "lastmod": "2026-12-13"
   },
   "bastia-france": {
    "id": "Q134698",
-   "hash": "94991e41731af936",
-   "lastmod": "2026-11-17"
+   "hash": "e8df7fe1fb8083e1",
+   "lastmod": "2026-12-13"
   },
   "bastogne-belgium": {
    "id": "Q34021",
-   "hash": "4cdf0634e17873f4",
-   "lastmod": "2026-11-17"
+   "hash": "ddfae927934a40a7",
+   "lastmod": "2026-12-13"
   },
   "bath-england": {
    "id": "Q22889",
-   "hash": "07278a0195729264",
-   "lastmod": "2026-11-17"
+   "hash": "bdb8affe19a5e1b5",
+   "lastmod": "2026-12-13"
   },
   "baton-rouge-louisiana": {
    "id": "Q28218",
-   "hash": "114357b03633f7f2",
-   "lastmod": "2026-11-17"
+   "hash": "b1f9d6507ef4b55e",
+   "lastmod": "2026-12-13"
   },
   "bautzen-germany": {
    "id": "Q14835",
-   "hash": "bb0d6492a950c9a5",
-   "lastmod": "2026-11-30"
+   "hash": "98fee87562aa72e0",
+   "lastmod": "2026-12-13"
   },
   "bayeux-france": {
    "id": "Q183910",
-   "hash": "f1f2e64b19dcc63b",
-   "lastmod": "2026-11-30"
+   "hash": "68cdc0d16f4d2b48",
+   "lastmod": "2026-12-13"
   },
   "bayonne-france": {
    "id": "Q134674",
-   "hash": "0a8dd45a1660109c",
-   "lastmod": "2026-11-17"
+   "hash": "d0d1b5be98e2a4c2",
+   "lastmod": "2026-12-13"
   },
   "beaucaire-france": {
    "id": "Q211647",
-   "hash": "22aad80066ee61ff",
-   "lastmod": "2026-11-30"
+   "hash": "f160363fbcf713ff",
+   "lastmod": "2026-12-13"
   },
   "beaufort-south-carolina": {
    "id": "Q813376",
-   "hash": "46a18c0708321db1",
-   "lastmod": "2026-11-17"
+   "hash": "a8919b6fcc5c7682",
+   "lastmod": "2026-12-13"
   },
   "beaugency-france": {
    "id": "Q429910",
-   "hash": "2d18284ec9907085",
-   "lastmod": "2026-11-23"
+   "hash": "d035f590ffe2d83c",
+   "lastmod": "2026-12-13"
   },
   "beaune-la-rolande-france": {
    "id": "Q752898",
-   "hash": "6613acb27b8f6052",
-   "lastmod": "2026-11-30"
+   "hash": "7837f008c3827c7b",
+   "lastmod": "2026-12-13"
   },
   "beersheba-israel": {
    "id": "Q41843",
-   "hash": "74da133cef15d7ce",
-   "lastmod": "2026-11-17"
+   "hash": "e5c89fc44ef6e1be",
+   "lastmod": "2026-12-13"
   },
   "beijing-people-s-republic-of-china": {
    "id": "Q956",
-   "hash": "8eb0d5ce6a40a32e",
-   "lastmod": "2026-11-30"
+   "hash": "4af9d65be68c5f35",
+   "lastmod": "2026-12-13"
   },
   "beirut-lebanon": {
    "id": "Q3820",
@@ -597,18 +602,18 @@
   },
   "beit-she-an-israel": {
    "id": "Q152368",
-   "hash": "58fa6785a67e493c",
-   "lastmod": "2026-11-30"
+   "hash": "8a27c8a579bec1d6",
+   "lastmod": "2026-12-13"
   },
   "bekasi-indonesia": {
    "id": "Q10392",
-   "hash": "0140c13c78ad3049",
-   "lastmod": "2026-11-23"
+   "hash": "e0fc4589f62216e8",
+   "lastmod": "2026-12-13"
   },
   "belfort-france": {
    "id": "Q171545",
-   "hash": "866322fc0e9de077",
-   "lastmod": "2026-11-17"
+   "hash": "ce0359b51084840e",
+   "lastmod": "2026-12-13"
   },
   "belgrade-serbia": {
    "id": "Q3711",
@@ -617,333 +622,333 @@
   },
   "ben-tre-vietnam": {
    "id": "Q36635",
-   "hash": "be160341979a069c",
-   "lastmod": "2026-11-30"
+   "hash": "ff876bf3824a8ee6",
+   "lastmod": "2026-12-13"
   },
   "benevento-italy": {
    "id": "Q13437",
-   "hash": "de3d6d0ea0dbccb0",
-   "lastmod": "2026-11-17"
+   "hash": "ef0339dbc5996d9e",
+   "lastmod": "2026-12-13"
   },
   "benghazi-libya": {
    "id": "Q40816",
-   "hash": "263fc00bbd3af09a",
-   "lastmod": "2026-11-17"
+   "hash": "a80583ba75af7ac0",
+   "lastmod": "2026-12-13"
   },
   "berezhany-ukraine": {
    "id": "Q793424",
-   "hash": "d77ce4ea8081dfc7",
-   "lastmod": "2026-11-17"
+   "hash": "da7bb7dc328ddc8c",
+   "lastmod": "2026-12-13"
   },
   "bergen-op-zoom-netherlands": {
    "id": "Q192508",
-   "hash": "4d882f999e43c099",
-   "lastmod": "2026-11-17"
+   "hash": "5f256946ad884283",
+   "lastmod": "2026-12-13"
   },
   "bergerac-france": {
    "id": "Q187911",
-   "hash": "d8e2119b8543f721",
-   "lastmod": "2026-11-17"
+   "hash": "a294c61d2f1dd254",
+   "lastmod": "2026-12-13"
   },
   "berlin-germany": {
    "id": "Q64",
-   "hash": "cbc33818cc406471",
-   "lastmod": "2026-11-30"
+   "hash": "890d78ae491da199",
+   "lastmod": "2026-12-13"
   },
   "bern-switzerland": {
    "id": "Q70",
-   "hash": "55c81fc452e50c74",
-   "lastmod": "2026-11-30"
+   "hash": "0d0597af2e43108f",
+   "lastmod": "2026-12-13"
   },
   "besancon-france": {
    "id": "Q37776",
-   "hash": "08f263bb50d2f925",
-   "lastmod": "2026-11-17"
+   "hash": "f0e8282d67a35d84",
+   "lastmod": "2026-12-13"
   },
   "beslan-russia": {
    "id": "Q105035",
-   "hash": "be6168b42731626b",
-   "lastmod": "2026-11-23"
+   "hash": "54338a477934745f",
+   "lastmod": "2026-12-13"
   },
   "beverly-hills-california": {
    "id": "Q127856",
-   "hash": "ec5af1ec40b302c5",
-   "lastmod": "2026-11-30"
+   "hash": "d237eb1058349f19",
+   "lastmod": "2026-12-13"
   },
   "beynost-france": {
    "id": "Q10235",
-   "hash": "cb45fd10d5bfcd1a",
-   "lastmod": "2026-11-17"
+   "hash": "bdf1427e441c0371",
+   "lastmod": "2026-12-13"
   },
   "beziers-france": {
    "id": "Q174019",
-   "hash": "7c037f1993f34a2b",
-   "lastmod": "2026-11-30"
+   "hash": "bcbf80dfcd17b216",
+   "lastmod": "2026-12-13"
   },
   "bharatpur-rajasthan": {
    "id": "Q559834",
-   "hash": "6e7d1e3736f5367f",
-   "lastmod": "2026-11-30"
+   "hash": "7f83b91b6ee4de56",
+   "lastmod": "2026-12-13"
   },
   "bien-hoa-vietnam": {
    "id": "Q19316",
-   "hash": "72e5a9e563c00f51",
-   "lastmod": "2026-11-30"
+   "hash": "4a44ebd5954c1788",
+   "lastmod": "2026-12-13"
   },
   "bihac-bosnia-and-herzegovina": {
    "id": "Q204434",
-   "hash": "6e4a81d5f9240fb1",
-   "lastmod": "2026-11-17"
+   "hash": "6997f80833e4c5a7",
+   "lastmod": "2026-12-13"
   },
   "bijeljina-bosnia-and-herzegovina": {
    "id": "Q207801",
-   "hash": "5c56866f75f60f80",
-   "lastmod": "2026-11-17"
+   "hash": "ce4ff6855f8f9b33",
+   "lastmod": "2026-12-13"
   },
   "bilbao-spain": {
    "id": "Q8692",
-   "hash": "a8cc737148e3e680",
-   "lastmod": "2026-11-30"
+   "hash": "2cd2f70492526602",
+   "lastmod": "2026-12-13"
   },
   "birmingham-england": {
    "id": "Q2256",
-   "hash": "81f606587feda737",
-   "lastmod": "2026-11-30"
+   "hash": "05eb36a9e2439438",
+   "lastmod": "2026-12-13"
   },
   "bissau-guinea-bissau": {
    "id": "Q3739",
-   "hash": "19301473896a13ef",
-   "lastmod": "2026-11-17"
+   "hash": "c355160ad82cb44e",
+   "lastmod": "2026-12-13"
   },
   "bitche-france": {
    "id": "Q22754",
-   "hash": "1c00d0e631fe9c43",
-   "lastmod": "2026-11-17"
+   "hash": "cb10d9d2d0eb33f9",
+   "lastmod": "2026-12-13"
   },
   "bitola-north-macedonia": {
    "id": "Q157246",
-   "hash": "e939a6e88c504dc3",
-   "lastmod": "2026-11-23"
+   "hash": "ab8e76454f65d58b",
+   "lastmod": "2026-12-13"
   },
   "bitonto-italy": {
    "id": "Q19278",
-   "hash": "65f1cb1fa26b052c",
-   "lastmod": "2026-11-17"
+   "hash": "b380cc03a7271c49",
+   "lastmod": "2026-12-13"
   },
   "blida-algeria": {
    "id": "Q216990",
-   "hash": "7012cc984b04fc87",
-   "lastmod": "2026-11-17"
+   "hash": "99eaf62d7263c6d2",
+   "lastmod": "2026-12-13"
   },
   "bocholt-germany": {
    "id": "Q3917",
-   "hash": "b4ee2aa75e145afa",
-   "lastmod": "2026-11-30"
+   "hash": "b576e66343c1a19f",
+   "lastmod": "2026-12-13"
   },
   "bogota-colombia": {
    "id": "Q2841",
-   "hash": "9c33962787995000",
-   "lastmod": "2026-11-30"
+   "hash": "c6eb01d3af2b968e",
+   "lastmod": "2026-12-13"
   },
   "bolnisi-georgia": {
    "id": "Q653420",
-   "hash": "f7fe70ea3135ea02",
-   "lastmod": "2026-11-17"
+   "hash": "d6ceade4c9c4776a",
+   "lastmod": "2026-12-13"
   },
   "bologna-italy": {
    "id": "Q1891",
-   "hash": "456f0e6afb0c9648",
-   "lastmod": "2026-11-30"
+   "hash": "1de2340d2d63765b",
+   "lastmod": "2026-12-13"
   },
   "bolton-england": {
    "id": "Q184579",
-   "hash": "8f833eb3f4b24b93",
-   "lastmod": "2026-11-30"
+   "hash": "f4cad510a651260e",
+   "lastmod": "2026-12-13"
   },
   "bonn-germany": {
    "id": "Q586",
-   "hash": "925c36a8d863a718",
-   "lastmod": "2026-11-30"
+   "hash": "5be03e179511ae27",
+   "lastmod": "2026-12-13"
   },
   "bordeaux-france": {
    "id": "Q1479",
-   "hash": "ddbe613e499828d4",
-   "lastmod": "2026-11-17"
+   "hash": "012898a280a6c662",
+   "lastmod": "2026-12-13"
   },
   "borgo-france": {
    "id": "Q637242",
-   "hash": "1edba27ce5453597",
-   "lastmod": "2026-11-17"
+   "hash": "cd712657a8494ef7",
+   "lastmod": "2026-12-13"
   },
   "bosra-syria": {
    "id": "Q272680",
-   "hash": "666405b14984178d",
-   "lastmod": "2026-11-17"
+   "hash": "8675f2f17199f0f4",
+   "lastmod": "2026-12-13"
   },
   "boston-massachusetts": {
    "id": "Q100",
-   "hash": "834afae17d56ff1f",
-   "lastmod": "2026-11-30"
+   "hash": "4153a59152cd08a8",
+   "lastmod": "2026-12-13"
   },
   "bouchain-france": {
    "id": "Q632348",
    "hash": "a31d01b1fda27433",
    "lastmod": "2026-11-17"
   },
-  "boulogne-sur-mer-france": {
-   "id": "Q81997",
-   "hash": "21479b9a92a66a20",
-   "lastmod": "2026-11-23"
-  },
   "boxtel-netherlands": {
    "id": "Q9821",
-   "hash": "b1bad1f3b529f1da",
-   "lastmod": "2026-11-17"
+   "hash": "68d03bb176e4b472",
+   "lastmod": "2026-12-13"
   },
   "braila-romania": {
    "id": "Q188478",
-   "hash": "6f75bbc402e7857e",
-   "lastmod": "2026-11-17"
+   "hash": "455606e2f3c66aa5",
+   "lastmod": "2026-12-13"
   },
   "bratislava-slovakia": {
    "id": "Q1780",
-   "hash": "407a75919e3cdb7f",
-   "lastmod": "2026-11-30"
+   "hash": "58fa60fb43742dc4",
+   "lastmod": "2026-12-13"
   },
   "brcko-bosnia-and-herzegovina": {
    "id": "Q322828",
-   "hash": "4bc00656aab15820",
-   "lastmod": "2026-11-17"
+   "hash": "977b1287444a956c",
+   "lastmod": "2026-12-13"
   },
   "breda-netherlands": {
    "id": "Q40844",
-   "hash": "caccd53e50858049",
-   "lastmod": "2026-11-17"
+   "hash": "d17163d6a8c2449f",
+   "lastmod": "2026-12-13"
   },
   "breisach-germany": {
    "id": "Q489911",
-   "hash": "f3e4a0e35c3a67a7",
-   "lastmod": "2026-11-17"
+   "hash": "06ff22e82f069383",
+   "lastmod": "2026-12-13"
   },
   "brescia-italy": {
    "id": "Q6221",
-   "hash": "a7769128901cb6cd",
-   "lastmod": "2026-11-17"
+   "hash": "8a9e410614de3781",
+   "lastmod": "2026-12-13"
   },
   "brest-belarus": {
    "id": "Q140147",
-   "hash": "7e833b3cbf9e7727",
-   "lastmod": "2026-11-23"
+   "hash": "346bb6cf2fbb2da2",
+   "lastmod": "2026-12-13"
   },
   "brest-france": {
    "id": "Q12193",
-   "hash": "d5894a1a6514bf4a",
-   "lastmod": "2026-11-17"
+   "hash": "96b8a1681a4907db",
+   "lastmod": "2026-12-13"
   },
   "brielle-netherlands": {
    "id": "Q33426218",
-   "hash": "e314ed0cdc9d6855",
-   "lastmod": "2026-11-30"
+   "hash": "b499c1c0b4308d29",
+   "lastmod": "2026-12-13"
   },
   "brighton-england": {
    "id": "Q131491",
-   "hash": "bfe506fd2f951e9f",
-   "lastmod": "2026-11-17"
+   "hash": "141369b832b00c68",
+   "lastmod": "2026-12-13"
   },
   "bristol-england": {
    "id": "Q23154",
-   "hash": "4191fa99e604046b",
-   "lastmod": "2026-11-17"
+   "hash": "43c83442e7cd6f9a",
+   "lastmod": "2026-12-13"
   },
   "brody-ukraine": {
    "id": "Q465104",
-   "hash": "bdeab28202ed6fd6",
-   "lastmod": "2026-11-17"
+   "hash": "f9c9a9b1955c2b55",
+   "lastmod": "2026-12-13"
   },
   "brovary-ukraine": {
    "id": "Q841026",
-   "hash": "4c7a9fb011cb82b3",
-   "lastmod": "2026-11-30"
+   "hash": "8f88e21a4eb460ce",
+   "lastmod": "2026-12-13"
   },
   "brownsville-texas": {
    "id": "Q51693",
-   "hash": "58b37a8c49af0038",
-   "lastmod": "2026-11-17"
+   "hash": "9a5f80fd1712c775",
+   "lastmod": "2026-12-13"
   },
   "brunete-spain": {
    "id": "Q1647090",
-   "hash": "b6165444f3b089b6",
-   "lastmod": "2026-11-30"
+   "hash": "431ad0dce16e6854",
+   "lastmod": "2026-12-13"
   },
   "brussels-belgium": {
    "id": "Q239",
    "hash": "602b7437369aacfd",
    "lastmod": "2026-11-30"
   },
+  "bucha-ukraine": {
+   "id": "Q1013474",
+   "hash": "ac5936ddeccca9a3",
+   "lastmod": "2026-12-13"
+  },
   "bucharest-romania": {
    "id": "Q19660",
-   "hash": "f53ae4089114b6a8",
-   "lastmod": "2026-11-30"
+   "hash": "bd6262b0aeef0c58",
+   "lastmod": "2026-12-13"
   },
   "budapest-hungary": {
    "id": "Q1781",
-   "hash": "3de9fc99b8bdf635",
-   "lastmod": "2026-11-30"
+   "hash": "2104692d4e5d16e0",
+   "lastmod": "2026-12-13"
   },
   "buenos-aires-argentina": {
    "id": "Q1486",
-   "hash": "d3389b593a087976",
-   "lastmod": "2026-11-30"
+   "hash": "789865739997a09e",
+   "lastmod": "2026-12-13"
   },
   "buffalo-new-york": {
    "id": "Q40435",
-   "hash": "05e13d811b4e6105",
-   "lastmod": "2026-11-30"
+   "hash": "d4c251e858092e2d",
+   "lastmod": "2026-12-13"
   },
   "burbank-california": {
    "id": "Q39561",
-   "hash": "e73d9c2f72482b44",
-   "lastmod": "2026-11-30"
+   "hash": "cdad1f109c645c30",
+   "lastmod": "2026-12-13"
   },
   "burgas-bulgaria": {
    "id": "Q6509",
-   "hash": "453c0e1f3a5cb529",
-   "lastmod": "2026-11-17"
+   "hash": "31f74f937a4342f1",
+   "lastmod": "2026-12-13"
   },
   "burgos-spain": {
    "id": "Q9580",
-   "hash": "4adc564bc4a262ac",
-   "lastmod": "2026-11-17"
+   "hash": "a22dd3bbda296fef",
+   "lastmod": "2026-12-13"
   },
   "bursa-turkey": {
    "id": "Q40738",
-   "hash": "2c854a22a99e3e13",
-   "lastmod": "2026-11-17"
+   "hash": "428adb80cc7860b7",
+   "lastmod": "2026-12-13"
   },
   "busan-south-korea": {
    "id": "Q16520",
-   "hash": "1d56d0836e88723c",
-   "lastmod": "2026-11-23"
+   "hash": "720cde154cd3689a",
+   "lastmod": "2026-12-13"
   },
   "butrint-albania": {
    "id": "Q188694",
-   "hash": "6983a7a87a0c2cac",
-   "lastmod": "2026-11-23"
+   "hash": "c8dc366d3a3c65ef",
+   "lastmod": "2026-12-13"
   },
   "buzancy-france": {
    "id": "Q609927",
-   "hash": "853f9b005abf43f1",
-   "lastmod": "2026-11-17"
+   "hash": "7d0cdb7255c26642",
+   "lastmod": "2026-12-13"
   },
   "bydgoszcz-poland": {
    "id": "Q41252",
-   "hash": "e96d246feb57fb78",
-   "lastmod": "2026-11-17"
+   "hash": "2b8123c814bbcf0f",
+   "lastmod": "2026-12-13"
   },
   "cadiz-spain": {
    "id": "Q15682",
-   "hash": "a04006961b000839",
-   "lastmod": "2026-11-30"
+   "hash": "4efefbaa423dafc0",
+   "lastmod": "2026-12-13"
   },
   "caen-france": {
    "id": "Q41185",
@@ -952,13 +957,13 @@
   },
   "cagliari-italy": {
    "id": "Q1897",
-   "hash": "459501e1f69fea8b",
-   "lastmod": "2026-11-17"
+   "hash": "248daac888ca1f66",
+   "lastmod": "2026-12-13"
   },
   "caiazzo-italy": {
    "id": "Q58457",
-   "hash": "9af4397e0fd8f9dd",
-   "lastmod": "2026-11-23"
+   "hash": "f7499ffd05423929",
+   "lastmod": "2026-12-13"
   },
   "cairo-egypt": {
    "id": "Q85",
@@ -967,23 +972,23 @@
   },
   "calafat-romania": {
    "id": "Q652856",
-   "hash": "1da410939722d9de",
-   "lastmod": "2026-11-17"
+   "hash": "a8eba43515a8fb6e",
+   "lastmod": "2026-12-13"
   },
   "calais-france": {
    "id": "Q6454",
-   "hash": "b48d4cfe32c6d002",
-   "lastmod": "2026-11-17"
+   "hash": "40276759d39f5272",
+   "lastmod": "2026-12-13"
   },
   "calcinato-italy": {
    "id": "Q103709",
-   "hash": "04cbe279db14871b",
-   "lastmod": "2026-11-17"
+   "hash": "cc6e6d0c586336f8",
+   "lastmod": "2026-12-13"
   },
   "caltavuturo-italy": {
    "id": "Q491404",
-   "hash": "ec93308080510ccd",
-   "lastmod": "2026-11-17"
+   "hash": "7ec4068814ad362e",
+   "lastmod": "2026-12-13"
   },
   "cambrai-france": {
    "id": "Q181285",
@@ -997,63 +1002,63 @@
   },
   "canterbury-england": {
    "id": "Q29303",
-   "hash": "38feb60dce38ae5b",
-   "lastmod": "2026-11-30"
+   "hash": "7c5a5541430e748b",
+   "lastmod": "2026-12-13"
   },
   "cantigny-france": {
    "id": "Q1089844",
-   "hash": "cb457cb4cb8a0950",
-   "lastmod": "2026-11-17"
+   "hash": "349f0613b946522f",
+   "lastmod": "2026-12-13"
   },
   "capistrello-italy": {
    "id": "Q50064",
-   "hash": "9170b2281808f9fa",
-   "lastmod": "2026-11-30"
+   "hash": "d2972235bbf22b09",
+   "lastmod": "2026-12-13"
   },
   "capua-italy": {
    "id": "Q58477",
-   "hash": "ddb07873fd595acb",
-   "lastmod": "2026-11-23"
+   "hash": "c75b5d566e0445bf",
+   "lastmod": "2026-12-13"
   },
   "caracas-venezuela": {
    "id": "Q1533",
-   "hash": "1e9f7746b1342df2",
-   "lastmod": "2026-11-17"
+   "hash": "d8916f56b5578594",
+   "lastmod": "2026-12-13"
   },
   "cardiff-wales": {
    "id": "Q10690",
-   "hash": "6069ddcb4a46f645",
-   "lastmod": "2026-11-30"
+   "hash": "b0f6d88e13d4d81e",
+   "lastmod": "2026-12-13"
   },
   "carentan-france": {
    "id": "Q242091",
-   "hash": "96897e971b0473ec",
-   "lastmod": "2026-11-30"
+   "hash": "935e103e2e84986e",
+   "lastmod": "2026-12-13"
   },
   "carini-italy": {
    "id": "Q490793",
-   "hash": "0b03e2b40eeb6cda",
-   "lastmod": "2026-11-17"
+   "hash": "1f503009cdd03124",
+   "lastmod": "2026-12-13"
   },
   "carlisle-england": {
    "id": "Q192896",
-   "hash": "e796955a2f531282",
-   "lastmod": "2026-11-17"
+   "hash": "3fbbb2440c7832f9",
+   "lastmod": "2026-12-13"
   },
   "carlow-ireland": {
    "id": "Q211703",
-   "hash": "3a4b1ae93c5a4896",
-   "lastmod": "2026-11-17"
+   "hash": "a651d13dd18e66cd",
+   "lastmod": "2026-12-13"
   },
   "cartagena-colombia": {
    "id": "Q657461",
-   "hash": "0c26e178521da942",
-   "lastmod": "2026-11-17"
+   "hash": "c618bbe08ea36a15",
+   "lastmod": "2026-12-13"
   },
   "cartagena-spain": {
    "id": "Q162615",
-   "hash": "c96c945d8e4e162b",
-   "lastmod": "2026-11-23"
+   "hash": "7d4ce868f752100e",
+   "lastmod": "2026-12-13"
   },
   "carthage-tunisia": {
    "id": "Q6343",
@@ -1062,88 +1067,88 @@
   },
   "casablanca-morocco": {
    "id": "Q7903",
-   "hash": "cca591f5031102b6",
-   "lastmod": "2026-11-30"
+   "hash": "ce1c58d6fa6b4747",
+   "lastmod": "2026-12-13"
   },
   "cassel-france": {
    "id": "Q11160",
-   "hash": "055ec12f65b906c7",
-   "lastmod": "2026-11-17"
+   "hash": "b3b436d68de4edbc",
+   "lastmod": "2026-12-13"
   },
   "cassino-italy": {
    "id": "Q116592",
-   "hash": "74663faf5cc76290",
-   "lastmod": "2026-11-17"
+   "hash": "73e2c399ca8bccc0",
+   "lastmod": "2026-12-13"
   },
   "castelnaudary-france": {
    "id": "Q193861",
-   "hash": "cc323dbe5603bdb1",
-   "lastmod": "2026-11-17"
+   "hash": "f62fb7f2143b1223",
+   "lastmod": "2026-12-13"
   },
   "centuripe-italy": {
    "id": "Q56202",
-   "hash": "a3c7a743d4427942",
-   "lastmod": "2026-11-17"
+   "hash": "2bb84a1895db1f5c",
+   "lastmod": "2026-12-13"
   },
   "cerignola-italy": {
    "id": "Q19277",
-   "hash": "52e2d31d6edb5228",
-   "lastmod": "2026-11-17"
+   "hash": "8b033acde659ed64",
+   "lastmod": "2026-12-13"
   },
   "cesenatico-italy": {
    "id": "Q99937",
-   "hash": "b1310146453c4abf",
-   "lastmod": "2026-11-17"
+   "hash": "ab0f98573097a721",
+   "lastmod": "2026-12-13"
   },
   "cesis-latvia": {
    "id": "Q107582",
-   "hash": "4f6b85e80bbfddff",
-   "lastmod": "2026-11-17"
+   "hash": "1964416886768eaf",
+   "lastmod": "2026-12-13"
   },
   "ceuta-spain": {
    "id": "Q5823",
-   "hash": "e0af466bb34c3303",
-   "lastmod": "2026-11-17"
+   "hash": "597b31bfdc0d9b44",
+   "lastmod": "2026-12-13"
   },
   "ceva-italy": {
    "id": "Q19944",
-   "hash": "83fdff02e1b55791",
-   "lastmod": "2026-11-17"
+   "hash": "90ba4067be3d47d2",
+   "lastmod": "2026-12-13"
   },
   "chaeronea-greece": {
    "id": "Q549874",
-   "hash": "3710fc219a98c7f0",
-   "lastmod": "2026-11-30"
+   "hash": "264745d313cfb5e4",
+   "lastmod": "2026-12-13"
   },
   "chambord-france": {
    "id": "Q628532",
-   "hash": "46e918cf32cbd73d",
-   "lastmod": "2026-11-23"
+   "hash": "7aef6d7a3d9c121f",
+   "lastmod": "2026-12-13"
   },
   "champigny-sur-marne-france": {
    "id": "Q192378",
-   "hash": "8a7e37d97c922ac8",
-   "lastmod": "2026-11-30"
+   "hash": "1bef3c7a045fb26b",
+   "lastmod": "2026-12-13"
   },
   "chandannagar-west-bengal": {
    "id": "Q695591",
-   "hash": "1acf38d2b0bf1a10",
-   "lastmod": "2026-11-30"
+   "hash": "54d17221f48999d5",
+   "lastmod": "2026-12-13"
   },
   "changsha-people-s-republic-of-china": {
    "id": "Q174091",
-   "hash": "7cead2ba4b89bb85",
-   "lastmod": "2026-11-17"
+   "hash": "04981ef03bcb7dfc",
+   "lastmod": "2026-12-13"
   },
   "chania-greece": {
    "id": "Q182299",
-   "hash": "16f068355f5b4a1d",
-   "lastmod": "2026-11-17"
+   "hash": "c209f535a5370ecc",
+   "lastmod": "2026-12-13"
   },
   "chantonnay-france": {
    "id": "Q1068905",
-   "hash": "8a4e8028dd62d1d3",
-   "lastmod": "2026-11-30"
+   "hash": "6172205716c06ba9",
+   "lastmod": "2026-12-13"
   },
   "charleston-south-carolina": {
    "id": "Q47716",
@@ -1152,343 +1157,343 @@
   },
   "charleville-mezieres-france": {
    "id": "Q47383",
-   "hash": "9750e5901d861dd6",
-   "lastmod": "2026-11-17"
+   "hash": "dd0a7ebec024a82e",
+   "lastmod": "2026-12-13"
   },
   "charlotte-north-carolina": {
    "id": "Q16565",
-   "hash": "0caca8f366580f6d",
-   "lastmod": "2026-11-17"
+   "hash": "87ffd98208c79bc5",
+   "lastmod": "2026-12-13"
   },
   "chartres-france": {
    "id": "Q130272",
-   "hash": "12fc433301716d9b",
-   "lastmod": "2026-11-30"
+   "hash": "5c3b6ce72d68b3e6",
+   "lastmod": "2026-12-13"
   },
   "chateau-thierry-france": {
    "id": "Q194145",
-   "hash": "217d1687aa499a81",
-   "lastmod": "2026-11-17"
+   "hash": "12495ca54e591dac",
+   "lastmod": "2026-12-13"
   },
   "chattanooga-tennessee": {
    "id": "Q186702",
-   "hash": "980ff54777a4e36c",
-   "lastmod": "2026-11-17"
+   "hash": "34accd87c3e37c4e",
+   "lastmod": "2026-12-13"
   },
   "chernihiv-ukraine": {
    "id": "Q157053",
-   "hash": "946ae2d6ab7cdc6a",
-   "lastmod": "2026-11-17"
+   "hash": "9d304c9f65406c79",
+   "lastmod": "2026-12-13"
   },
   "chester-england": {
    "id": "Q170263",
-   "hash": "48088f86fdd31359",
-   "lastmod": "2026-11-30"
+   "hash": "67dbd4e85de3de26",
+   "lastmod": "2026-12-13"
   },
   "chiari-italy": {
    "id": "Q103999",
-   "hash": "5e5fca731fefccdb",
-   "lastmod": "2026-11-17"
+   "hash": "ed78d31932c9e71d",
+   "lastmod": "2026-12-13"
   },
   "chicago-illinois": {
    "id": "Q1297",
-   "hash": "2c5db488df16eef2",
-   "lastmod": "2026-11-17"
+   "hash": "c32399bbec211496",
+   "lastmod": "2026-12-13"
   },
   "chieri-italy": {
    "id": "Q9269",
-   "hash": "4522cb6565618a2b",
-   "lastmod": "2026-11-17"
+   "hash": "2acdff5757ef57d6",
+   "lastmod": "2026-12-13"
   },
   "chino-california": {
    "id": "Q506395",
-   "hash": "676bcff2e350c830",
-   "lastmod": "2026-11-17"
+   "hash": "807a35366ae1dc8b",
+   "lastmod": "2026-12-13"
   },
   "chios-greece": {
    "id": "Q160483",
-   "hash": "d2ee0496babf9581",
-   "lastmod": "2026-11-17"
+   "hash": "37bcd5d8e2748b7e",
+   "lastmod": "2026-12-13"
   },
   "chittagong-bangladesh": {
    "id": "Q376749",
-   "hash": "e31f6b0dacca6784",
-   "lastmod": "2026-11-17"
+   "hash": "fed9fb34367202be",
+   "lastmod": "2026-12-13"
   },
   "cholet-france": {
    "id": "Q185066",
-   "hash": "0457366daf8ca2f8",
-   "lastmod": "2026-11-17"
+   "hash": "949d68ae3d75abbe",
+   "lastmod": "2026-12-13"
   },
   "chuncheon-south-korea": {
    "id": "Q42148",
-   "hash": "60ef3f8f978e8ce0",
-   "lastmod": "2026-11-17"
+   "hash": "96d3f031337c1c8c",
+   "lastmod": "2026-12-13"
   },
   "cingoli-italy": {
    "id": "Q73649",
-   "hash": "dfdcaacc55e48207",
-   "lastmod": "2026-11-17"
+   "hash": "25977e8c8448928a",
+   "lastmod": "2026-12-13"
   },
   "cirencester-england": {
    "id": "Q852772",
-   "hash": "6d60c8b99e90d119",
-   "lastmod": "2026-11-30"
+   "hash": "e18c682021187178",
+   "lastmod": "2026-12-13"
   },
   "ciudad-juarez-chihuahua": {
    "id": "Q26590",
-   "hash": "69b17443bb1a4bae",
-   "lastmod": "2026-11-17"
+   "hash": "73a4549d717cb0d8",
+   "lastmod": "2026-12-13"
   },
   "ciudad-real-spain": {
    "id": "Q15093",
-   "hash": "c68d6f1f27dcc587",
-   "lastmod": "2026-11-17"
+   "hash": "6d3f41852b318de2",
+   "lastmod": "2026-12-13"
   },
   "ciudad-rodrigo-spain": {
    "id": "Q820476",
-   "hash": "0db73a166a8d07af",
-   "lastmod": "2026-11-17"
+   "hash": "7b3e0c19ec480c59",
+   "lastmod": "2026-12-13"
   },
   "cividale-del-friuli-italy": {
    "id": "Q53245",
-   "hash": "651aaf24c9d65cec",
-   "lastmod": "2026-11-17"
+   "hash": "7bc07a1ababbcc28",
+   "lastmod": "2026-12-13"
   },
   "clonmel-ireland": {
    "id": "Q217057",
-   "hash": "eb127ab87b0d4cba",
-   "lastmod": "2026-11-17"
+   "hash": "455271b15ce8d423",
+   "lastmod": "2026-12-13"
   },
   "coevorden-netherlands": {
    "id": "Q60453",
-   "hash": "6d413cdcf9db5e51",
-   "lastmod": "2026-11-17"
+   "hash": "ef5694015f7abfe0",
+   "lastmod": "2026-12-13"
   },
   "colchester-england": {
    "id": "Q184163",
-   "hash": "84eb2981feedc8c3",
-   "lastmod": "2026-11-23"
+   "hash": "b99178b4062b95de",
+   "lastmod": "2026-12-13"
   },
   "collecchio-italy": {
    "id": "Q100779",
-   "hash": "37cc787d0c7bebc2",
-   "lastmod": "2026-11-17"
+   "hash": "849f0e601448c3b6",
+   "lastmod": "2026-12-13"
   },
   "collioure-france": {
    "id": "Q254829",
-   "hash": "0a17c1cbb6632341",
-   "lastmod": "2026-11-30"
+   "hash": "f1736e35c6d80591",
+   "lastmod": "2026-12-13"
   },
   "colmar-france": {
    "id": "Q130994",
-   "hash": "ec336c30e9c32dea",
-   "lastmod": "2026-11-30"
+   "hash": "e92cda52436430a0",
+   "lastmod": "2026-12-13"
   },
   "cologne-germany": {
    "id": "Q365",
-   "hash": "f78beab2f0d39518",
-   "lastmod": "2026-11-23"
+   "hash": "9bfbbbffd03c1298",
+   "lastmod": "2026-12-13"
   },
   "colombo-sri-lanka": {
    "id": "Q35381",
-   "hash": "f6ad4e0e34738159",
-   "lastmod": "2026-11-17"
+   "hash": "2a7655e03aba041a",
+   "lastmod": "2026-12-13"
   },
   "colonia-del-sacramento-uruguay": {
    "id": "Q56064",
-   "hash": "1de15ad12b10b753",
-   "lastmod": "2026-11-17"
+   "hash": "19890eb3c085d202",
+   "lastmod": "2026-12-13"
   },
   "colorno-italy": {
    "id": "Q100782",
-   "hash": "5c6797989fbf5249",
-   "lastmod": "2026-11-17"
+   "hash": "4afed609450fcfca",
+   "lastmod": "2026-12-13"
   },
   "compiegne-france": {
    "id": "Q180871",
-   "hash": "ac97d1354c41f421",
-   "lastmod": "2026-11-17"
+   "hash": "1854e1a92c7c0ea0",
+   "lastmod": "2026-12-13"
   },
   "compton-california": {
    "id": "Q487119",
-   "hash": "9000a6dd13eb6977",
-   "lastmod": "2026-11-30"
+   "hash": "987077eb24587a39",
+   "lastmod": "2026-12-13"
   },
   "concepcion-chile": {
    "id": "Q1880",
-   "hash": "d850f3c4928e5b9f",
-   "lastmod": "2026-11-17"
+   "hash": "74781b637136c2b4",
+   "lastmod": "2026-12-13"
   },
   "constance-germany": {
    "id": "Q3834",
-   "hash": "430d7c69184c2467",
-   "lastmod": "2026-11-17"
+   "hash": "a40a446d01ca7c36",
+   "lastmod": "2026-12-13"
   },
   "constantine-algeria": {
    "id": "Q187346",
-   "hash": "8a59e2ba7a27bfdc",
-   "lastmod": "2026-11-17"
+   "hash": "5f8b20d0d0252a9a",
+   "lastmod": "2026-12-13"
   },
   "copenhagen-denmark": {
    "id": "Q1748",
-   "hash": "7740e3c9901765ca",
-   "lastmod": "2026-11-30"
+   "hash": "39b74598cffa3104",
+   "lastmod": "2026-12-13"
   },
   "coquitlam-british-columbia": {
    "id": "Q643215",
-   "hash": "4500e9cda874f43c",
-   "lastmod": "2026-11-30"
+   "hash": "5aacfbbc18bffe0a",
+   "lastmod": "2026-12-13"
   },
   "cordoba-spain": {
    "id": "Q5818",
-   "hash": "f93f6a9134ebf2bb",
-   "lastmod": "2026-11-30"
+   "hash": "85c9775ed6e8edfe",
+   "lastmod": "2026-12-13"
   },
   "corfu-greece": {
    "id": "Q205832",
-   "hash": "ac4ba7c37effdb50",
-   "lastmod": "2026-11-23"
+   "hash": "a36e0bb1e82e7afa",
+   "lastmod": "2026-12-13"
   },
   "corinth-greece": {
    "id": "Q103011",
-   "hash": "06fa5f923c563da7",
-   "lastmod": "2026-11-30"
+   "hash": "0c56606e1a6da17d",
+   "lastmod": "2026-12-13"
   },
   "cork-ireland": {
    "id": "Q36647",
-   "hash": "9eeb419ef64087b4",
-   "lastmod": "2026-11-30"
+   "hash": "4ba21c0f2057348e",
+   "lastmod": "2026-12-13"
   },
   "coventry-england": {
    "id": "Q6225",
-   "hash": "95e4a55f12f417fc",
-   "lastmod": "2026-11-17"
+   "hash": "9011dcf7282f4761",
+   "lastmod": "2026-12-13"
   },
   "covina-california": {
    "id": "Q838782",
-   "hash": "a2e69712f6c6a7c1",
-   "lastmod": "2026-11-17"
+   "hash": "e25e8f859465c569",
+   "lastmod": "2026-12-13"
   },
   "craonne-france": {
    "id": "Q839780",
-   "hash": "4d15689e9bccf7e2",
-   "lastmod": "2026-11-17"
+   "hash": "e966a5c2305e8e53",
+   "lastmod": "2026-12-13"
   },
   "creil-france": {
    "id": "Q331087",
-   "hash": "3d4cfea239cf83eb",
-   "lastmod": "2026-11-17"
+   "hash": "db304240447d03f4",
+   "lastmod": "2026-12-13"
   },
   "crema-italy": {
    "id": "Q42793",
-   "hash": "a02ccf2c538c1206",
-   "lastmod": "2026-11-17"
+   "hash": "16412505cdcb3dff",
+   "lastmod": "2026-12-13"
   },
   "cremona-italy": {
    "id": "Q6231",
-   "hash": "d97738d93669df91",
-   "lastmod": "2026-11-17"
+   "hash": "aa0e629bed5d9ab9",
+   "lastmod": "2026-12-13"
   },
   "crozon-france": {
    "id": "Q218058",
-   "hash": "2e5e706eb7c6681a",
-   "lastmod": "2026-11-23"
+   "hash": "c6cf27a518d9644a",
+   "lastmod": "2026-12-13"
   },
   "ctesiphon-iraq": {
    "id": "Q192541",
-   "hash": "f87adc1887c0f56a",
-   "lastmod": "2026-11-23"
+   "hash": "4cf4d106a70dc953",
+   "lastmod": "2026-12-13"
   },
   "cuddalore-tamil-nadu": {
    "id": "Q279951",
-   "hash": "bf767e525653717a",
-   "lastmod": "2026-11-17"
+   "hash": "d11865e30a9bada8",
+   "lastmod": "2026-12-13"
   },
   "cullera-spain": {
    "id": "Q986733",
-   "hash": "c7334a70c049a543",
-   "lastmod": "2026-11-23"
+   "hash": "18b26c4ec8ac016f",
+   "lastmod": "2026-12-13"
   },
   "cumae-italy": {
    "id": "Q243456",
-   "hash": "1a86f99572b971f6",
-   "lastmod": "2026-11-30"
+   "hash": "55ee69ecfb36a533",
+   "lastmod": "2026-12-13"
   },
   "cuneo-italy": {
    "id": "Q5968",
-   "hash": "2118a16279280675",
-   "lastmod": "2026-11-17"
+   "hash": "65a8e6a91bdac4d4",
+   "lastmod": "2026-12-13"
   },
   "cusco-peru": {
    "id": "Q5582862",
-   "hash": "9e542f14df964cd8",
-   "lastmod": "2026-11-30"
+   "hash": "498a3945248fc91a",
+   "lastmod": "2026-12-13"
   },
   "czestochowa-poland": {
    "id": "Q103217",
-   "hash": "f323c475b6150ee5",
-   "lastmod": "2026-11-17"
+   "hash": "1472b2eb284bc6ac",
+   "lastmod": "2026-12-13"
   },
   "dachau-germany": {
    "id": "Q7077",
-   "hash": "8f9f6ca62ac10fd4",
-   "lastmod": "2026-11-30"
+   "hash": "7cce059be688bd51",
+   "lastmod": "2026-12-13"
   },
   "dakar-senegal": {
    "id": "Q3718",
-   "hash": "8f45c53a96f8e609",
-   "lastmod": "2026-11-17"
+   "hash": "ed0fc59d6085f12d",
+   "lastmod": "2026-12-13"
   },
   "dallas-georgia": {
    "id": "Q1003667",
-   "hash": "7b9159cd94a86080",
-   "lastmod": "2026-11-17"
+   "hash": "322db91d4fb46260",
+   "lastmod": "2026-12-13"
   },
   "dallas-texas": {
    "id": "Q16557",
-   "hash": "ed8ff78ff771896b",
-   "lastmod": "2026-11-23"
+   "hash": "f271f13c2b7a1237",
+   "lastmod": "2026-12-13"
   },
   "dalton-georgia": {
    "id": "Q996830",
-   "hash": "5b09bfac8180809a",
-   "lastmod": "2026-11-17"
+   "hash": "6475912365e47ff5",
+   "lastmod": "2026-12-13"
   },
   "damascus-syria": {
    "id": "Q3766",
-   "hash": "0792323c378b2196",
-   "lastmod": "2026-11-30"
+   "hash": "6007e45a3f165992",
+   "lastmod": "2026-12-13"
   },
   "damietta-egypt": {
    "id": "Q189383",
-   "hash": "e3f60f940c0f710d",
-   "lastmod": "2026-11-17"
+   "hash": "067eec6d392a6742",
+   "lastmod": "2026-12-13"
   },
   "damme-belgium": {
    "id": "Q323408",
-   "hash": "4e56f5db4a366a75",
-   "lastmod": "2026-11-17"
+   "hash": "1540a6f8ca083691",
+   "lastmod": "2026-12-13"
   },
   "daugavpils-latvia": {
    "id": "Q80021",
-   "hash": "de9b6d5759138f1b",
-   "lastmod": "2026-11-17"
+   "hash": "665fa9601a34b80a",
+   "lastmod": "2026-12-13"
   },
   "dearborn-michigan": {
    "id": "Q430464",
-   "hash": "76f18c097449346b",
-   "lastmod": "2026-11-23"
+   "hash": "5d0b4c42f07cffbc",
+   "lastmod": "2026-12-13"
   },
   "dego-italy": {
    "id": "Q270723",
-   "hash": "f523fcbe7143db26",
-   "lastmod": "2026-11-17"
+   "hash": "8f945749f84dc303",
+   "lastmod": "2026-12-13"
   },
   "deir-ez-zor-syria": {
    "id": "Q239097",
-   "hash": "a9f4a5fc36de9757",
-   "lastmod": "2026-11-17"
+   "hash": "b89b8f5d23412670",
+   "lastmod": "2026-12-13"
   },
   "delhi-national-capital-territory-of-delhi": {
    "id": "Q1353",
@@ -1497,18 +1502,18 @@
   },
   "den-helder-netherlands": {
    "id": "Q9911",
-   "hash": "ba7c4240fcca79b5",
-   "lastmod": "2026-11-30"
+   "hash": "cfd1b2703b1357bc",
+   "lastmod": "2026-12-13"
   },
   "depok-indonesia": {
    "id": "Q10396",
-   "hash": "dd0e8ac3f7e5194c",
-   "lastmod": "2026-11-23"
+   "hash": "57ec82dcb0efbf99",
+   "lastmod": "2026-12-13"
   },
   "derry-northern-ireland": {
    "id": "Q163584",
-   "hash": "63d59b151a33fc02",
-   "lastmod": "2026-11-17"
+   "hash": "4fc4ba49f84280e2",
+   "lastmod": "2026-12-13"
   },
   "desio-italy": {
    "id": "Q40416",
@@ -1517,33 +1522,33 @@
   },
   "detroit-michigan": {
    "id": "Q12439",
-   "hash": "6d6b464290469f36",
-   "lastmod": "2026-11-23"
+   "hash": "4f775ef8fa4c1ace",
+   "lastmod": "2026-12-13"
   },
   "deventer-netherlands": {
    "id": "Q10001",
-   "hash": "a6c1f564cea48e1b",
-   "lastmod": "2026-11-17"
+   "hash": "70be1cc6668b6376",
+   "lastmod": "2026-12-13"
   },
   "dhaka-bangladesh": {
    "id": "Q1354",
-   "hash": "e1fea0283930659f",
-   "lastmod": "2026-11-17"
+   "hash": "42a8705e72530a1b",
+   "lastmod": "2026-12-13"
   },
   "dieppe-france": {
    "id": "Q183557",
-   "hash": "d34c3152aba7252b",
-   "lastmod": "2026-11-30"
+   "hash": "afccde20d7df9a95",
+   "lastmod": "2026-12-13"
   },
   "diest-belgium": {
    "id": "Q743236",
-   "hash": "16792fcbbe3cfa6e",
-   "lastmod": "2026-11-30"
+   "hash": "c29b0e9a7f7d5223",
+   "lastmod": "2026-12-13"
   },
   "dieuze-france": {
    "id": "Q22695",
-   "hash": "5edbeef79b5de65f",
-   "lastmod": "2026-11-17"
+   "hash": "897d6e99e762e777",
+   "lastmod": "2026-12-13"
   },
   "diksmuide-belgium": {
    "id": "Q215244",
@@ -1552,43 +1557,43 @@
   },
   "dinant-belgium": {
    "id": "Q108247",
-   "hash": "9178b2d15b31187d",
-   "lastmod": "2026-11-17"
+   "hash": "01a291c6d65be151",
+   "lastmod": "2026-12-13"
   },
   "diriyah-saudi-arabia": {
    "id": "Q277505",
-   "hash": "49e8b06796c09100",
-   "lastmod": "2026-11-30"
+   "hash": "9da5b9d69e7c3333",
+   "lastmod": "2026-12-13"
   },
   "diyarbak-r-turkey": {
    "id": "Q83387",
-   "hash": "da3e9f5788ecd314",
-   "lastmod": "2026-11-17"
+   "hash": "7ead86426185d555",
+   "lastmod": "2026-12-13"
   },
   "doboj-bosnia-and-herzegovina": {
    "id": "Q169247",
-   "hash": "e807dccb414157ed",
-   "lastmod": "2026-11-17"
+   "hash": "b9251644b58cf68a",
+   "lastmod": "2026-12-13"
   },
   "donauworth-germany": {
    "id": "Q53742",
-   "hash": "ac4fea646b6d5135",
-   "lastmod": "2026-11-17"
+   "hash": "deae196cffc04dbb",
+   "lastmod": "2026-12-13"
   },
   "donetsk-ukraine": {
    "id": "Q43070",
-   "hash": "e16bd065da607423",
-   "lastmod": "2026-11-17"
+   "hash": "d8e676b9cb74feff",
+   "lastmod": "2026-12-13"
   },
   "dordrecht-netherlands": {
    "id": "Q26421",
-   "hash": "e60dbafe62243015",
-   "lastmod": "2026-11-17"
+   "hash": "6ebd8542fdc01251",
+   "lastmod": "2026-12-13"
   },
   "dortmund-germany": {
    "id": "Q1295",
-   "hash": "79db0cfb8fc7133a",
-   "lastmod": "2026-11-17"
+   "hash": "c4c7582802f53518",
+   "lastmod": "2026-12-13"
   },
   "douai-france": {
    "id": "Q193826",
@@ -1602,188 +1607,188 @@
   },
   "dover-england": {
    "id": "Q179224",
-   "hash": "cc39a81a9b908a2c",
-   "lastmod": "2026-11-30"
+   "hash": "e3f1426800880dd6",
+   "lastmod": "2026-12-13"
   },
   "dresden-germany": {
    "id": "Q1731",
-   "hash": "6318af3626719073",
-   "lastmod": "2026-11-30"
+   "hash": "67b26fe9fad71327",
+   "lastmod": "2026-12-13"
   },
   "dreux-france": {
    "id": "Q142410",
-   "hash": "1014cc3b046130ed",
-   "lastmod": "2026-11-30"
+   "hash": "a83dbd0dce78af3c",
+   "lastmod": "2026-12-13"
   },
   "drogheda-ireland": {
    "id": "Q207223",
-   "hash": "079787b27f1831f7",
-   "lastmod": "2026-11-17"
+   "hash": "f76e596fa9cf4b4a",
+   "lastmod": "2026-12-13"
   },
   "dublin-ireland": {
    "id": "Q1761",
-   "hash": "bed97d361f9012ca",
-   "lastmod": "2026-11-17"
+   "hash": "66a63a1bff59dd91",
+   "lastmod": "2026-12-13"
   },
   "dubrovnik-croatia": {
    "id": "Q1722",
-   "hash": "1e77a7894766a691",
-   "lastmod": "2026-11-17"
+   "hash": "a46c277c1378fefb",
+   "lastmod": "2026-12-13"
   },
   "duisburg-germany": {
    "id": "Q2100",
-   "hash": "ba50c738a4cbda5b",
-   "lastmod": "2026-11-23"
+   "hash": "66a15947574dc4ff",
+   "lastmod": "2026-12-13"
   },
   "dumbarton-scotland": {
    "id": "Q34779",
-   "hash": "88b57140a63d9c47",
-   "lastmod": "2026-11-30"
+   "hash": "8926df867cd6d794",
+   "lastmod": "2026-12-13"
   },
   "dunkirk-france": {
    "id": "Q45797",
-   "hash": "2fce9dfe7fa51c0d",
-   "lastmod": "2026-11-17"
+   "hash": "ed96cb31901f63b1",
+   "lastmod": "2026-12-13"
   },
   "durango-spain": {
    "id": "Q732094",
-   "hash": "0f49c724a503f22d",
-   "lastmod": "2026-11-30"
+   "hash": "f1fa4929bfb7bfdf",
+   "lastmod": "2026-12-13"
   },
   "duren-germany": {
    "id": "Q1884",
-   "hash": "1e8d621b7618a668",
-   "lastmod": "2026-11-17"
+   "hash": "e3a32b93dd16efd0",
+   "lastmod": "2026-12-13"
   },
   "durham-england": {
    "id": "Q179815",
-   "hash": "d336503bd134e136",
-   "lastmod": "2026-11-23"
+   "hash": "8c6e5d2c916d2468",
+   "lastmod": "2026-12-13"
   },
   "durres-albania": {
    "id": "Q83285",
-   "hash": "8407073c3ad1d747",
-   "lastmod": "2026-11-17"
+   "hash": "adddb03ca2fec2a7",
+   "lastmod": "2026-12-13"
   },
   "ecatepec-de-morelos-municipality-state-of-mexico": {
    "id": "Q15121208",
-   "hash": "cba14f2f10a30632",
-   "lastmod": "2026-11-17"
+   "hash": "1c6ddfe8b6684c62",
+   "lastmod": "2026-12-13"
   },
   "ecser-hungary": {
    "id": "Q30317",
-   "hash": "0fd19ab499a86cbd",
-   "lastmod": "2026-11-30"
+   "hash": "3837cfb8d1d5a25f",
+   "lastmod": "2026-12-13"
   },
   "ede-netherlands": {
    "id": "Q26555",
-   "hash": "cb0c37afe5333b08",
-   "lastmod": "2026-11-17"
+   "hash": "0c58e06dc78cceeb",
+   "lastmod": "2026-12-13"
   },
   "edessa-turkey": {
    "id": "Q1190403",
-   "hash": "bc0d5dac39993cb8",
-   "lastmod": "2026-11-17"
+   "hash": "318840ab54d781cb",
+   "lastmod": "2026-12-13"
   },
   "edinburgh-scotland": {
    "id": "Q23436",
-   "hash": "b1b2736f0073f26d",
-   "lastmod": "2026-11-23"
+   "hash": "a3e5d9f401e369bd",
+   "lastmod": "2026-12-13"
   },
   "edirne-turkey": {
    "id": "Q43387",
-   "hash": "d260ef61a27cafe4",
-   "lastmod": "2026-11-17"
+   "hash": "20e8536822fd7457",
+   "lastmod": "2026-12-13"
   },
   "eger-hungary": {
    "id": "Q167109",
-   "hash": "39ad5c11bf2083a1",
-   "lastmod": "2026-11-30"
+   "hash": "f1e7708d31207ec4",
+   "lastmod": "2026-12-13"
   },
   "eilat-israel": {
    "id": "Q134762",
-   "hash": "f712c2a0694f9af0",
-   "lastmod": "2026-11-17"
+   "hash": "adc3bc2f2b75a57a",
+   "lastmod": "2026-12-13"
   },
   "eindhoven-netherlands": {
    "id": "Q9832",
-   "hash": "bf6c9ce6e873fa23",
-   "lastmod": "2026-11-17"
+   "hash": "27b25c62ca9ea56c",
+   "lastmod": "2026-12-13"
   },
   "elvas-portugal": {
    "id": "Q243849",
-   "hash": "1ada86e7870c7269",
-   "lastmod": "2026-11-17"
+   "hash": "53535a70fc587d69",
+   "lastmod": "2026-12-13"
   },
   "emmendingen-germany": {
    "id": "Q494521",
-   "hash": "6295dce6e5f58604",
-   "lastmod": "2026-11-17"
+   "hash": "07e1dab27af0478d",
+   "lastmod": "2026-12-13"
   },
   "engen-germany": {
    "id": "Q515527",
-   "hash": "48b446a085352012",
-   "lastmod": "2026-11-17"
+   "hash": "60e202017be93a65",
+   "lastmod": "2026-12-13"
   },
   "enniskillen-northern-ireland": {
    "id": "Q990109",
-   "hash": "8831e416f6c7a7f8",
-   "lastmod": "2026-11-17"
+   "hash": "082e66410e722502",
+   "lastmod": "2026-12-13"
   },
   "eretria-greece": {
    "id": "Q320367",
-   "hash": "2ad43c27fe6c965d",
-   "lastmod": "2026-11-30"
+   "hash": "6b986c1580b4ef37",
+   "lastmod": "2026-12-13"
   },
   "erzurum-turkey": {
    "id": "Q122803",
-   "hash": "a344aea54c1b7877",
-   "lastmod": "2026-11-30"
+   "hash": "f4743341fc15ffcb",
+   "lastmod": "2026-12-13"
   },
   "esch-sur-alzette-luxembourg": {
    "id": "Q16010",
-   "hash": "53c81904d1bb3e1e",
-   "lastmod": "2026-11-30"
+   "hash": "1112104562d954e7",
+   "lastmod": "2026-12-13"
   },
   "eschweiler-germany": {
    "id": "Q4083",
-   "hash": "ee15fc007e968cfc",
-   "lastmod": "2026-11-17"
+   "hash": "c56df41abe3e68bb",
+   "lastmod": "2026-12-13"
   },
   "esztergom-hungary": {
    "id": "Q171353",
-   "hash": "b1852c9efbd847d0",
-   "lastmod": "2026-11-30"
+   "hash": "2de5a500df5aef1d",
+   "lastmod": "2026-12-13"
   },
   "etreux-france": {
    "id": "Q1016867",
-   "hash": "4d7e8449209dcbf5",
-   "lastmod": "2026-11-17"
+   "hash": "23f34366782cbfce",
+   "lastmod": "2026-12-13"
   },
   "euskirchen-germany": {
    "id": "Q4074",
-   "hash": "ca13a0d95c147ef9",
-   "lastmod": "2026-11-17"
+   "hash": "774da19c83095375",
+   "lastmod": "2026-12-13"
   },
   "evanston-illinois": {
    "id": "Q462799",
-   "hash": "4001cbf353434405",
-   "lastmod": "2026-11-17"
+   "hash": "e917d7aaade2651b",
+   "lastmod": "2026-12-13"
   },
   "evry-france": {
    "id": "Q192393",
-   "hash": "30877c8844d3f5c3",
-   "lastmod": "2026-11-30"
+   "hash": "23c7d80aee6a93dd",
+   "lastmod": "2026-12-13"
   },
   "exeter-england": {
    "id": "Q134672",
-   "hash": "09a5578fa17a95bf",
-   "lastmod": "2026-11-30"
+   "hash": "cf2f21262e71f5fe",
+   "lastmod": "2026-12-13"
   },
   "faenza-italy": {
    "id": "Q52981",
-   "hash": "c81a2d6b24c6f140",
-   "lastmod": "2026-11-30"
+   "hash": "904b711a066d2a94",
+   "lastmod": "2026-12-13"
   },
   "fairfax-virginia": {
    "id": "Q501785",
@@ -1792,38 +1797,38 @@
   },
   "falaise-france": {
    "id": "Q193306",
-   "hash": "449255893d729c0c",
-   "lastmod": "2026-11-30"
+   "hash": "1491fad2c882074b",
+   "lastmod": "2026-12-13"
   },
   "falkirk-scotland": {
    "id": "Q623687",
-   "hash": "021c39fb806d3e40",
-   "lastmod": "2026-11-17"
+   "hash": "4b0ad65f0e1b44f9",
+   "lastmod": "2026-12-13"
   },
   "fallujah-iraq": {
    "id": "Q191170",
-   "hash": "2ee0e00419aff598",
-   "lastmod": "2026-11-30"
+   "hash": "50ff87c639e185dd",
+   "lastmod": "2026-12-13"
   },
   "famagusta-cyprus": {
    "id": "Q193190",
-   "hash": "362f981851a7e14d",
-   "lastmod": "2026-11-17"
+   "hash": "2eae64e052a81652",
+   "lastmod": "2026-12-13"
   },
   "fayetteville-arkansas": {
    "id": "Q219526",
-   "hash": "e3d46c23a0c86847",
-   "lastmod": "2026-11-17"
+   "hash": "0ca2587d937230fc",
+   "lastmod": "2026-12-13"
   },
   "feldkirch-austria": {
    "id": "Q183104",
-   "hash": "f483e6c05c5aaf0a",
-   "lastmod": "2026-11-30"
+   "hash": "f2a76387061082b2",
+   "lastmod": "2026-12-13"
   },
   "ferrol-spain": {
    "id": "Q485329",
-   "hash": "2e4d05ebada65114",
-   "lastmod": "2026-11-23"
+   "hash": "a7e59c4a497ebccb",
+   "lastmod": "2026-12-13"
   },
   "festubert-france": {
    "id": "Q1030579",
@@ -1832,148 +1837,148 @@
   },
   "fez-morocco": {
    "id": "Q80985",
-   "hash": "76921aef6062fc37",
-   "lastmod": "2026-11-30"
+   "hash": "6c085c4c557c3d14",
+   "lastmod": "2026-12-13"
   },
   "figueres-spain": {
    "id": "Q6839",
-   "hash": "5b11dd5e5d1413a9",
-   "lastmod": "2026-11-30"
+   "hash": "91818a448d3e1ee4",
+   "lastmod": "2026-12-13"
   },
   "fismes-france": {
    "id": "Q1214970",
-   "hash": "6a35303eb80f4d42",
-   "lastmod": "2026-11-17"
+   "hash": "54a4be1525e76c45",
+   "lastmod": "2026-12-13"
   },
   "flirey-france": {
    "id": "Q1002667",
-   "hash": "d9416d80f56b5238",
-   "lastmod": "2026-11-30"
+   "hash": "b9022af74da7e012",
+   "lastmod": "2026-12-13"
   },
   "florence-italy": {
    "id": "Q2044",
-   "hash": "d6554efcf19d1b8b",
-   "lastmod": "2026-11-30"
+   "hash": "c211b74f7dfa96bb",
+   "lastmod": "2026-12-13"
   },
   "florina-greece": {
    "id": "Q202272",
-   "hash": "8830d8496319801d",
-   "lastmod": "2026-11-23"
+   "hash": "6037fb0c7408ab12",
+   "lastmod": "2026-12-13"
   },
   "focsani-romania": {
    "id": "Q192265",
-   "hash": "5b3f08c7339625a3",
-   "lastmod": "2026-11-17"
+   "hash": "759e296f9d7253f5",
+   "lastmod": "2026-12-13"
   },
   "fontainebleau-france": {
    "id": "Q182872",
-   "hash": "5cd20a53c3856001",
-   "lastmod": "2026-11-30"
+   "hash": "9d7eb8c1007750bc",
+   "lastmod": "2026-12-13"
   },
   "forli-italy": {
    "id": "Q13367",
-   "hash": "f77b78ef6e12ab30",
-   "lastmod": "2026-11-17"
+   "hash": "f154fc8ec5693765",
+   "lastmod": "2026-12-13"
   },
   "fort-de-france-france": {
    "id": "Q81621",
-   "hash": "b1792c329002c173",
-   "lastmod": "2026-11-30"
+   "hash": "269d987b0b9d8753",
+   "lastmod": "2026-12-13"
   },
   "fort-louis-france": {
    "id": "Q21559",
-   "hash": "4aacdf407e882890",
-   "lastmod": "2026-11-17"
+   "hash": "f96b0f75c6e354cf",
+   "lastmod": "2026-12-13"
   },
   "fort-smith-arkansas": {
    "id": "Q79535",
-   "hash": "34f45197220ed392",
-   "lastmod": "2026-11-17"
+   "hash": "eb12d8e9b337f7dd",
+   "lastmod": "2026-12-13"
   },
   "fort-william-scotland": {
    "id": "Q848909",
-   "hash": "7c866754277e9bf4",
-   "lastmod": "2026-11-17"
+   "hash": "28661dedeb460b71",
+   "lastmod": "2026-12-13"
   },
   "foshan-people-s-republic-of-china": {
    "id": "Q34412",
-   "hash": "cf4b4828543c9894",
-   "lastmod": "2026-11-23"
+   "hash": "dcd3b218942849c3",
+   "lastmod": "2026-12-13"
   },
   "fougeres-france": {
    "id": "Q4043",
-   "hash": "371b5478dcddae80",
-   "lastmod": "2026-11-30"
+   "hash": "a90b6c9668d4086b",
+   "lastmod": "2026-12-13"
   },
   "frankfurt-germany": {
    "id": "Q1794",
-   "hash": "84c7859531f3c5e4",
-   "lastmod": "2026-11-17"
+   "hash": "234fcc82fed4d967",
+   "lastmod": "2026-12-13"
   },
   "franklin-tennessee": {
    "id": "Q984264",
-   "hash": "e1e7ee2440884ce1",
-   "lastmod": "2026-11-23"
+   "hash": "6449a6b1b2c3c929",
+   "lastmod": "2026-12-13"
   },
   "frascati-italy": {
    "id": "Q190963",
-   "hash": "087a38c87039be4f",
-   "lastmod": "2026-11-30"
+   "hash": "651ee0e0e0016642",
+   "lastmod": "2026-12-13"
   },
   "fredericia-denmark": {
    "id": "Q21181",
-   "hash": "97db4635cb83d3c2",
-   "lastmod": "2026-11-17"
+   "hash": "3e189689f51cb038",
+   "lastmod": "2026-12-13"
   },
   "fredericksburg-virginia": {
    "id": "Q492342",
-   "hash": "f142c5408f087124",
-   "lastmod": "2026-11-17"
+   "hash": "2d8d8c8d147557c1",
+   "lastmod": "2026-12-13"
   },
   "fucecchio-italy": {
    "id": "Q82699",
-   "hash": "28debdc431da2e06",
-   "lastmod": "2026-11-30"
+   "hash": "86c70df5cf694171",
+   "lastmod": "2026-12-13"
   },
   "funchal-portugal": {
    "id": "Q25444",
-   "hash": "645cc8d16b697e6c",
-   "lastmod": "2026-11-17"
+   "hash": "f07e7a2efa33253a",
+   "lastmod": "2026-12-13"
   },
   "g-ogow-poland": {
    "id": "Q66013",
-   "hash": "bcb9f87fb50721d0",
-   "lastmod": "2026-11-17"
+   "hash": "e610de2dd5b5b003",
+   "lastmod": "2026-12-13"
   },
   "gaeta-italy": {
    "id": "Q128089",
-   "hash": "b9527ee730a49763",
-   "lastmod": "2026-11-17"
+   "hash": "dffaf38ade243d0f",
+   "lastmod": "2026-12-13"
   },
   "galveston-texas": {
    "id": "Q135744",
-   "hash": "3505f77ae1559a70",
-   "lastmod": "2026-11-17"
+   "hash": "614bf19e937ec9cf",
+   "lastmod": "2026-12-13"
   },
   "galway-ireland": {
    "id": "Q129610",
-   "hash": "7b53cbe57ee45245",
-   "lastmod": "2026-11-17"
+   "hash": "8bc2fbaecec3f7e9",
+   "lastmod": "2026-12-13"
   },
   "ganja-azerbaijan": {
    "id": "Q131290",
-   "hash": "eb2a192caeddeef0",
-   "lastmod": "2026-11-23"
+   "hash": "5edd1a67a2c2b81b",
+   "lastmod": "2026-12-13"
   },
   "gao-mali": {
    "id": "Q188904",
-   "hash": "340253936b5577f7",
-   "lastmod": "2026-11-17"
+   "hash": "61853ae586cf9d3a",
+   "lastmod": "2026-12-13"
   },
   "garni-armenia": {
    "id": "Q1010273",
-   "hash": "715b5b0d241fc1fc",
-   "lastmod": "2026-11-30"
+   "hash": "ffd3a0f9d8e3d41e",
+   "lastmod": "2026-12-13"
   },
   "gaza-city-palestine": {
    "id": "Q47492",
@@ -1982,28 +1987,28 @@
   },
   "gaziantep-turkey": {
    "id": "Q93338",
-   "hash": "a2294992844cebbe",
-   "lastmod": "2026-11-17"
+   "hash": "f9dc13f10639c97a",
+   "lastmod": "2026-12-13"
   },
   "gdansk-poland": {
    "id": "Q1792",
-   "hash": "a7103329a9a88f46",
-   "lastmod": "2026-11-30"
+   "hash": "6f0cb2b76f7d2e25",
+   "lastmod": "2026-12-13"
   },
   "gdynia-poland": {
    "id": "Q385",
-   "hash": "edf253d30afbcd55",
-   "lastmod": "2026-11-30"
+   "hash": "10ea2b694cb59eac",
+   "lastmod": "2026-12-13"
   },
   "geel-belgium": {
    "id": "Q464454",
-   "hash": "295dd357e2370bc6",
-   "lastmod": "2026-11-23"
+   "hash": "2d36b0c9ca8f8126",
+   "lastmod": "2026-12-13"
   },
   "geertruidenberg-netherlands": {
    "id": "Q9834",
-   "hash": "3ed10d0cc7d5e1bb",
-   "lastmod": "2026-11-17"
+   "hash": "f886aff57a3fc149",
+   "lastmod": "2026-12-13"
   },
   "gembloux-belgium": {
    "id": "Q223927",
@@ -2012,18 +2017,18 @@
   },
   "geneva-switzerland": {
    "id": "Q71",
-   "hash": "2e305460bfa8c6bb",
-   "lastmod": "2026-11-30"
+   "hash": "ebbc7e8409548e20",
+   "lastmod": "2026-12-13"
   },
   "genoa-italy": {
    "id": "Q1449",
-   "hash": "e4d0794b7062d036",
-   "lastmod": "2026-11-23"
+   "hash": "e9f86a96cd114dca",
+   "lastmod": "2026-12-13"
   },
   "genola-italy": {
    "id": "Q20092",
-   "hash": "9705e74c2a5e1f5d",
-   "lastmod": "2026-11-17"
+   "hash": "5b94340623df84aa",
+   "lastmod": "2026-12-13"
   },
   "getafe-spain": {
    "id": "Q8802",
@@ -2042,8 +2047,8 @@
   },
   "ghent-belgium": {
    "id": "Q1296",
-   "hash": "8ee20a672ffa9597",
-   "lastmod": "2026-11-30"
+   "hash": "9eb7319b23c89832",
+   "lastmod": "2026-12-13"
   },
   "gibraltar-united-kingdom": {
    "id": "Q1410",
@@ -2052,48 +2057,48 @@
   },
   "gifu-japan": {
    "id": "Q45798",
-   "hash": "2fb33253de246976",
-   "lastmod": "2026-11-30"
+   "hash": "f327ed31d8b42067",
+   "lastmod": "2026-12-13"
   },
   "girona-spain": {
    "id": "Q7038",
-   "hash": "32152887125b7040",
-   "lastmod": "2026-11-30"
+   "hash": "62ed2d750e9f976a",
+   "lastmod": "2026-12-13"
   },
   "giurgiu-romania": {
    "id": "Q202351",
-   "hash": "cede717021525090",
-   "lastmod": "2026-11-17"
+   "hash": "c15eba73822eb95d",
+   "lastmod": "2026-12-13"
   },
   "gjakova-kosovo": {
    "id": "Q474651",
-   "hash": "1919e3c6a93ddc51",
-   "lastmod": "2026-11-17"
+   "hash": "a56dbc7e4fd82ebf",
+   "lastmod": "2026-12-13"
   },
   "glasgow-scotland": {
    "id": "Q4093",
-   "hash": "1a28a80bd67b8e13",
-   "lastmod": "2026-11-17"
+   "hash": "bea6ab8d1f0d3372",
+   "lastmod": "2026-12-13"
   },
   "gloucester-england": {
    "id": "Q170497",
-   "hash": "a9f6a3c9744501c2",
-   "lastmod": "2026-11-30"
+   "hash": "3b3e73cf47d12012",
+   "lastmod": "2026-12-13"
   },
   "gloucester-massachusetts": {
    "id": "Q49156",
-   "hash": "a965c85fc4264ba3",
-   "lastmod": "2026-11-17"
+   "hash": "27a2dade02c9b03b",
+   "lastmod": "2026-12-13"
   },
   "gobekli-tepe-turkey": {
    "id": "Q214944",
-   "hash": "3cd4b33240f7a771",
-   "lastmod": "2026-11-17"
+   "hash": "3e4cf0e3ab3ea874",
+   "lastmod": "2026-12-13"
   },
   "goes-netherlands": {
    "id": "Q81220",
-   "hash": "7a22eb1623cca8c3",
-   "lastmod": "2026-11-30"
+   "hash": "dd20a046e190db34",
+   "lastmod": "2026-12-13"
   },
   "goito-italy": {
    "id": "Q42945",
@@ -2102,53 +2107,53 @@
   },
   "gorazde-bosnia-and-herzegovina": {
    "id": "Q504058",
-   "hash": "00b48371396d30c7",
-   "lastmod": "2026-11-17"
+   "hash": "f109e8d0136181ef",
+   "lastmod": "2026-12-13"
   },
   "gorizia-italy": {
    "id": "Q6596",
-   "hash": "a8975635c73a54b9",
-   "lastmod": "2026-11-17"
+   "hash": "c0d5e4340b50e034",
+   "lastmod": "2026-12-13"
   },
   "gospic-croatia": {
    "id": "Q319276",
-   "hash": "239f31487eae32ba",
-   "lastmod": "2026-11-17"
+   "hash": "8bfc3bc210fabe31",
+   "lastmod": "2026-12-13"
   },
   "gothenburg-sweden": {
    "id": "Q25287",
-   "hash": "5659d70dffcbb861",
-   "lastmod": "2026-11-30"
+   "hash": "c5f03bd893e4d04f",
+   "lastmod": "2026-12-13"
   },
   "gouda-netherlands": {
    "id": "Q84125",
-   "hash": "d7f18c068c3ec411",
-   "lastmod": "2026-11-17"
+   "hash": "145e5fd7de447717",
+   "lastmod": "2026-12-13"
   },
   "goyang-south-korea": {
    "id": "Q42061",
-   "hash": "1f597795f0e5fef7",
-   "lastmod": "2026-11-30"
+   "hash": "ae454d021346f994",
+   "lastmod": "2026-12-13"
   },
   "granada-spain": {
    "id": "Q8810",
-   "hash": "4d86b8575827e0ab",
-   "lastmod": "2026-11-23"
+   "hash": "8da346a239963126",
+   "lastmod": "2026-12-13"
   },
   "granollers-spain": {
    "id": "Q15420",
-   "hash": "b164cd98763d25ad",
-   "lastmod": "2026-11-23"
+   "hash": "f2949da67ceb5562",
+   "lastmod": "2026-12-13"
   },
   "granville-france": {
    "id": "Q333559",
-   "hash": "bd0c554da0c6efde",
-   "lastmod": "2026-11-30"
+   "hash": "5d88e7a3b04a760f",
+   "lastmod": "2026-12-13"
   },
   "grave-netherlands": {
    "id": "Q9839",
-   "hash": "21e52f7cc29677b4",
-   "lastmod": "2026-11-17"
+   "hash": "6a8b273ba7177dad",
+   "lastmod": "2026-12-13"
   },
   "gravelines-france": {
    "id": "Q323399",
@@ -2157,73 +2162,73 @@
   },
   "greensboro-north-carolina": {
    "id": "Q49238",
-   "hash": "a9697a0e7e3eb088",
-   "lastmod": "2026-11-17"
+   "hash": "1459a79e39c8f00e",
+   "lastmod": "2026-12-13"
   },
   "groenlo-netherlands": {
    "id": "Q72991",
-   "hash": "a39890779342c7ea",
-   "lastmod": "2026-11-17"
+   "hash": "be373e7f893fb8d8",
+   "lastmod": "2026-12-13"
   },
   "groix-france": {
    "id": "Q70086",
-   "hash": "fdaf9bd7a97ad247",
-   "lastmod": "2026-11-17"
+   "hash": "33f07d48aff7414a",
+   "lastmod": "2026-12-13"
   },
   "groningen-netherlands": {
    "id": "Q749",
-   "hash": "f9d90583514b77d0",
-   "lastmod": "2026-11-30"
+   "hash": "4b379c701dad0a32",
+   "lastmod": "2026-12-13"
   },
   "grozny-russia": {
    "id": "Q5196",
-   "hash": "c3530952197ff563",
-   "lastmod": "2026-11-30"
+   "hash": "0c55e21c3d72b528",
+   "lastmod": "2026-12-13"
   },
   "grudziadz-poland": {
    "id": "Q123511",
-   "hash": "b1bcedfa59017098",
-   "lastmod": "2026-11-17"
+   "hash": "c5316c4ad1d50f97",
+   "lastmod": "2026-12-13"
   },
   "guangzhou-people-s-republic-of-china": {
    "id": "Q16572",
-   "hash": "cc2708b8077ad302",
-   "lastmod": "2026-11-23"
+   "hash": "636d1f256bfeb0b7",
+   "lastmod": "2026-12-13"
   },
   "guastalla-italy": {
    "id": "Q111205",
-   "hash": "34d3571ff37fea6a",
-   "lastmod": "2026-11-17"
+   "hash": "dd5bf6208b3c25f5",
+   "lastmod": "2026-12-13"
   },
   "guayaquil-ecuador": {
    "id": "Q43509",
-   "hash": "9cc10929678e1e0c",
-   "lastmod": "2026-11-17"
+   "hash": "2f4c2f9711750b42",
+   "lastmod": "2026-12-13"
   },
   "guernica-spain": {
    "id": "Q189848",
-   "hash": "08419fffb8564456",
-   "lastmod": "2026-11-30"
+   "hash": "94b30b72a7e3bace",
+   "lastmod": "2026-12-13"
   },
   "guidonia-montecelio-italy": {
    "id": "Q242710",
-   "hash": "8937395ca98ce89e",
-   "lastmod": "2026-11-30"
+   "hash": "c05ac3223c714513",
+   "lastmod": "2026-12-13"
   },
   "gunzburg-germany": {
    "id": "Q489685",
-   "hash": "1917bb3cc472d5b5",
-   "lastmod": "2026-11-17"
+   "hash": "d7bc933772567962",
+   "lastmod": "2026-12-13"
   },
   "gyor-hungary": {
    "id": "Q134494",
-   "hash": "94d2738c38196cbf",
-   "lastmod": "2026-11-30"
+   "hash": "9fc5ce93d1f9cac4",
+   "lastmod": "2026-12-13"
   },
   "haarlem-netherlands": {
    "id": "Q9920",
-   "hash": "80cd927c60c99f98",
-   "lastmod": "2026-11-17"
+   "hash": "12dc272862a89822",
+   "lastmod": "2026-12-13"
   },
   "hadera-israel": {
    "id": "Q471886",
@@ -2232,8 +2237,8 @@
   },
   "haguenau-france": {
    "id": "Q22730",
-   "hash": "065aaf71a9b6fb1d",
-   "lastmod": "2026-11-17"
+   "hash": "36055e8ff9844f18",
+   "lastmod": "2026-12-13"
   },
   "haifa-israel": {
    "id": "Q41621",
@@ -2242,8 +2247,8 @@
   },
   "halmstad-sweden": {
    "id": "Q26521",
-   "hash": "da840b546a45bf32",
-   "lastmod": "2026-11-17"
+   "hash": "24bc197f728abb18",
+   "lastmod": "2026-12-13"
   },
   "hama-syria": {
    "id": "Q173545",
@@ -2252,53 +2257,53 @@
   },
   "hamburg-germany": {
    "id": "Q1055",
-   "hash": "2bc332acb8ef42c7",
-   "lastmod": "2026-11-17"
+   "hash": "f220c38322b403f1",
+   "lastmod": "2026-12-13"
   },
   "hampton-virginia": {
    "id": "Q342043",
-   "hash": "2f1e5de96b8ced3e",
-   "lastmod": "2026-11-17"
+   "hash": "86ee7b4327113246",
+   "lastmod": "2026-12-13"
   },
   "hanau-germany": {
    "id": "Q3802",
-   "hash": "ee32150ea24c42c8",
-   "lastmod": "2026-11-30"
+   "hash": "eb3d76a1ac91de0d",
+   "lastmod": "2026-12-13"
   },
   "hanoi-vietnam": {
    "id": "Q1858",
-   "hash": "8b98a22bb143b53e",
-   "lastmod": "2026-11-17"
+   "hash": "8361c326ca4f2470",
+   "lastmod": "2026-12-13"
   },
   "harpers-ferry-west-virginia": {
    "id": "Q985289",
-   "hash": "5579bd465140ad0f",
-   "lastmod": "2026-11-17"
+   "hash": "db97a6d3f6c8a64c",
+   "lastmod": "2026-12-13"
   },
   "harran-turkey": {
    "id": "Q199547",
-   "hash": "ee33433f37e656c8",
-   "lastmod": "2026-11-17"
+   "hash": "34e66b508f62f45f",
+   "lastmod": "2026-12-13"
   },
   "hasakah-syria": {
    "id": "Q311321",
-   "hash": "9d0a5266dfc10661",
-   "lastmod": "2026-11-17"
+   "hash": "1e1f1afba290ec46",
+   "lastmod": "2026-12-13"
   },
   "hasselt-belgium": {
    "id": "Q58780",
-   "hash": "398e1c7409665477",
-   "lastmod": "2026-11-30"
+   "hash": "98ed1e73dcf2d159",
+   "lastmod": "2026-12-13"
   },
   "hastings-england": {
    "id": "Q29245",
-   "hash": "466e9c6534b4080b",
-   "lastmod": "2026-11-30"
+   "hash": "72ff6d01293a2ac9",
+   "lastmod": "2026-12-13"
   },
   "havana-cuba": {
    "id": "Q1563",
-   "hash": "ea2632b8273dcf88",
-   "lastmod": "2026-11-30"
+   "hash": "20b319ffd849edf7",
+   "lastmod": "2026-12-13"
   },
   "havrincourt-france": {
    "id": "Q375743",
@@ -2317,58 +2322,53 @@
   },
   "heerlen-netherlands": {
    "id": "Q9799",
-   "hash": "373dd5af99a019f6",
-   "lastmod": "2026-11-30"
+   "hash": "ff46b4c8e17e1715",
+   "lastmod": "2026-12-13"
   },
   "heidelberg-germany": {
    "id": "Q2966",
-   "hash": "1effde9954f57628",
-   "lastmod": "2026-11-30"
+   "hash": "4d9cffdcae2b450e",
+   "lastmod": "2026-12-13"
   },
   "heilbronn-germany": {
    "id": "Q715",
-   "hash": "baa27db6b0b2080b",
-   "lastmod": "2026-11-30"
-  },
-  "hel-poland": {
-   "id": "Q848973",
-   "hash": "6bd680747c7174fe",
-   "lastmod": "2026-11-30"
+   "hash": "18a08d8fcac282f4",
+   "lastmod": "2026-12-13"
   },
   "helsingborg-sweden": {
    "id": "Q25411",
-   "hash": "aa9b8a50fa7a4d59",
-   "lastmod": "2026-11-17"
+   "hash": "bd27725b642bc434",
+   "lastmod": "2026-12-13"
   },
   "heraklion-greece": {
    "id": "Q160544",
-   "hash": "3f0e4d6b48075433",
-   "lastmod": "2026-11-17"
+   "hash": "ee46ed1cae79b177",
+   "lastmod": "2026-12-13"
   },
   "herat-afghanistan": {
    "id": "Q45313",
-   "hash": "44526c1a0c7d7955",
-   "lastmod": "2026-11-17"
+   "hash": "70a009ea96a3c4b0",
+   "lastmod": "2026-12-13"
   },
   "hereford-england": {
    "id": "Q204720",
-   "hash": "b40fbb28db5a513e",
-   "lastmod": "2026-11-17"
+   "hash": "ebd8997a2cc0816a",
+   "lastmod": "2026-12-13"
   },
   "hiroshima-japan": {
    "id": "Q34664",
-   "hash": "972d4cada20f264c",
-   "lastmod": "2026-11-17"
+   "hash": "8273cd9fa808c134",
+   "lastmod": "2026-12-13"
   },
   "ho-chi-minh-city-vietnam": {
    "id": "Q1854",
-   "hash": "5a0e7f1b7a3a3843",
-   "lastmod": "2026-11-30"
+   "hash": "7daf4b625948bd3b",
+   "lastmod": "2026-12-13"
   },
   "hollabrunn-austria": {
    "id": "Q624352",
-   "hash": "9b31c90a09b004b0",
-   "lastmod": "2026-11-17"
+   "hash": "f7d8c186fe3ba3c1",
+   "lastmod": "2026-12-13"
   },
   "homs-syria": {
    "id": "Q131301",
@@ -2382,98 +2382,93 @@
   },
   "hong-kong-people-s-republic-of-china": {
    "id": "Q8646",
-   "hash": "143111fc8ab2fbe9",
-   "lastmod": "2026-11-23"
+   "hash": "de24dc3a7b8c16f8",
+   "lastmod": "2026-12-13"
   },
   "honiara-solomon-islands": {
    "id": "Q40921",
-   "hash": "d5126d6451494a77",
-   "lastmod": "2026-11-17"
+   "hash": "032a4200eaf48171",
+   "lastmod": "2026-12-13"
   },
   "honolulu-hawaii": {
    "id": "Q18094",
-   "hash": "259a2ac731d96e9b",
-   "lastmod": "2026-11-30"
+   "hash": "ce56338690fe4c57",
+   "lastmod": "2026-12-13"
   },
   "horlivka-ukraine": {
    "id": "Q157260",
-   "hash": "485b5323932e6df9",
-   "lastmod": "2026-11-17"
+   "hash": "bd74791ecf15c79e",
+   "lastmod": "2026-12-13"
   },
   "huddersfield-england": {
    "id": "Q201812",
-   "hash": "504e2a430449e6f8",
-   "lastmod": "2026-11-30"
+   "hash": "ca42cfa0e168deb7",
+   "lastmod": "2026-12-13"
   },
   "hue-vietnam": {
    "id": "Q36399",
-   "hash": "a2885f92913394a1",
-   "lastmod": "2026-11-30"
+   "hash": "619ef9a49d13110f",
+   "lastmod": "2026-12-13"
   },
   "hulst-netherlands": {
    "id": "Q10073",
-   "hash": "3f9b36e0009e4231",
-   "lastmod": "2026-11-17"
+   "hash": "ca1a4c35a9c82050",
+   "lastmod": "2026-12-13"
   },
   "huy-belgium": {
    "id": "Q207095",
-   "hash": "d3d54b7d06bf4f47",
-   "lastmod": "2026-11-17"
+   "hash": "7c393d3f618daa46",
+   "lastmod": "2026-12-13"
   },
   "hyderabad-telangana": {
    "id": "Q1361",
-   "hash": "6b2869585dec400f",
-   "lastmod": "2026-11-23"
+   "hash": "e5ce7ef648c9402f",
+   "lastmod": "2026-12-13"
   },
   "idlib-syria": {
    "id": "Q504657",
-   "hash": "99a665bcd74bbff9",
-   "lastmod": "2026-11-17"
+   "hash": "8dacfa8f439df711",
+   "lastmod": "2026-12-13"
   },
   "imphal-manipur": {
    "id": "Q208097",
-   "hash": "64f02e3e708b5687",
-   "lastmod": "2026-11-17"
+   "hash": "3ade267f37e2a528",
+   "lastmod": "2026-12-13"
   },
   "independence-missouri": {
    "id": "Q24603",
-   "hash": "41c6cb0a65d892e0",
-   "lastmod": "2026-11-30"
+   "hash": "a4a99774eef2214c",
+   "lastmod": "2026-12-13"
   },
   "inglewood-california": {
    "id": "Q621549",
-   "hash": "258d557271771f15",
-   "lastmod": "2026-11-30"
+   "hash": "59734d868b338c10",
+   "lastmod": "2026-12-13"
   },
   "inverness-scotland": {
    "id": "Q160493",
-   "hash": "874f5b8088dd3a1d",
-   "lastmod": "2026-11-30"
-  },
-  "irpin-ukraine": {
-   "id": "Q71727",
-   "hash": "118453d54f028c17",
-   "lastmod": "2026-11-30"
+   "hash": "62fcddec42e8f1f3",
+   "lastmod": "2026-12-13"
   },
   "irun-spain": {
    "id": "Q200201",
-   "hash": "2c68bf93644b1a2e",
-   "lastmod": "2026-11-17"
+   "hash": "08c5b10c39512300",
+   "lastmod": "2026-12-13"
   },
   "isfahan-iran": {
    "id": "Q42053",
-   "hash": "86e4ffd56a0a6abe",
-   "lastmod": "2026-11-23"
+   "hash": "2189de8083f5d2a3",
+   "lastmod": "2026-12-13"
   },
   "islamabad-pakistan": {
    "id": "Q1362",
-   "hash": "17d4188750466669",
-   "lastmod": "2026-11-17"
+   "hash": "e6380002389348cf",
+   "lastmod": "2026-12-13"
   },
   "ismailia-egypt": {
    "id": "Q217156",
-   "hash": "bac74f2e0105ac55",
-   "lastmod": "2026-11-17"
+   "hash": "76664c99a1ac6452",
+   "lastmod": "2026-12-13"
   },
   "istanbul-turkey": {
    "id": "Q406",
@@ -2482,48 +2477,48 @@
   },
   "itami-japan": {
    "id": "Q335444",
-   "hash": "38b09315d61c0f6a",
-   "lastmod": "2026-11-23"
+   "hash": "7c63c8fe3d0801ef",
+   "lastmod": "2026-12-13"
   },
   "izmir-turkey": {
    "id": "Q35997",
-   "hash": "07657b848ae05006",
-   "lastmod": "2026-11-30"
+   "hash": "4aa45e1b0d59daca",
+   "lastmod": "2026-12-13"
   },
   "jaen-spain": {
    "id": "Q15681",
-   "hash": "108278dc5e54be04",
-   "lastmod": "2026-11-17"
+   "hash": "5aa2c590f5c274e8",
+   "lastmod": "2026-12-13"
   },
   "jaffna-sri-lanka": {
    "id": "Q215277",
-   "hash": "637c2588532684ef",
-   "lastmod": "2026-11-17"
+   "hash": "73510379c52f7626",
+   "lastmod": "2026-12-13"
   },
   "jajce-bosnia-and-herzegovina": {
    "id": "Q258429",
-   "hash": "7573bb5a40ae1e87",
-   "lastmod": "2026-11-17"
+   "hash": "f8a51c1c91917b36",
+   "lastmod": "2026-12-13"
   },
   "jakarta-indonesia": {
    "id": "Q3630",
-   "hash": "eeb9571bbb032388",
-   "lastmod": "2026-11-23"
+   "hash": "05d0285b5f91b4d3",
+   "lastmod": "2026-12-13"
   },
   "jaros-aw-poland": {
    "id": "Q721928",
-   "hash": "ffcec90695a04151",
-   "lastmod": "2026-11-17"
+   "hash": "1e1e9a7c7b2c7103",
+   "lastmod": "2026-12-13"
   },
   "jenin-palestine": {
    "id": "Q374748",
-   "hash": "9fecb176385be15c",
-   "lastmod": "2026-11-30"
+   "hash": "4cf68eaf03aa06a7",
+   "lastmod": "2026-12-13"
   },
   "jerez-de-la-frontera-spain": {
    "id": "Q12303",
-   "hash": "65523e954ff569c0",
-   "lastmod": "2026-11-17"
+   "hash": "9e6e3cf2c5765159",
+   "lastmod": "2026-12-13"
   },
   "jericho-palestine": {
    "id": "Q5687",
@@ -2537,43 +2532,43 @@
   },
   "jesi-italy": {
    "id": "Q13144",
-   "hash": "160b6b8cffe8141d",
-   "lastmod": "2026-11-30"
+   "hash": "dfca1354dc582cbe",
+   "lastmod": "2026-12-13"
   },
   "jhelum-pakistan": {
    "id": "Q121551",
-   "hash": "396ad8bd0714c449",
-   "lastmod": "2026-11-17"
+   "hash": "d9b053f7e47e22c2",
+   "lastmod": "2026-12-13"
   },
   "jicin-czech-republic": {
    "id": "Q656603",
-   "hash": "1f1174d8a45b569e",
-   "lastmod": "2026-11-17"
+   "hash": "cb224713356302c7",
+   "lastmod": "2026-12-13"
   },
   "jinju-south-korea": {
    "id": "Q42144",
-   "hash": "0e9e71f738abf078",
-   "lastmod": "2026-11-17"
+   "hash": "04eec3fa7416cfbc",
+   "lastmod": "2026-12-13"
   },
   "johannesburg-south-africa": {
    "id": "Q34647",
-   "hash": "e2e14c38214479a5",
-   "lastmod": "2026-11-30"
+   "hash": "a4e5c289b312a9ed",
+   "lastmod": "2026-12-13"
   },
   "johor-bahru-malaysia": {
    "id": "Q231318",
-   "hash": "6a4baad493ee29e7",
-   "lastmod": "2026-11-23"
+   "hash": "cad4a8935916c993",
+   "lastmod": "2026-12-13"
   },
   "julich-germany": {
    "id": "Q16045",
-   "hash": "348ec2d17fa0c4b3",
-   "lastmod": "2026-11-17"
+   "hash": "4bedfdc48fbfe761",
+   "lastmod": "2026-12-13"
   },
   "jurmala-latvia": {
    "id": "Q178382",
-   "hash": "54e5249e9527409f",
-   "lastmod": "2026-11-30"
+   "hash": "4f8a8f38c6d35828",
+   "lastmod": "2026-12-13"
   },
   "kabul-afghanistan": {
    "id": "Q5838",
@@ -2582,113 +2577,113 @@
   },
   "kadesh-syria": {
    "id": "Q690035",
-   "hash": "123462e7d4f43eab",
-   "lastmod": "2026-11-17"
+   "hash": "b0344d06b20369fd",
+   "lastmod": "2026-12-13"
   },
   "kagoshima-japan": {
    "id": "Q15674",
-   "hash": "f71076ffc899aa27",
-   "lastmod": "2026-11-17"
+   "hash": "46fa9d81d75c7bcd",
+   "lastmod": "2026-12-13"
   },
   "kaiserslautern-germany": {
    "id": "Q3758",
-   "hash": "3c470cf203267c3d",
-   "lastmod": "2026-11-17"
+   "hash": "fd3d074a41f198df",
+   "lastmod": "2026-12-13"
   },
   "kakegawa-japan": {
    "id": "Q823988",
-   "hash": "0738f9e34512b95f",
-   "lastmod": "2026-11-17"
+   "hash": "a59d64e24629d924",
+   "lastmod": "2026-12-13"
   },
   "kalamata-greece": {
    "id": "Q167895",
-   "hash": "4c9f10ad27221611",
-   "lastmod": "2026-11-30"
+   "hash": "692a172654177ae8",
+   "lastmod": "2026-12-13"
   },
   "kalmar-sweden": {
    "id": "Q26345",
-   "hash": "72f6cdef059ab00f",
-   "lastmod": "2026-11-17"
+   "hash": "cac728856636b3e4",
+   "lastmod": "2026-12-13"
   },
   "kamakura-japan": {
    "id": "Q200267",
-   "hash": "7e6c5473f1adb9c6",
-   "lastmod": "2026-11-30"
+   "hash": "e1487e87eb62358b",
+   "lastmod": "2026-12-13"
   },
   "kamianets-podilskyi-ukraine": {
    "id": "Q193965",
-   "hash": "b76b919440718374",
-   "lastmod": "2026-11-17"
+   "hash": "e714a006705e3b37",
+   "lastmod": "2026-12-13"
   },
   "kaminoyama-japan": {
    "id": "Q770187",
-   "hash": "c537bad0b6705ae9",
-   "lastmod": "2026-11-17"
+   "hash": "0c9e84a0c1924a37",
+   "lastmod": "2026-12-13"
   },
   "kandahar-afghanistan": {
    "id": "Q45604",
-   "hash": "a6ab505652df5afb",
-   "lastmod": "2026-11-23"
+   "hash": "467521363e54cf9b",
+   "lastmod": "2026-12-13"
   },
   "kansas-city-missouri": {
    "id": "Q41819",
-   "hash": "aaeafdad2ec1c4c9",
-   "lastmod": "2026-11-30"
+   "hash": "cbf49fa292396dab",
+   "lastmod": "2026-12-13"
   },
   "karachi-pakistan": {
    "id": "Q8660",
-   "hash": "5a19bb16fbf6dfab",
-   "lastmod": "2026-11-23"
+   "hash": "58df42cf4936a186",
+   "lastmod": "2026-12-13"
   },
   "karbala-iraq": {
    "id": "Q199909",
-   "hash": "06f8a137cdabc87c",
-   "lastmod": "2026-11-17"
+   "hash": "d83892044a482b00",
+   "lastmod": "2026-12-13"
   },
   "kars-turkey": {
    "id": "Q127063",
-   "hash": "11f643e21c344b45",
-   "lastmod": "2026-11-30"
+   "hash": "366c107d50065751",
+   "lastmod": "2026-12-13"
   },
   "kassel-germany": {
    "id": "Q2865",
-   "hash": "7fb5fd9b7ed52a30",
-   "lastmod": "2026-11-17"
+   "hash": "798e036a84f512ce",
+   "lastmod": "2026-12-13"
   },
   "kathmandu-nepal": {
    "id": "Q3037",
-   "hash": "68af2499185d9507",
-   "lastmod": "2026-11-30"
+   "hash": "5e233c28f0cf604c",
+   "lastmod": "2026-12-13"
   },
   "katowice-poland": {
    "id": "Q588",
-   "hash": "e51ff243b443725d",
-   "lastmod": "2026-11-17"
+   "hash": "6769020249916ffe",
+   "lastmod": "2026-12-13"
   },
   "katyn-russia": {
    "id": "Q321107",
-   "hash": "49c6fb445538332a",
-   "lastmod": "2026-11-17"
+   "hash": "bea3264b264b0f7f",
+   "lastmod": "2026-12-13"
   },
   "kaunas-lithuania": {
    "id": "Q4115712",
-   "hash": "fbf45c3ffd4b1a63",
-   "lastmod": "2026-11-17"
+   "hash": "22598ebedb3b6a57",
+   "lastmod": "2026-12-13"
   },
   "kawagoe-japan": {
    "id": "Q319740",
-   "hash": "13c883cde41cc050",
-   "lastmod": "2026-11-30"
+   "hash": "452e2261bdca866f",
+   "lastmod": "2026-12-13"
   },
   "kharkiv-ukraine": {
    "id": "Q42308",
-   "hash": "a69695a9ede387a4",
-   "lastmod": "2026-11-30"
+   "hash": "6ae31694a51e4ef8",
+   "lastmod": "2026-12-13"
   },
   "khartoum-sudan": {
    "id": "Q1963",
-   "hash": "c93b00d28b104ceb",
-   "lastmod": "2026-11-30"
+   "hash": "91bf5eab3fc24340",
+   "lastmod": "2026-12-13"
   },
   "khimki-russia": {
    "id": "Q197582",
@@ -2697,48 +2692,48 @@
   },
   "khorramshahr-iran": {
    "id": "Q458396",
-   "hash": "f44d3b5d22d6b162",
-   "lastmod": "2026-11-17"
+   "hash": "b0bb230aab9a6422",
+   "lastmod": "2026-12-13"
   },
   "khotyn-ukraine": {
    "id": "Q45883",
-   "hash": "8cffc0a42e3efd92",
-   "lastmod": "2026-11-17"
+   "hash": "63d466a4935e4173",
+   "lastmod": "2026-12-13"
   },
   "khujand-tajikistan": {
    "id": "Q373808",
-   "hash": "e001a54b07ced4ff",
-   "lastmod": "2026-11-30"
+   "hash": "6f393011094beaea",
+   "lastmod": "2026-12-13"
   },
   "kidal-mali": {
    "id": "Q650100",
-   "hash": "ec1d00b2046c3177",
-   "lastmod": "2026-11-30"
+   "hash": "aae013a537df9f60",
+   "lastmod": "2026-12-13"
   },
   "kielce-poland": {
    "id": "Q102317",
-   "hash": "f0ff50e38a28e889",
-   "lastmod": "2026-11-17"
+   "hash": "902d6ee81dea838e",
+   "lastmod": "2026-12-13"
   },
   "kingisepp-russia": {
    "id": "Q15270",
-   "hash": "6f070ff676bf9af7",
-   "lastmod": "2026-11-30"
+   "hash": "e40f2a78d13107b0",
+   "lastmod": "2026-12-13"
   },
   "kinston-north-carolina": {
    "id": "Q2048581",
-   "hash": "001653cb006d5c8b",
-   "lastmod": "2026-11-17"
+   "hash": "2b7003684ced0dfc",
+   "lastmod": "2026-12-13"
   },
   "kirchheimbolanden-germany": {
    "id": "Q200763",
-   "hash": "d712267408f7111a",
-   "lastmod": "2026-11-17"
+   "hash": "799a08011bb1939c",
+   "lastmod": "2026-12-13"
   },
   "kirkuk-iraq": {
    "id": "Q173310",
-   "hash": "0edab31746e4f3c8",
-   "lastmod": "2026-11-23"
+   "hash": "aca0aecfad9963e5",
+   "lastmod": "2026-12-13"
   },
   "kiryat-shmona-israel": {
    "id": "Q327413",
@@ -2747,43 +2742,43 @@
   },
   "kiyosu-japan": {
    "id": "Q502407",
-   "hash": "e09108ee936a4d0d",
-   "lastmod": "2026-11-30"
+   "hash": "9b3b03e742fa28ae",
+   "lastmod": "2026-12-13"
   },
   "klaipeda-lithuania": {
    "id": "Q776965",
-   "hash": "339b26ac1b714750",
-   "lastmod": "2026-11-17"
+   "hash": "79a2daafa0656c8a",
+   "lastmod": "2026-12-13"
   },
   "knin-croatia": {
    "id": "Q208514",
-   "hash": "1f7dd71489330e68",
-   "lastmod": "2026-11-17"
+   "hash": "b0eda5d298c1f2e5",
+   "lastmod": "2026-12-13"
   },
   "knoxville-tennessee": {
    "id": "Q185582",
-   "hash": "ed43895577fe4754",
-   "lastmod": "2026-11-17"
+   "hash": "3ac6d7c72ceede36",
+   "lastmod": "2026-12-13"
   },
   "kolding-denmark": {
    "id": "Q27119",
-   "hash": "2d185dc58bdc8abf",
-   "lastmod": "2026-11-17"
+   "hash": "073f3f74b237c47c",
+   "lastmod": "2026-12-13"
   },
   "kolkata-west-bengal": {
    "id": "Q1348",
-   "hash": "e173d0c518793612",
-   "lastmod": "2026-11-30"
+   "hash": "ed228b285255b933",
+   "lastmod": "2026-12-13"
   },
   "komarom-hungary": {
    "id": "Q625154",
-   "hash": "1ba7c110bceee9df",
-   "lastmod": "2026-11-30"
+   "hash": "d71d23831b263660",
+   "lastmod": "2026-12-13"
   },
   "konigsberg": {
    "id": "Q4120832",
-   "hash": "8b53c6e5f76bac67",
-   "lastmod": "2026-11-30"
+   "hash": "942155742d439aad",
+   "lastmod": "2026-12-13"
   },
   "kortrijk-belgium": {
    "id": "Q12995",
@@ -2792,63 +2787,68 @@
   },
   "kostiantynivka-ukraine": {
    "id": "Q165243",
-   "hash": "051bee6cb5ec34dc",
-   "lastmod": "2026-11-17"
+   "hash": "be3057d4293f6f82",
+   "lastmod": "2026-12-13"
   },
   "krakow-poland": {
    "id": "Q31487",
-   "hash": "4f182d2642a279df",
-   "lastmod": "2026-11-23"
+   "hash": "90b45db344cb2cdb",
+   "lastmod": "2026-12-13"
   },
   "kramatorsk-ukraine": {
    "id": "Q33613",
-   "hash": "a04c5d9ef823d453",
-   "lastmod": "2026-11-17"
+   "hash": "9b95e386d2b5334e",
+   "lastmod": "2026-12-13"
   },
   "krefeld-germany": {
    "id": "Q2805",
-   "hash": "2e1f7dcc7b85e5ab",
-   "lastmod": "2026-11-23"
+   "hash": "d1c78c49d5f4872e",
+   "lastmod": "2026-12-13"
   },
   "kreminna-ukraine": {
    "id": "Q2350295",
-   "hash": "09c0d176d1f4a8db",
-   "lastmod": "2026-11-17"
+   "hash": "5d11fd0b9299bd6a",
+   "lastmod": "2026-12-13"
   },
   "kruje-albania": {
    "id": "Q194164",
-   "hash": "a29762515cdf1f54",
-   "lastmod": "2026-11-17"
+   "hash": "ced5ed8b03e6e612",
+   "lastmod": "2026-12-13"
   },
   "kumanovo-north-macedonia": {
    "id": "Q54452",
-   "hash": "1b93bcff573a9985",
-   "lastmod": "2026-11-17"
+   "hash": "c946a62689ceacb6",
+   "lastmod": "2026-12-13"
   },
   "kunduz-afghanistan": {
    "id": "Q108155",
-   "hash": "c9ee3d9bf6022574",
-   "lastmod": "2026-11-17"
+   "hash": "ed3b475b06fa624d",
+   "lastmod": "2026-12-13"
   },
   "kure-japan": {
    "id": "Q223439",
-   "hash": "31cb50f8ec31975c",
-   "lastmod": "2026-11-17"
+   "hash": "201f725b106104bb",
+   "lastmod": "2026-12-13"
   },
   "kut-iraq": {
    "id": "Q328030",
-   "hash": "1f504d59a495d539",
-   "lastmod": "2026-11-17"
+   "hash": "7d8d59561b6f3420",
+   "lastmod": "2026-12-13"
   },
   "kutna-hora-czech-republic": {
    "id": "Q155975",
-   "hash": "f393386c9bfb649e",
-   "lastmod": "2026-11-17"
+   "hash": "9b322d12312c509f",
+   "lastmod": "2026-12-13"
   },
   "kyiv-ukraine": {
    "id": "Q1899",
-   "hash": "8c335f54397eaec3",
-   "lastmod": "2026-11-30"
+   "hash": "422c3973d3bfdf95",
+   "lastmod": "2026-12-13"
+  },
+  "kyoto-japan": {
+   "id": "Q34600",
+   "hash": "d2cfde42338cba14",
+   "lastmod": "2026-12-13"
   },
   "la-caine-france": {
    "id": "Q838956",
@@ -2857,68 +2857,63 @@
   },
   "la-ciotat-france": {
    "id": "Q231554",
-   "hash": "53be30732655a072",
-   "lastmod": "2026-11-23"
+   "hash": "9995a2b9e552b2dd",
+   "lastmod": "2026-12-13"
   },
   "la-fere-france": {
    "id": "Q332034",
-   "hash": "fbd2d27afd33b0f4",
-   "lastmod": "2026-11-17"
+   "hash": "e610b5cb49b63268",
+   "lastmod": "2026-12-13"
   },
   "la-fleche-france": {
    "id": "Q343",
-   "hash": "4f850171d09015e8",
-   "lastmod": "2026-11-17"
+   "hash": "dfc41732e724e534",
+   "lastmod": "2026-12-13"
   },
   "la-horgne-france": {
    "id": "Q1092897",
-   "hash": "ff1f5a7880be6b06",
-   "lastmod": "2026-11-23"
+   "hash": "b0e5c8003116cb4d",
+   "lastmod": "2026-12-13"
   },
   "la-paz-bolivia": {
    "id": "Q1491",
-   "hash": "be0493ef5f88cbfd",
-   "lastmod": "2026-11-17"
+   "hash": "e2b63039137139cf",
+   "lastmod": "2026-12-13"
   },
   "la-rochelle-france": {
    "id": "Q82185",
-   "hash": "93fa0df840a0f8dc",
-   "lastmod": "2026-11-17"
+   "hash": "2fdb0e47bcdc93cc",
+   "lastmod": "2026-12-13"
   },
   "la-rothiere-france": {
    "id": "Q1366000",
-   "hash": "9e5d64fd41d66261",
-   "lastmod": "2026-11-17"
+   "hash": "b1405ab9ae9bfa27",
+   "lastmod": "2026-12-13"
   },
   "lagos-portugal": {
    "id": "Q732548",
-   "hash": "b19bec6d8c877e75",
-   "lastmod": "2026-11-17"
+   "hash": "34940c01f59fefc0",
+   "lastmod": "2026-12-13"
   },
   "laholm-sweden": {
    "id": "Q503050",
-   "hash": "8d223c730d1cce4e",
-   "lastmod": "2026-11-17"
+   "hash": "f04588276c774032",
+   "lastmod": "2026-12-13"
   },
   "lahore-pakistan": {
    "id": "Q11739",
-   "hash": "aaeb7071b0271050",
-   "lastmod": "2026-11-30"
+   "hash": "44c693b7921a6a75",
+   "lastmod": "2026-12-13"
   },
   "lamia-greece": {
    "id": "Q192980",
-   "hash": "2ce2346cd292f803",
-   "lastmod": "2026-11-17"
-  },
-  "landau-in-der-pfalz-germany": {
-   "id": "Q7052",
-   "hash": "89fa4d876e35edc3",
-   "lastmod": "2026-11-30"
+   "hash": "962b2f3a7d5380ea",
+   "lastmod": "2026-12-13"
   },
   "landrecies-france": {
    "id": "Q632808",
-   "hash": "4875c72655bd0a48",
-   "lastmod": "2026-11-17"
+   "hash": "44e9d8d0c438064f",
+   "lastmod": "2026-12-13"
   },
   "landriano-italy": {
    "id": "Q39557",
@@ -2927,38 +2922,38 @@
   },
   "landskrona-sweden": {
    "id": "Q54352",
-   "hash": "2f158bd6c59bfe57",
-   "lastmod": "2026-11-17"
+   "hash": "38a6423a59116262",
+   "lastmod": "2026-12-13"
   },
   "laon-france": {
    "id": "Q167141",
-   "hash": "2dc3d4b82667709c",
-   "lastmod": "2026-11-17"
+   "hash": "5ed337fbb0c7c549",
+   "lastmod": "2026-12-13"
   },
   "larissa-greece": {
    "id": "Q178405",
-   "hash": "fb3c8f93152c4f99",
-   "lastmod": "2026-11-23"
+   "hash": "fa2d019f306c7068",
+   "lastmod": "2026-12-13"
   },
   "las-vegas-nevada": {
    "id": "Q23768",
-   "hash": "4f58ebe071dc7927",
-   "lastmod": "2026-11-30"
+   "hash": "ad9b649e6252c60c",
+   "lastmod": "2026-12-13"
   },
   "latakia-syria": {
    "id": "Q200030",
-   "hash": "992897252df13148",
-   "lastmod": "2026-11-17"
+   "hash": "e44587be4bab8e9c",
+   "lastmod": "2026-12-13"
   },
   "laval-quebec": {
    "id": "Q141810",
-   "hash": "7b43acb3ff636240",
-   "lastmod": "2026-11-30"
+   "hash": "e6f0c723d8b6962d",
+   "lastmod": "2026-12-13"
   },
   "lawrence-kansas": {
    "id": "Q493840",
-   "hash": "d27dd275b9fdd3c5",
-   "lastmod": "2026-11-17"
+   "hash": "85164e83c1b908a0",
+   "lastmod": "2026-12-13"
   },
   "le-catelet-france": {
    "id": "Q596175",
@@ -2967,8 +2962,8 @@
   },
   "le-havre-france": {
    "id": "Q42810",
-   "hash": "587294bb56a50603",
-   "lastmod": "2026-11-30"
+   "hash": "e76a5fafd18184e6",
+   "lastmod": "2026-12-13"
   },
   "le-quesnoy-france": {
    "id": "Q180067",
@@ -2977,33 +2972,33 @@
   },
   "lebus-germany": {
    "id": "Q26362",
-   "hash": "83f119141a322677",
-   "lastmod": "2026-11-17"
+   "hash": "5ef32789a4d4a41a",
+   "lastmod": "2026-12-13"
   },
   "leeds-england": {
    "id": "Q39121",
-   "hash": "fe8073c9c822cd01",
-   "lastmod": "2026-11-30"
+   "hash": "d7ee5bc205ba39ee",
+   "lastmod": "2026-12-13"
   },
   "legnano-italy": {
    "id": "Q42782",
-   "hash": "dece23e2e3300f52",
-   "lastmod": "2026-11-17"
+   "hash": "dbb11dfd41afc876",
+   "lastmod": "2026-12-13"
   },
   "legnica-poland": {
    "id": "Q106274",
-   "hash": "85d85fefc491cc58",
-   "lastmod": "2026-11-17"
+   "hash": "5358ea5bdf1c3f06",
+   "lastmod": "2026-12-13"
   },
   "leiden-netherlands": {
    "id": "Q43631",
-   "hash": "1918139962568ec4",
-   "lastmod": "2026-11-30"
+   "hash": "eb08070750d3a7c3",
+   "lastmod": "2026-12-13"
   },
   "leipzig-germany": {
    "id": "Q2079",
-   "hash": "01b9d7bbf659932d",
-   "lastmod": "2026-11-30"
+   "hash": "7314f2d0656d888d",
+   "lastmod": "2026-12-13"
   },
   "lens-france": {
    "id": "Q165271",
@@ -3012,38 +3007,38 @@
   },
   "leucate-france": {
    "id": "Q459673",
-   "hash": "911cc5876b182b57",
-   "lastmod": "2026-11-30"
+   "hash": "8bb2acb52a307d47",
+   "lastmod": "2026-12-13"
   },
   "leuven-belgium": {
    "id": "Q118958",
-   "hash": "ffe3aee52759ef54",
-   "lastmod": "2026-11-30"
+   "hash": "53b53894b65ec730",
+   "lastmod": "2026-12-13"
   },
   "lewes-england": {
    "id": "Q246884",
-   "hash": "7114dd46257834aa",
-   "lastmod": "2026-11-30"
+   "hash": "ae6813b3b9acf578",
+   "lastmod": "2026-12-13"
   },
   "lexington-massachusetts": {
    "id": "Q929667",
-   "hash": "c8be3b7407a35889",
-   "lastmod": "2026-11-30"
+   "hash": "f58e0e2a40cfdaee",
+   "lastmod": "2026-12-13"
   },
   "lichfield-england": {
    "id": "Q207371",
-   "hash": "cbc46e6d9e48e8fe",
-   "lastmod": "2026-11-30"
+   "hash": "625411e57dd2b07e",
+   "lastmod": "2026-12-13"
   },
   "lichtenberg-france": {
    "id": "Q21568",
-   "hash": "3e59f5c943031676",
-   "lastmod": "2026-11-17"
+   "hash": "f35d0cf4c8b03ab3",
+   "lastmod": "2026-12-13"
   },
   "lidice-czech-republic": {
    "id": "Q154888",
-   "hash": "df44935f17848e27",
-   "lastmod": "2026-11-30"
+   "hash": "06f8e45372bfe4e2",
+   "lastmod": "2026-12-13"
   },
   "liege-belgium": {
    "id": "Q3992",
@@ -3052,8 +3047,8 @@
   },
   "lier-belgium": {
    "id": "Q12460",
-   "hash": "3a4c8dae788673b7",
-   "lastmod": "2026-11-23"
+   "hash": "1554647b089e0378",
+   "lastmod": "2026-12-13"
   },
   "lille-france": {
    "id": "Q648",
@@ -3062,28 +3057,28 @@
   },
   "lima-peru": {
    "id": "Q2868",
-   "hash": "15d13a497150cccb",
-   "lastmod": "2026-11-30"
+   "hash": "a7472ad551a1c772",
+   "lastmod": "2026-12-13"
   },
   "limerick-ireland": {
    "id": "Q133315",
-   "hash": "b830c6396f2d737d",
-   "lastmod": "2026-11-23"
+   "hash": "bd63fb9a771df2dd",
+   "lastmod": "2026-12-13"
   },
   "lincoln-england": {
    "id": "Q180057",
-   "hash": "faff591d6fa7070c",
-   "lastmod": "2026-11-17"
+   "hash": "0824f4e98f370310",
+   "lastmod": "2026-12-13"
   },
   "linz-austria": {
    "id": "Q41329",
-   "hash": "3cf60a3dc29d609e",
-   "lastmod": "2026-11-17"
+   "hash": "415bc9204e714112",
+   "lastmod": "2026-12-13"
   },
   "lisbon-portugal": {
    "id": "Q597",
-   "hash": "810c0aaf820be62a",
-   "lastmod": "2026-11-23"
+   "hash": "8e3cae5616e26e9c",
+   "lastmod": "2026-12-13"
   },
   "lisburn-northern-ireland": {
    "id": "Q1828035",
@@ -3092,23 +3087,23 @@
   },
   "liverpool-england": {
    "id": "Q24826",
-   "hash": "558dcbe92ca69336",
-   "lastmod": "2026-11-30"
+   "hash": "92ccac1c9b3db0a0",
+   "lastmod": "2026-12-13"
   },
   "lleida-spain": {
    "id": "Q15090",
-   "hash": "3ab1c1a73e3268f0",
-   "lastmod": "2026-11-30"
+   "hash": "e2f793d85a5a1f4b",
+   "lastmod": "2026-12-13"
   },
   "lochem-netherlands": {
    "id": "Q932058",
-   "hash": "6a284f98c9359cb0",
-   "lastmod": "2026-11-17"
+   "hash": "cd88c53ee1785366",
+   "lastmod": "2026-12-13"
   },
   "lodi-italy": {
    "id": "Q6244",
-   "hash": "05fa00af7d4b33cf",
-   "lastmod": "2026-11-17"
+   "hash": "511bdda9cdcf1fab",
+   "lastmod": "2026-12-13"
   },
   "london-england": {
    "id": "Q84",
@@ -3117,103 +3112,103 @@
   },
   "lons-le-saunier-france": {
    "id": "Q203529",
-   "hash": "3625fdd3691c6161",
-   "lastmod": "2026-11-17"
+   "hash": "e19ae96868018ecc",
+   "lastmod": "2026-12-13"
   },
   "lorient-france": {
    "id": "Q71724",
-   "hash": "9a2332f1d46d531f",
-   "lastmod": "2026-11-17"
+   "hash": "5ce83af1a92e2261",
+   "lastmod": "2026-12-13"
   },
   "los-angeles-california": {
    "id": "Q65",
-   "hash": "ceea23d3b64cdfb3",
-   "lastmod": "2026-11-30"
+   "hash": "c95e10abe0457a23",
+   "lastmod": "2026-12-13"
   },
   "lowestoft-england": {
    "id": "Q986007",
-   "hash": "cdc92e1cc5e5da38",
-   "lastmod": "2026-11-17"
+   "hash": "86730c19f5e8c394",
+   "lastmod": "2026-12-13"
   },
   "loznica-serbia": {
    "id": "Q648489",
-   "hash": "1823760240bddb7c",
-   "lastmod": "2026-11-17"
+   "hash": "9c52111fed8e4cf1",
+   "lastmod": "2026-12-13"
   },
   "lubartow-poland": {
    "id": "Q283885",
-   "hash": "34c67ae00e98f643",
-   "lastmod": "2026-11-17"
+   "hash": "5f01a5b8f1ea1b1c",
+   "lastmod": "2026-12-13"
   },
   "lublin-poland": {
    "id": "Q37333",
-   "hash": "858ed0cd1b4357b6",
-   "lastmod": "2026-11-17"
+   "hash": "1f7de678daf7c3f1",
+   "lastmod": "2026-12-13"
   },
   "lucena-spain": {
    "id": "Q504598",
-   "hash": "01127824bca5dba7",
-   "lastmod": "2026-11-30"
+   "hash": "0b6287b8ba6388ea",
+   "lastmod": "2026-12-13"
   },
   "lund-sweden": {
    "id": "Q2167",
-   "hash": "458b96591b8896ee",
-   "lastmod": "2026-11-30"
+   "hash": "69cb9ee9cd9391aa",
+   "lastmod": "2026-12-13"
   },
   "lure-france": {
    "id": "Q217183",
-   "hash": "18efac89a9a690bd",
-   "lastmod": "2026-11-17"
+   "hash": "59f46774506a8795",
+   "lastmod": "2026-12-13"
   },
   "lutsk-ukraine": {
    "id": "Q7550",
-   "hash": "a1c9f4bcc34d450d",
-   "lastmod": "2026-11-17"
+   "hash": "01ef22ba8be2429f",
+   "lastmod": "2026-12-13"
   },
   "lutzen-germany": {
    "id": "Q517174",
-   "hash": "db1b0d9b1a74a7e3",
-   "lastmod": "2026-11-30"
+   "hash": "221453115717ab99",
+   "lastmod": "2026-12-13"
   },
   "luxembourg-luxembourg": {
    "id": "Q1842",
-   "hash": "509503b02f75a3a8",
-   "lastmod": "2026-11-23"
+   "hash": "397cf7634a165b58",
+   "lastmod": "2026-12-13"
   },
   "lviv-ukraine": {
    "id": "Q36036",
-   "hash": "7708d10ab79b0c58",
-   "lastmod": "2026-11-30"
+   "hash": "20461474d4eeaae1",
+   "lastmod": "2026-12-13"
   },
   "lyman-ukraine": {
    "id": "Q2234641",
-   "hash": "68f64d058b7b14e8",
-   "lastmod": "2026-11-17"
+   "hash": "0212ddc2e2da63a7",
+   "lastmod": "2026-12-13"
   },
   "lyon-france": {
    "id": "Q456",
-   "hash": "65feb9f49c9e6d1f",
-   "lastmod": "2026-11-17"
+   "hash": "acf1d93ba8cc90ed",
+   "lastmod": "2026-12-13"
   },
   "lysychansk-ukraine": {
    "id": "Q33280",
-   "hash": "b166cc8bddfc001d",
-   "lastmod": "2026-11-17"
+   "hash": "23f0114230f49d8a",
+   "lastmod": "2026-12-13"
   },
   "lyubertsy-russia": {
    "id": "Q141358",
-   "hash": "2b0b2d92c1b7f6c5",
-   "lastmod": "2026-11-30"
+   "hash": "85973d74aca7a7cb",
+   "lastmod": "2026-12-13"
   },
   "maastricht-netherlands": {
    "id": "Q1309",
-   "hash": "929529178b785ea6",
-   "lastmod": "2026-11-30"
+   "hash": "0da80c490f3e2f54",
+   "lastmod": "2026-12-13"
   },
   "macerata-italy": {
    "id": "Q13135",
-   "hash": "bb822d927316cc25",
-   "lastmod": "2026-11-17"
+   "hash": "8addcf43abbea329",
+   "lastmod": "2026-12-13"
   },
   "madrid-spain": {
    "id": "Q2807",
@@ -3222,8 +3217,8 @@
   },
   "maella-spain": {
    "id": "Q956524",
-   "hash": "8083cf805794223b",
-   "lastmod": "2026-11-30"
+   "hash": "17d9894e8253543f",
+   "lastmod": "2026-12-13"
   },
   "magenta-italy": {
    "id": "Q42595",
@@ -3232,18 +3227,18 @@
   },
   "maidstone-england": {
    "id": "Q213180",
-   "hash": "8fd91459781ce672",
-   "lastmod": "2026-11-30"
+   "hash": "6269264c385bc2c3",
+   "lastmod": "2026-12-13"
   },
   "maiduguri-nigeria": {
    "id": "Q221436",
-   "hash": "8794b93f711de42c",
-   "lastmod": "2026-11-17"
+   "hash": "ea128097e33ac55c",
+   "lastmod": "2026-12-13"
   },
   "mainz-germany": {
    "id": "Q1720",
-   "hash": "7fd080812d7494a9",
-   "lastmod": "2026-11-30"
+   "hash": "d21f19971f9ed09b",
+   "lastmod": "2026-12-13"
   },
   "majadahonda-spain": {
    "id": "Q427505",
@@ -3252,38 +3247,33 @@
   },
   "makiivka-ukraine": {
    "id": "Q157134",
-   "hash": "8982189809f9403b",
-   "lastmod": "2026-11-17"
+   "hash": "5d5c5c54e09f3ff8",
+   "lastmod": "2026-12-13"
   },
   "malacca-malaysia": {
    "id": "Q61089",
-   "hash": "c7df7a0accc8669c",
-   "lastmod": "2026-11-17"
+   "hash": "0ced2e1312fc85b7",
+   "lastmod": "2026-12-13"
   },
   "malaga-spain": {
    "id": "Q8851",
-   "hash": "b35d8abaad594201",
-   "lastmod": "2026-11-17"
-  },
-  "malmedy-belgium": {
-   "id": "Q159838",
-   "hash": "565ce62358c8ec76",
-   "lastmod": "2026-11-23"
+   "hash": "7a7691111d39b4ae",
+   "lastmod": "2026-12-13"
   },
   "malmo-sweden": {
    "id": "Q2211",
-   "hash": "7267120d822362c6",
-   "lastmod": "2026-11-30"
+   "hash": "c4c0c7c5e0f57a29",
+   "lastmod": "2026-12-13"
   },
   "manassas-virginia": {
    "id": "Q511876",
-   "hash": "56ed2027d8378426",
-   "lastmod": "2026-11-30"
+   "hash": "9d12aba4d6cbd229",
+   "lastmod": "2026-12-13"
   },
   "manchester-england": {
    "id": "Q18125",
-   "hash": "104292fc8164898f",
-   "lastmod": "2026-11-30"
+   "hash": "cfad97a9a58c634a",
+   "lastmod": "2026-12-13"
   },
   "manila-philippines": {
    "id": "Q1461",
@@ -3292,78 +3282,78 @@
   },
   "mannheim-germany": {
    "id": "Q2119",
-   "hash": "79aa996d09c4d87a",
-   "lastmod": "2026-11-17"
+   "hash": "761aec92b5a16c83",
+   "lastmod": "2026-12-13"
   },
   "manresa-spain": {
    "id": "Q16697",
-   "hash": "94351cc9d08cc3e5",
-   "lastmod": "2026-11-23"
+   "hash": "c604855c9ccad041",
+   "lastmod": "2026-12-13"
   },
   "mantua-italy": {
    "id": "Q6247",
-   "hash": "f6572e4bcd25ed48",
-   "lastmod": "2026-11-23"
+   "hash": "03a4cd3c70203ac8",
+   "lastmod": "2026-12-13"
   },
   "marietta-georgia": {
    "id": "Q852684",
-   "hash": "404ae826a1b9a92b",
-   "lastmod": "2026-11-23"
+   "hash": "9e0d58c2e5f530d7",
+   "lastmod": "2026-12-13"
   },
   "marinka-ukraine": {
    "id": "Q2494365",
-   "hash": "710292c78f9ac879",
-   "lastmod": "2026-11-17"
+   "hash": "e3d1750abcd913bf",
+   "lastmod": "2026-12-13"
   },
   "mariupol-ukraine": {
    "id": "Q37133",
-   "hash": "0c444469003f1557",
-   "lastmod": "2026-11-23"
+   "hash": "ca1b5746278a3ff6",
+   "lastmod": "2026-12-13"
   },
   "marsala-italy": {
    "id": "Q481514",
-   "hash": "500de268bc8ae877",
-   "lastmod": "2026-11-17"
+   "hash": "72a4d928f3b89ce6",
+   "lastmod": "2026-12-13"
   },
   "marseille-france": {
    "id": "Q23482",
-   "hash": "cf16c04d03754d72",
-   "lastmod": "2026-11-23"
+   "hash": "671232a785694ddb",
+   "lastmod": "2026-12-13"
   },
   "martos-spain": {
    "id": "Q695425",
-   "hash": "3d98d6f2a9802c47",
-   "lastmod": "2026-11-17"
+   "hash": "7bd25429547196d8",
+   "lastmod": "2026-12-13"
   },
   "matsumoto-japan": {
    "id": "Q213324",
-   "hash": "929e8eef23f9f734",
-   "lastmod": "2026-11-17"
+   "hash": "947c1d7808192347",
+   "lastmod": "2026-12-13"
   },
   "maubeuge-france": {
    "id": "Q138648",
-   "hash": "a6ee047cb1a0204e",
-   "lastmod": "2026-11-17"
+   "hash": "a9fe7866b26598c2",
+   "lastmod": "2026-12-13"
   },
   "maywood-illinois": {
    "id": "Q165247",
-   "hash": "0a44f61a888517a1",
-   "lastmod": "2026-11-17"
+   "hash": "04aba54a8cba1926",
+   "lastmod": "2026-12-13"
   },
   "mazar-i-sharif-afghanistan": {
    "id": "Q130469",
-   "hash": "68b0cb357f02c673",
-   "lastmod": "2026-11-30"
+   "hash": "6ddb430d4663de7a",
+   "lastmod": "2026-12-13"
   },
   "meaux-france": {
    "id": "Q207620",
-   "hash": "8bb4fcf5e22598ac",
-   "lastmod": "2026-11-17"
+   "hash": "949a83f265b4d565",
+   "lastmod": "2026-12-13"
   },
   "mecca-saudi-arabia": {
    "id": "Q5806",
-   "hash": "90c8fa301e51e3f0",
-   "lastmod": "2026-11-30"
+   "hash": "b91ad149d221ba3f",
+   "lastmod": "2026-12-13"
   },
   "mechelen-belgium": {
    "id": "Q162022",
@@ -3372,63 +3362,63 @@
   },
   "medemblik-netherlands": {
    "id": "Q9947",
-   "hash": "a9ff52c3e4a4073e",
-   "lastmod": "2026-11-30"
+   "hash": "a2317ef327c7c326",
+   "lastmod": "2026-12-13"
   },
   "medina-saudi-arabia": {
    "id": "Q35484",
-   "hash": "961821516a710f99",
-   "lastmod": "2026-11-30"
+   "hash": "56b260e55f52f373",
+   "lastmod": "2026-12-13"
   },
   "meissen-germany": {
    "id": "Q8738",
-   "hash": "05465be7552abf03",
-   "lastmod": "2026-11-30"
+   "hash": "5b3c73fa414fd571",
+   "lastmod": "2026-12-13"
   },
   "melbourne-victoria": {
    "id": "Q3141",
-   "hash": "dd50f46dcc5a3200",
-   "lastmod": "2026-11-30"
+   "hash": "a191530cb3f51d10",
+   "lastmod": "2026-12-13"
   },
   "melilla-spain": {
    "id": "Q5831",
-   "hash": "69666fb2ff038025",
-   "lastmod": "2026-11-23"
+   "hash": "4ad6e2eaa99edd32",
+   "lastmod": "2026-12-13"
   },
   "memmingen-germany": {
    "id": "Q14825",
-   "hash": "0f5d9e09d04853a7",
-   "lastmod": "2026-11-23"
+   "hash": "21ab8011cbbf00fa",
+   "lastmod": "2026-12-13"
   },
   "memphis-egypt": {
    "id": "Q5715",
-   "hash": "9692fd0ee33064e7",
-   "lastmod": "2026-11-23"
+   "hash": "da14d6becc17a497",
+   "lastmod": "2026-12-13"
   },
   "memphis-tennessee": {
    "id": "Q16563",
-   "hash": "e2f44dfcf026c02f",
-   "lastmod": "2026-11-17"
+   "hash": "1c54a6ae4d62218e",
+   "lastmod": "2026-12-13"
   },
   "messina-italy": {
    "id": "Q13666",
-   "hash": "7d7b23320de4c234",
-   "lastmod": "2026-11-17"
+   "hash": "f9893bfc4ea5a6f4",
+   "lastmod": "2026-12-13"
   },
   "metz-france": {
    "id": "Q22690",
-   "hash": "7bd51492157335d1",
-   "lastmod": "2026-11-30"
+   "hash": "c5279f7e523d5f0f",
+   "lastmod": "2026-12-13"
   },
   "mexico-city-mexico": {
    "id": "Q1489",
-   "hash": "4c25fb5b58678cff",
-   "lastmod": "2026-11-30"
+   "hash": "9f3f6dfa64f18219",
+   "lastmod": "2026-12-13"
   },
   "middelburg-netherlands": {
    "id": "Q52101",
-   "hash": "dde9ef8964b55011",
-   "lastmod": "2026-11-30"
+   "hash": "6234d8b6717f9001",
+   "lastmod": "2026-12-13"
   },
   "milan-italy": {
    "id": "Q490",
@@ -3437,53 +3427,53 @@
   },
   "miletus-turkey": {
    "id": "Q169460",
-   "hash": "9ddb508847f9e67a",
-   "lastmod": "2026-11-17"
+   "hash": "7a05c75554ab404a",
+   "lastmod": "2026-12-13"
   },
   "millesimo-italy": {
    "id": "Q270858",
-   "hash": "14c055ea4e34c654",
-   "lastmod": "2026-11-17"
+   "hash": "aae9b5bf485699ef",
+   "lastmod": "2026-12-13"
   },
   "milwaukee-wisconsin": {
    "id": "Q37836",
-   "hash": "a67a20b27982926b",
-   "lastmod": "2026-11-30"
+   "hash": "d59d8110e6529e6b",
+   "lastmod": "2026-12-13"
   },
   "minden-germany": {
    "id": "Q3846",
-   "hash": "fa88e866b1145a53",
-   "lastmod": "2026-11-17"
+   "hash": "3ae280cd94c9bbc3",
+   "lastmod": "2026-12-13"
   },
   "minneapolis-minnesota": {
    "id": "Q36091",
-   "hash": "d3ac645a40255810",
-   "lastmod": "2026-11-30"
+   "hash": "ca400bd9ced56dce",
+   "lastmod": "2026-12-13"
   },
   "mirandola-italy": {
    "id": "Q100065",
-   "hash": "805c0694a49a40d7",
-   "lastmod": "2026-11-30"
+   "hash": "062233a68f97a3d0",
+   "lastmod": "2026-12-13"
   },
   "missolonghi-greece": {
    "id": "Q642810",
-   "hash": "110040ca808ab8e4",
-   "lastmod": "2026-11-17"
+   "hash": "7d92b703527f52ff",
+   "lastmod": "2026-12-13"
   },
   "mobile-alabama": {
    "id": "Q79875",
-   "hash": "8c1e42d1eaf1ae86",
-   "lastmod": "2026-11-17"
+   "hash": "187671bed168b80a",
+   "lastmod": "2026-12-13"
   },
   "moclin-spain": {
    "id": "Q593637",
-   "hash": "716db5ede795eace",
-   "lastmod": "2026-11-17"
+   "hash": "f1de3f07ba640ac4",
+   "lastmod": "2026-12-13"
   },
   "modena-italy": {
    "id": "Q279",
-   "hash": "5c7e888e77f4f0e8",
-   "lastmod": "2026-11-30"
+   "hash": "b2d99cbabc850fc9",
+   "lastmod": "2026-12-13"
   },
   "mogadishu-somalia": {
    "id": "Q2449",
@@ -3492,23 +3482,23 @@
   },
   "mollerussa-spain": {
    "id": "Q676132",
-   "hash": "795ef939e17aed57",
-   "lastmod": "2026-11-30"
+   "hash": "5029a1d0728fcf0f",
+   "lastmod": "2026-12-13"
   },
   "molsheim-france": {
    "id": "Q22697",
-   "hash": "2c6ec45f59b9bb25",
-   "lastmod": "2026-11-17"
+   "hash": "5e9eab3e6f156349",
+   "lastmod": "2026-12-13"
   },
   "monaco-monaco": {
    "id": "Q235",
-   "hash": "be75ab1c1c170b13",
-   "lastmod": "2026-11-30"
+   "hash": "dea4d3603d91e486",
+   "lastmod": "2026-12-13"
   },
   "mondovi-italy": {
    "id": "Q20188",
-   "hash": "c2ef334d0128bb08",
-   "lastmod": "2026-11-17"
+   "hash": "460e8156f07c458f",
+   "lastmod": "2026-12-13"
   },
   "monfalcone-italy": {
    "id": "Q53133",
@@ -3517,63 +3507,68 @@
   },
   "monmouth-wales": {
    "id": "Q156990",
-   "hash": "fb3de9da91c712b4",
-   "lastmod": "2026-11-17"
+   "hash": "142e15fa2e05ee07",
+   "lastmod": "2026-12-13"
   },
   "mons-belgium": {
    "id": "Q83407",
-   "hash": "e896925b004905b8",
-   "lastmod": "2026-11-17"
+   "hash": "ef1a9a1e0f800bf6",
+   "lastmod": "2026-12-13"
   },
   "montargis-france": {
    "id": "Q212352",
-   "hash": "81fc53d308563e9f",
-   "lastmod": "2026-11-23"
+   "hash": "274bbc3cf4d823e7",
+   "lastmod": "2026-12-13"
   },
   "montauban-france": {
    "id": "Q172593",
-   "hash": "b1541e510369988b",
-   "lastmod": "2026-11-17"
+   "hash": "f0f54831bc44cd81",
+   "lastmod": "2026-12-13"
   },
   "montcornet-france": {
    "id": "Q872207",
-   "hash": "e262a2dd7eb4fdc6",
-   "lastmod": "2026-11-17"
+   "hash": "7cec240eb8c3cdbc",
+   "lastmod": "2026-12-13"
   },
   "montese-italy": {
    "id": "Q100072",
-   "hash": "4e81b3b3ad1076b3",
-   "lastmod": "2026-11-30"
+   "hash": "3d383161c5ebd214",
+   "lastmod": "2026-12-13"
   },
   "montevideo-uruguay": {
    "id": "Q1335",
-   "hash": "4296773d416458b9",
-   "lastmod": "2026-11-23"
+   "hash": "7b99f812be32ec3b",
+   "lastmod": "2026-12-13"
   },
   "montijo-spain": {
    "id": "Q1387091",
-   "hash": "2027b411778c5d9c",
-   "lastmod": "2026-11-17"
+   "hash": "ab11ff20f18c8ffa",
+   "lastmod": "2026-12-13"
   },
   "montmedy-france": {
    "id": "Q229792",
-   "hash": "aea377358808b681",
-   "lastmod": "2026-11-17"
+   "hash": "3c5173ae1fe1ac04",
+   "lastmod": "2026-12-13"
+  },
+  "montmirail-france": {
+   "id": "Q819568",
+   "hash": "6524edda21763e40",
+   "lastmod": "2026-12-13"
   },
   "montreal-quebec": {
    "id": "Q340",
-   "hash": "97939d1c3ad10707",
-   "lastmod": "2026-11-30"
+   "hash": "ea298cc5ea845d81",
+   "lastmod": "2026-12-13"
   },
   "morlaix-france": {
    "id": "Q202368",
-   "hash": "22084264ac59505f",
-   "lastmod": "2026-11-30"
+   "hash": "c8f81d19705c36e4",
+   "lastmod": "2026-12-13"
   },
   "mortara-italy": {
    "id": "Q40834",
-   "hash": "ee32bbf34b9ccb84",
-   "lastmod": "2026-11-17"
+   "hash": "2d7cc1853b785afe",
+   "lastmod": "2026-12-13"
   },
   "moscow-russia": {
    "id": "Q649",
@@ -3582,8 +3577,8 @@
   },
   "mostaganem-algeria": {
    "id": "Q849524",
-   "hash": "6c38d555f3f559bb",
-   "lastmod": "2026-11-30"
+   "hash": "e515c58e7e36f852",
+   "lastmod": "2026-12-13"
   },
   "mostoles-spain": {
    "id": "Q187826",
@@ -3592,58 +3587,58 @@
   },
   "mosul-iraq": {
    "id": "Q83317",
-   "hash": "2d1a62b67c1ea1a6",
-   "lastmod": "2026-11-17"
+   "hash": "9b58815f2e0584bd",
+   "lastmod": "2026-12-13"
   },
   "mozhaysk-russia": {
    "id": "Q159139",
-   "hash": "b803aa264ac42548",
-   "lastmod": "2026-11-30"
+   "hash": "2d8b4cdf58f8353d",
+   "lastmod": "2026-12-13"
   },
   "mtskheta-georgia": {
    "id": "Q180810",
-   "hash": "b745a498bf410fb1",
-   "lastmod": "2026-11-17"
+   "hash": "2515db3b9da1b106",
+   "lastmod": "2026-12-13"
   },
   "mulhouse-france": {
    "id": "Q79815",
-   "hash": "248202bc83a7f30d",
-   "lastmod": "2026-11-17"
+   "hash": "f2933dca8cf527a0",
+   "lastmod": "2026-12-13"
   },
   "mumbai-maharashtra": {
    "id": "Q1156",
-   "hash": "701ac776d883d8ff",
-   "lastmod": "2026-11-23"
+   "hash": "4b14487a4b5b688f",
+   "lastmod": "2026-12-13"
   },
   "munich-germany": {
    "id": "Q1726",
-   "hash": "1a77e8e7e68a2015",
-   "lastmod": "2026-11-30"
+   "hash": "777e9b8962383477",
+   "lastmod": "2026-12-13"
   },
   "murcia-spain": {
    "id": "Q12225",
-   "hash": "fa503112e2cdb3fe",
-   "lastmod": "2026-11-23"
+   "hash": "6dbbae176714c4a2",
+   "lastmod": "2026-12-13"
   },
   "muret-france": {
    "id": "Q207593",
-   "hash": "186652aedf702a5c",
-   "lastmod": "2026-11-30"
+   "hash": "b322b35ef36558ff",
+   "lastmod": "2026-12-13"
   },
   "murfreesboro-tennessee": {
    "id": "Q501766",
-   "hash": "8d6547d29bf7870f",
-   "lastmod": "2026-11-17"
+   "hash": "2dcaee7ed24e7687",
+   "lastmod": "2026-12-13"
   },
   "muros-spain": {
    "id": "Q578957",
-   "hash": "c416ec7191f5570e",
-   "lastmod": "2026-11-17"
+   "hash": "b2bc72626bc586d2",
+   "lastmod": "2026-12-13"
   },
   "mytilene-greece": {
    "id": "Q189059",
-   "hash": "65d85e5582ebd2f5",
-   "lastmod": "2026-11-17"
+   "hash": "3db384ecda570d61",
+   "lastmod": "2026-12-13"
   },
   "mytishchi-russia": {
    "id": "Q23185",
@@ -3652,13 +3647,13 @@
   },
   "n-djamena-chad": {
    "id": "Q3659",
-   "hash": "0ca85d7e306a4678",
-   "lastmod": "2026-11-17"
+   "hash": "0f081d3e17b9d687",
+   "lastmod": "2026-12-13"
   },
   "naarden-netherlands": {
    "id": "Q9949",
-   "hash": "e42504c6ae5b6ce8",
-   "lastmod": "2026-11-30"
+   "hash": "6fea273b9eba2f66",
+   "lastmod": "2026-12-13"
   },
   "nablus-palestine": {
    "id": "Q214178",
@@ -3667,38 +3662,38 @@
   },
   "nachod-czech-republic": {
    "id": "Q591823",
-   "hash": "a73242a2d64b4b93",
-   "lastmod": "2026-11-17"
+   "hash": "e61d087cfb6087b5",
+   "lastmod": "2026-12-13"
   },
   "nagasaki-japan": {
    "id": "Q38234",
-   "hash": "9c6aba5d290bcc5f",
-   "lastmod": "2026-11-17"
+   "hash": "aba23eb4ac2c3478",
+   "lastmod": "2026-12-13"
   },
   "nagykanizsa-hungary": {
    "id": "Q14424",
-   "hash": "950719dcb7439e50",
-   "lastmod": "2026-11-17"
+   "hash": "54d6975b7c100f0b",
+   "lastmod": "2026-12-13"
   },
   "nairobi-kenya": {
    "id": "Q3870",
-   "hash": "c5b8a9093b4c06af",
-   "lastmod": "2026-11-30"
+   "hash": "549353c300d736be",
+   "lastmod": "2026-12-13"
   },
   "najaf-iraq": {
    "id": "Q168193",
-   "hash": "a40df610f65129e6",
-   "lastmod": "2026-11-17"
+   "hash": "9541b18972874dba",
+   "lastmod": "2026-12-13"
   },
   "najera-spain": {
    "id": "Q776113",
-   "hash": "869e7445c868f594",
-   "lastmod": "2026-11-17"
+   "hash": "196d9f5ae2014eec",
+   "lastmod": "2026-12-13"
   },
   "nakhchivan-azerbaijan": {
    "id": "Q230104",
-   "hash": "2326f95e91cac93c",
-   "lastmod": "2026-11-17"
+   "hash": "d4e4bb6b86c203d3",
+   "lastmod": "2026-12-13"
   },
   "namur-belgium": {
    "id": "Q134121",
@@ -3707,33 +3702,33 @@
   },
   "nancy-france": {
    "id": "Q40898",
-   "hash": "4dcfd9232423c6e0",
-   "lastmod": "2026-11-17"
+   "hash": "7f5864781116b327",
+   "lastmod": "2026-12-13"
   },
   "nanjing-people-s-republic-of-china": {
    "id": "Q16666",
-   "hash": "2f4d99c2d6216275",
-   "lastmod": "2026-11-30"
+   "hash": "bc61d9778ac0dfe8",
+   "lastmod": "2026-12-13"
   },
   "nantes-france": {
    "id": "Q12191",
-   "hash": "6fd39ec118e53c07",
-   "lastmod": "2026-11-30"
+   "hash": "7751f70934e55746",
+   "lastmod": "2026-12-13"
   },
   "naples-italy": {
    "id": "Q2634",
-   "hash": "e9e8921728151452",
-   "lastmod": "2026-11-30"
+   "hash": "ad29187b439eca09",
+   "lastmod": "2026-12-13"
   },
   "nara-japan": {
    "id": "Q169134",
-   "hash": "b58d5f078a32e3bf",
-   "lastmod": "2026-11-30"
+   "hash": "1b92a8b515b84ec1",
+   "lastmod": "2026-12-13"
   },
   "narbonne-france": {
    "id": "Q6555",
-   "hash": "88063eda5bb5e8b1",
-   "lastmod": "2026-11-30"
+   "hash": "007960b53f0a2961",
+   "lastmod": "2026-12-13"
   },
   "narva-estonia": {
    "id": "Q102158",
@@ -3742,38 +3737,38 @@
   },
   "nashville-tennessee": {
    "id": "Q23197",
-   "hash": "a2c98eac1031a555",
-   "lastmod": "2026-11-17"
+   "hash": "8169e62970184c6e",
+   "lastmod": "2026-12-13"
   },
   "nasiriyah-iraq": {
    "id": "Q38811",
-   "hash": "794322ce6dcb8180",
-   "lastmod": "2026-11-17"
+   "hash": "2be6b8ae01238019",
+   "lastmod": "2026-12-13"
   },
   "nassau-the-bahamas": {
    "id": "Q2467",
-   "hash": "924603d00cbb793b",
-   "lastmod": "2026-11-30"
+   "hash": "a00c459cb112c280",
+   "lastmod": "2026-12-13"
   },
   "nauen-germany": {
    "id": "Q581994",
-   "hash": "af2952db2c631ceb",
-   "lastmod": "2026-11-17"
+   "hash": "9e94a45a9e2c23d0",
+   "lastmod": "2026-12-13"
   },
   "nazareth-israel": {
    "id": "Q430776",
-   "hash": "a8703638191bcddf",
-   "lastmod": "2026-11-30"
+   "hash": "f07a058b15a8126b",
+   "lastmod": "2026-12-13"
   },
   "nazran-russia": {
    "id": "Q163935",
-   "hash": "3d84e539b2badf6d",
-   "lastmod": "2026-11-23"
+   "hash": "8fce4bf5ae32fd3a",
+   "lastmod": "2026-12-13"
   },
   "neresheim-germany": {
    "id": "Q572431",
-   "hash": "4336719e51e90d84",
-   "lastmod": "2026-11-17"
+   "hash": "df189d6991010c92",
+   "lastmod": "2026-12-13"
   },
   "netanya-israel": {
    "id": "Q192225",
@@ -3782,18 +3777,18 @@
   },
   "neuss-germany": {
    "id": "Q2948",
-   "hash": "73cc165baccd3d9e",
-   "lastmod": "2026-11-17"
+   "hash": "99a3805315824334",
+   "lastmod": "2026-12-13"
   },
   "new-bern-north-carolina": {
    "id": "Q1002490",
-   "hash": "e1cd305f5dcb77a8",
-   "lastmod": "2026-11-17"
+   "hash": "6e1f295fb612adbb",
+   "lastmod": "2026-12-13"
   },
   "new-orleans-louisiana": {
    "id": "Q34404",
-   "hash": "25c306898d9fcd9e",
-   "lastmod": "2026-11-30"
+   "hash": "bf99f9c5f3e0dfe2",
+   "lastmod": "2026-12-13"
   },
   "new-york-city-new-york": {
    "id": "Q60",
@@ -3807,13 +3802,13 @@
   },
   "newbury-england": {
    "id": "Q655874",
-   "hash": "148c4a67c9237330",
-   "lastmod": "2026-11-23"
+   "hash": "7e62b1de5f33ae7d",
+   "lastmod": "2026-12-13"
   },
   "newport-news-virginia": {
    "id": "Q335017",
-   "hash": "83de56d07796967a",
-   "lastmod": "2026-11-17"
+   "hash": "e867b46698cd3077",
+   "lastmod": "2026-12-13"
   },
   "newry-northern-ireland": {
    "id": "Q269980",
@@ -3822,23 +3817,23 @@
   },
   "nicaea-turkey": {
    "id": "Q739037",
-   "hash": "721802099277a526",
-   "lastmod": "2026-11-30"
+   "hash": "033d81fa7a1c7329",
+   "lastmod": "2026-12-13"
   },
   "nice-france": {
    "id": "Q33959",
-   "hash": "5d2ceb3706c1c9de",
-   "lastmod": "2026-11-30"
+   "hash": "efdc990bddc2d318",
+   "lastmod": "2026-12-13"
   },
   "nicotera-italy": {
    "id": "Q54724",
-   "hash": "b13dd4be22461632",
-   "lastmod": "2026-11-17"
+   "hash": "f289a33f46ea1faf",
+   "lastmod": "2026-12-13"
   },
   "nieuwpoort-belgium": {
    "id": "Q623310",
-   "hash": "132c0d8ad11bb9f7",
-   "lastmod": "2026-11-17"
+   "hash": "e4cadf6d2a8fe737",
+   "lastmod": "2026-12-13"
   },
   "nijmegen-netherlands": {
    "id": "Q47887",
@@ -3847,98 +3842,98 @@
   },
   "nis-serbia": {
    "id": "Q129259",
-   "hash": "02686f52a147ec5c",
-   "lastmod": "2026-11-17"
+   "hash": "9d2385a91238eef9",
+   "lastmod": "2026-12-13"
   },
   "nocera-inferiore-italy": {
    "id": "Q81138",
-   "hash": "dabc40991449ad28",
-   "lastmod": "2026-11-30"
+   "hash": "932e2470040d7859",
+   "lastmod": "2026-12-13"
   },
   "noida-uttar-pradesh": {
    "id": "Q278204",
-   "hash": "61b5306cc173110a",
-   "lastmod": "2026-11-30"
+   "hash": "67210cba9a992d00",
+   "lastmod": "2026-12-13"
   },
   "nola-italy": {
    "id": "Q72288",
-   "hash": "8e63df896cf0840b",
-   "lastmod": "2026-11-30"
+   "hash": "1aeffa582aea6525",
+   "lastmod": "2026-12-13"
   },
   "nordlingen-germany": {
    "id": "Q489902",
-   "hash": "a796c49aa96f048a",
-   "lastmod": "2026-11-17"
+   "hash": "d3b10d912bc90b71",
+   "lastmod": "2026-12-13"
   },
   "norfolk-virginia": {
    "id": "Q49231",
-   "hash": "719301b9ff7005aa",
-   "lastmod": "2026-11-17"
+   "hash": "c88fddc42101cef5",
+   "lastmod": "2026-12-13"
   },
   "northampton-england": {
    "id": "Q192240",
-   "hash": "6279dce7c220abf5",
-   "lastmod": "2026-11-17"
+   "hash": "a27257300cbc646e",
+   "lastmod": "2026-12-13"
   },
   "norwalk-connecticut": {
    "id": "Q54217",
-   "hash": "60d30fcd43a2e914",
-   "lastmod": "2026-11-30"
+   "hash": "e6758ed6241a2b6f",
+   "lastmod": "2026-12-13"
   },
   "novara-italy": {
    "id": "Q6046",
-   "hash": "103e2d7fb5a9a55c",
-   "lastmod": "2026-11-17"
+   "hash": "6b2555bf48945b96",
+   "lastmod": "2026-12-13"
   },
   "novi-sad-serbia": {
    "id": "Q55630",
-   "hash": "95ecf8ff331c4003",
-   "lastmod": "2026-11-30"
+   "hash": "29ac0b67d293b57f",
+   "lastmod": "2026-12-13"
   },
   "nuremberg-germany": {
    "id": "Q2090",
-   "hash": "84eb6435e06d2a52",
-   "lastmod": "2026-11-17"
+   "hash": "3aab0be9bf8d073d",
+   "lastmod": "2026-12-13"
   },
   "nyon-switzerland": {
    "id": "Q64027",
-   "hash": "3b8f633586b7695c",
-   "lastmod": "2026-11-30"
+   "hash": "bdf5f207f43fe250",
+   "lastmod": "2026-12-13"
   },
   "oakland-california": {
    "id": "Q17042",
-   "hash": "9f902d2e3b6e6f38",
-   "lastmod": "2026-11-30"
+   "hash": "ff968c5e49982c52",
+   "lastmod": "2026-12-13"
   },
   "ocana-spain": {
    "id": "Q957767",
-   "hash": "daeb6b98a553b620",
-   "lastmod": "2026-11-17"
+   "hash": "e63f7eff9a1dc37e",
+   "lastmod": "2026-12-13"
   },
   "occhiobello-italy": {
    "id": "Q34592",
-   "hash": "475157020e2aca06",
-   "lastmod": "2026-11-23"
+   "hash": "fd8087607aa9196d",
+   "lastmod": "2026-12-13"
   },
   "odawara-japan": {
    "id": "Q267258",
-   "hash": "86246f5f8479955e",
-   "lastmod": "2026-11-30"
+   "hash": "8dbf9f6a1f58e611",
+   "lastmod": "2026-12-13"
   },
   "odesa-ukraine": {
    "id": "Q1874",
-   "hash": "3bdb97d1e9641d28",
-   "lastmod": "2026-11-17"
+   "hash": "592a906bcbfc5deb",
+   "lastmod": "2026-12-13"
   },
   "odintsovo-russia": {
    "id": "Q175742",
-   "hash": "42ae52f49a84ec0b",
-   "lastmod": "2026-11-30"
+   "hash": "7971783b9d9974cc",
+   "lastmod": "2026-12-13"
   },
   "odz-poland": {
    "id": "Q580",
-   "hash": "b26b598065ebd556",
-   "lastmod": "2026-11-17"
+   "hash": "ff965f1eb70484aa",
+   "lastmod": "2026-12-13"
   },
   "ofakim-israel": {
    "id": "Q167632",
@@ -3947,73 +3942,73 @@
   },
   "offenburg-germany": {
    "id": "Q4044",
-   "hash": "8636745f36130ded",
-   "lastmod": "2026-11-17"
+   "hash": "f1e069f3d6e4bf4f",
+   "lastmod": "2026-12-13"
   },
   "ogdensburg-new-york": {
    "id": "Q684406",
-   "hash": "838e178a691cddb9",
-   "lastmod": "2026-11-30"
+   "hash": "0e08e3c9d873189a",
+   "lastmod": "2026-12-13"
   },
   "okhtyrka-ukraine": {
    "id": "Q1013471",
-   "hash": "0ce70eccb509969a",
-   "lastmod": "2026-11-17"
+   "hash": "3b66025e7a6ed914",
+   "lastmod": "2026-12-13"
   },
   "olomouc-czech-republic": {
    "id": "Q81137",
-   "hash": "96a403389642416d",
-   "lastmod": "2026-11-17"
+   "hash": "f176b8d8dfc2e64c",
+   "lastmod": "2026-12-13"
   },
   "oran-algeria": {
    "id": "Q131818",
-   "hash": "3f4bd31ab85c03af",
-   "lastmod": "2026-11-17"
+   "hash": "ffc8d83594f9a8e5",
+   "lastmod": "2026-12-13"
   },
   "orihuela-spain": {
    "id": "Q487786",
-   "hash": "c14f2b71f5328543",
-   "lastmod": "2026-11-17"
+   "hash": "427f6d3ff63d408f",
+   "lastmod": "2026-12-13"
   },
   "orleans-france": {
    "id": "Q6548",
-   "hash": "194f9ab57048c9f1",
-   "lastmod": "2026-11-23"
+   "hash": "9b370c1c54ba764c",
+   "lastmod": "2026-12-13"
   },
   "orly-france": {
    "id": "Q236058",
-   "hash": "6c8de342febe43ba",
-   "lastmod": "2026-11-30"
+   "hash": "c64ab54dbf7e1eae",
+   "lastmod": "2026-12-13"
   },
   "osaka-japan": {
    "id": "Q35765",
-   "hash": "f0a90ef5b579f3df",
-   "lastmod": "2026-11-23"
+   "hash": "5ecc2b6431abfdab",
+   "lastmod": "2026-12-13"
   },
   "osan-south-korea": {
    "id": "Q42129",
-   "hash": "44a8e7a0608f5cce",
-   "lastmod": "2026-11-17"
+   "hash": "96ecd684fa703f4e",
+   "lastmod": "2026-12-13"
   },
   "osijek-croatia": {
    "id": "Q1640",
-   "hash": "462a3ea628c55061",
-   "lastmod": "2026-11-17"
+   "hash": "4d98fb07a980a411",
+   "lastmod": "2026-12-13"
   },
   "osimo-italy": {
    "id": "Q124554",
-   "hash": "172f86539aa8950f",
-   "lastmod": "2026-11-30"
+   "hash": "53cfbdc8027ef86a",
+   "lastmod": "2026-12-13"
   },
   "oss-netherlands": {
    "id": "Q9859",
-   "hash": "5b15564a6739af95",
-   "lastmod": "2026-11-17"
+   "hash": "bff2050475f0447b",
+   "lastmod": "2026-12-13"
   },
   "ostend-belgium": {
    "id": "Q12996",
-   "hash": "cfe80828c16d8890",
-   "lastmod": "2026-11-17"
+   "hash": "73df0a460b9eeb9c",
+   "lastmod": "2026-12-13"
   },
   "ostia-italy": {
    "id": "Q1012797",
@@ -4022,83 +4017,68 @@
   },
   "oswestry-england": {
    "id": "Q1009221",
-   "hash": "fabefc2246aa35d2",
-   "lastmod": "2026-11-17"
-  },
-  "otsu-japan": {
-   "id": "Q202907",
-   "hash": "7fcd89bbb65a0ed3",
-   "lastmod": "2026-11-17"
+   "hash": "ec5cbb8aa01648a8",
+   "lastmod": "2026-12-13"
   },
   "ouagadougou-burkina-faso": {
    "id": "Q3777",
-   "hash": "ae72caf732386c6e",
-   "lastmod": "2026-11-17"
+   "hash": "9e3181da4ea3d4ff",
+   "lastmod": "2026-12-13"
   },
   "oudenaarde-belgium": {
    "id": "Q12992",
-   "hash": "8763a40b0bb746af",
-   "lastmod": "2026-11-30"
+   "hash": "beb9bbe27e482481",
+   "lastmod": "2026-12-13"
   },
   "oviedo-spain": {
    "id": "Q14317",
-   "hash": "9ac4b70d7765b4bf",
-   "lastmod": "2026-11-30"
-  },
-  "owicz-poland": {
-   "id": "Q109992",
-   "hash": "4b5b75a2f15df132",
-   "lastmod": "2026-11-30"
+   "hash": "4e5b9ac8e695465f",
+   "lastmod": "2026-12-13"
   },
   "oxford-england": {
    "id": "Q34217",
-   "hash": "14f90e8367e89d93",
-   "lastmod": "2026-11-23"
+   "hash": "6da5265f5fc766f6",
+   "lastmod": "2026-12-13"
   },
   "pakrac-croatia": {
    "id": "Q398115",
-   "hash": "8c0d0b92180aabe0",
-   "lastmod": "2026-11-17"
+   "hash": "a24cfaec93e836f0",
+   "lastmod": "2026-12-13"
   },
   "pale-bosnia-and-herzegovina": {
    "id": "Q222084",
-   "hash": "91acea416c0c4cdf",
-   "lastmod": "2026-11-30"
+   "hash": "593a4d6258abbea6",
+   "lastmod": "2026-12-13"
   },
   "palermo-italy": {
    "id": "Q2656",
-   "hash": "d96678c39ef40646",
-   "lastmod": "2026-11-17"
+   "hash": "01f2e8e48a3be0bf",
+   "lastmod": "2026-12-13"
   },
   "palestro-italy": {
    "id": "Q41003",
-   "hash": "be178ff9f7832637",
-   "lastmod": "2026-11-17"
-  },
-  "palma-spain": {
-   "id": "Q8826",
-   "hash": "58fc635a82024319",
-   "lastmod": "2026-11-30"
+   "hash": "4f9a6e9cf260af8a",
+   "lastmod": "2026-12-13"
   },
   "palmanova-italy": {
    "id": "Q53302",
-   "hash": "99a56583d53e2d95",
-   "lastmod": "2026-11-30"
+   "hash": "f23d6cc73070daed",
+   "lastmod": "2026-12-13"
   },
   "palmi-italy": {
    "id": "Q54633",
-   "hash": "8ba76efc0c7ef419",
-   "lastmod": "2026-11-17"
+   "hash": "90fae8bcc35d9d1b",
+   "lastmod": "2026-12-13"
   },
   "palmyra-syria": {
    "id": "Q5747",
-   "hash": "9bf488904f64463e",
-   "lastmod": "2026-11-23"
+   "hash": "438e87cc2113fb66",
+   "lastmod": "2026-12-13"
   },
   "pamplona-spain": {
    "id": "Q10282",
-   "hash": "a65786fcf52d1cb0",
-   "lastmod": "2026-11-17"
+   "hash": "5e86f42933fa83c5",
+   "lastmod": "2026-12-13"
   },
   "pancevo-serbia": {
    "id": "Q205432",
@@ -4107,18 +4087,18 @@
   },
   "pancorbo-spain": {
    "id": "Q1631272",
-   "hash": "f530b855a625942e",
-   "lastmod": "2026-11-17"
+   "hash": "8d1d29f12ddbb19a",
+   "lastmod": "2026-12-13"
   },
   "panipat-haryana": {
    "id": "Q139706",
-   "hash": "6aef4b5534533222",
-   "lastmod": "2026-11-17"
+   "hash": "06553878d4111329",
+   "lastmod": "2026-12-13"
   },
   "paris-france": {
    "id": "Q90",
-   "hash": "b52caaaf7ebab86b",
-   "lastmod": "2026-11-30"
+   "hash": "4f48f9863bdea50f",
+   "lastmod": "2026-12-13"
   },
   "pastrengo-italy": {
    "id": "Q55934",
@@ -4127,28 +4107,28 @@
   },
   "paterson-new-jersey": {
    "id": "Q138391",
-   "hash": "7e223ac4eec30fb5",
-   "lastmod": "2026-11-23"
+   "hash": "6305abd1840d8f8e",
+   "lastmod": "2026-12-13"
   },
   "patras-greece": {
    "id": "Q133123",
-   "hash": "aa9498e33f3355a6",
-   "lastmod": "2026-11-17"
+   "hash": "fa146f0371463e5e",
+   "lastmod": "2026-12-13"
   },
   "pavia-italy": {
    "id": "Q6259",
-   "hash": "5b33457ac08f9371",
-   "lastmod": "2026-11-23"
+   "hash": "82190ecd08dabdc6",
+   "lastmod": "2026-12-13"
   },
   "peekskill-new-york": {
    "id": "Q876191",
-   "hash": "d6c01ef0374010d6",
-   "lastmod": "2026-11-30"
+   "hash": "20220962fd9a1efd",
+   "lastmod": "2026-12-13"
   },
   "pensacola-florida": {
    "id": "Q486306",
-   "hash": "23e4070130b8dd12",
-   "lastmod": "2026-11-30"
+   "hash": "acb0a3d60ac37780",
+   "lastmod": "2026-12-13"
   },
   "peronne-france": {
    "id": "Q217768",
@@ -4157,23 +4137,23 @@
   },
   "perpignan-france": {
    "id": "Q6730",
-   "hash": "6e2506d093c4e82c",
-   "lastmod": "2026-11-30"
+   "hash": "7f93ae92a5181880",
+   "lastmod": "2026-12-13"
   },
   "perth-scotland": {
    "id": "Q203000",
-   "hash": "3b910568feaa40cf",
-   "lastmod": "2026-11-17"
+   "hash": "8b903718929d47dc",
+   "lastmod": "2026-12-13"
   },
   "pesaro-italy": {
    "id": "Q13134",
-   "hash": "94a49db1e81f8cd2",
-   "lastmod": "2026-11-17"
+   "hash": "5abc7cfc18db8be8",
+   "lastmod": "2026-12-13"
   },
   "peshawar-pakistan": {
    "id": "Q1113311",
-   "hash": "89ead39232f94d8c",
-   "lastmod": "2026-11-30"
+   "hash": "30c0a1adcbb5e400",
+   "lastmod": "2026-12-13"
   },
   "petersburg-virginia": {
    "id": "Q511964",
@@ -4187,58 +4167,58 @@
   },
   "philippsburg-germany": {
    "id": "Q541161",
-   "hash": "2ebd311f1e352b12",
-   "lastmod": "2026-11-30"
+   "hash": "3ba886a8775b027b",
+   "lastmod": "2026-12-13"
   },
   "piacenza-italy": {
    "id": "Q13329",
-   "hash": "6c366816bddf948c",
-   "lastmod": "2026-11-17"
+   "hash": "af561185e99819c9",
+   "lastmod": "2026-12-13"
   },
   "picquigny-france": {
    "id": "Q587061",
-   "hash": "eb112be02c951cf0",
-   "lastmod": "2026-11-17"
+   "hash": "7a8c2b116f56dbc5",
+   "lastmod": "2026-12-13"
   },
   "pirmasens-germany": {
    "id": "Q14849",
-   "hash": "4a5a976b5f8ccacb",
-   "lastmod": "2026-11-17"
+   "hash": "96a1ba1ac40d9abe",
+   "lastmod": "2026-12-13"
   },
   "pirna-germany": {
    "id": "Q6477",
-   "hash": "aee0378cd15fb956",
-   "lastmod": "2026-11-30"
+   "hash": "08131131b9e67016",
+   "lastmod": "2026-12-13"
   },
   "pittsburgh-pennsylvania": {
    "id": "Q1342",
-   "hash": "94de5632e93a6a70",
-   "lastmod": "2026-11-23"
+   "hash": "bfd27424afc7d167",
+   "lastmod": "2026-12-13"
   },
   "pizzighettone-italy": {
    "id": "Q42619",
-   "hash": "a6682c25b9f963dc",
-   "lastmod": "2026-11-17"
+   "hash": "a4bd39d0245a0ca5",
+   "lastmod": "2026-12-13"
   },
   "ploiesti-romania": {
    "id": "Q179585",
-   "hash": "850e758cf974128d",
-   "lastmod": "2026-11-17"
+   "hash": "dca4710e22b81df4",
+   "lastmod": "2026-12-13"
   },
   "plymouth-england": {
    "id": "Q43382",
-   "hash": "48b0f8a058368107",
-   "lastmod": "2026-11-30"
+   "hash": "9310aa6ebf4f2b7b",
+   "lastmod": "2026-12-13"
   },
   "poitiers-france": {
    "id": "Q6616",
-   "hash": "29c514aefafff3ea",
-   "lastmod": "2026-11-17"
+   "hash": "ad7ba0e9196d4666",
+   "lastmod": "2026-12-13"
   },
   "polesella-italy": {
    "id": "Q34382",
-   "hash": "399564a8d39669b1",
-   "lastmod": "2026-11-23"
+   "hash": "b2a7ecaae19925c3",
+   "lastmod": "2026-12-13"
   },
   "pomezia-italy": {
    "id": "Q243172",
@@ -4252,138 +4232,143 @@
   },
   "pondicherry-puducherry": {
    "id": "Q639421",
-   "hash": "590c49af821efb30",
-   "lastmod": "2026-11-17"
+   "hash": "cc6bca782c928f71",
+   "lastmod": "2026-12-13"
   },
   "pontevico-italy": {
    "id": "Q111460",
-   "hash": "ca37b3b4915c5220",
-   "lastmod": "2026-11-17"
+   "hash": "8785b85e41763bd7",
+   "lastmod": "2026-12-13"
   },
   "pontoise-france": {
    "id": "Q201352",
-   "hash": "4331788c8605fb8f",
-   "lastmod": "2026-11-30"
+   "hash": "999af0b8faa08a15",
+   "lastmod": "2026-12-13"
   },
   "port-au-prince-haiti": {
    "id": "Q34261",
-   "hash": "fd6ad138c5ac535e",
-   "lastmod": "2026-11-17"
+   "hash": "3df4b80ca6919a6c",
+   "lastmod": "2026-12-13"
   },
   "port-said-egypt": {
    "id": "Q134509",
-   "hash": "ea00ed24cf36d595",
-   "lastmod": "2026-11-17"
+   "hash": "944c403b690b4ae6",
+   "lastmod": "2026-12-13"
   },
   "portland-maine": {
    "id": "Q49201",
-   "hash": "4ad3e62b6c5cf30f",
-   "lastmod": "2026-11-17"
+   "hash": "1a1c3338dc7a40c7",
+   "lastmod": "2026-12-13"
   },
   "portland-oregon": {
    "id": "Q6106",
-   "hash": "c9ff68570637fb8f",
-   "lastmod": "2026-11-30"
+   "hash": "b50d5aafb1bbc993",
+   "lastmod": "2026-12-13"
   },
   "porto-portugal": {
    "id": "Q36433",
-   "hash": "6ccddcf9d4026d1f",
-   "lastmod": "2026-11-23"
+   "hash": "2224fbae823b934f",
+   "lastmod": "2026-12-13"
   },
   "portsmouth-england": {
    "id": "Q72259",
-   "hash": "3e90a09572cee455",
-   "lastmod": "2026-11-30"
+   "hash": "60eef51cb33ce2cd",
+   "lastmod": "2026-12-13"
   },
   "positano-italy": {
    "id": "Q81345",
-   "hash": "6fb25d96b3ecf90b",
-   "lastmod": "2026-11-30"
+   "hash": "0c3b25bc34f409c1",
+   "lastmod": "2026-12-13"
   },
   "potsdam-germany": {
    "id": "Q1711",
-   "hash": "64e054e7e6a6144e",
-   "lastmod": "2026-11-30"
+   "hash": "cb57b36c04d169db",
+   "lastmod": "2026-12-13"
   },
   "poznan-poland": {
    "id": "Q268",
-   "hash": "b518f9d62dcc59ae",
-   "lastmod": "2026-11-30"
+   "hash": "e65b5e6260c62eac",
+   "lastmod": "2026-12-13"
   },
   "prague-czech-republic": {
    "id": "Q1085",
-   "hash": "09005b0b3d270778",
-   "lastmod": "2026-11-30"
+   "hash": "51fe1c7ec9692611",
+   "lastmod": "2026-12-13"
   },
   "predore-italy": {
    "id": "Q101474",
-   "hash": "584d72f2e820d070",
-   "lastmod": "2026-11-17"
+   "hash": "55fb5a1180c10977",
+   "lastmod": "2026-12-13"
   },
   "preston-england": {
    "id": "Q184090",
-   "hash": "d901104027afddff",
-   "lastmod": "2026-11-30"
+   "hash": "6a672c3b551142f6",
+   "lastmod": "2026-12-13"
   },
   "preveza-greece": {
    "id": "Q213898",
-   "hash": "f30dcd8a6bbcce51",
-   "lastmod": "2026-11-30"
+   "hash": "6c845fa741047515",
+   "lastmod": "2026-12-13"
   },
   "prijedor-bosnia-and-herzegovina": {
    "id": "Q323986",
-   "hash": "4716c02356cb8594",
-   "lastmod": "2026-11-17"
+   "hash": "150b8bcd0727b408",
+   "lastmod": "2026-12-13"
   },
   "princeton-new-jersey": {
    "id": "Q138518",
-   "hash": "176742711039c9d7",
-   "lastmod": "2026-11-30"
+   "hash": "42263387bc2f6901",
+   "lastmod": "2026-12-13"
   },
   "pristina-kosovo": {
    "id": "Q25270",
-   "hash": "77a4d909bd82bd00",
-   "lastmod": "2026-11-23"
+   "hash": "48b7f79880552470",
+   "lastmod": "2026-12-13"
   },
   "przemysl-poland": {
    "id": "Q208473",
-   "hash": "8aaa09cda3ac0518",
-   "lastmod": "2026-11-17"
+   "hash": "eb9026e0f3457388",
+   "lastmod": "2026-12-13"
   },
   "pszczyna-poland": {
    "id": "Q948304",
-   "hash": "7e2500ea8b64fd75",
-   "lastmod": "2026-11-30"
+   "hash": "13d5cb5a442a16ca",
+   "lastmod": "2026-12-13"
   },
   "pu-tusk-poland": {
    "id": "Q62937",
-   "hash": "896adf3496fb16c1",
-   "lastmod": "2026-11-23"
+   "hash": "00ea009814f5eca0",
+   "lastmod": "2026-12-13"
+  },
+  "puebla-mexico": {
+   "id": "Q125293",
+   "hash": "882a592130efc8a1",
+   "lastmod": "2026-12-13"
   },
   "pune-maharashtra": {
    "id": "Q1538",
-   "hash": "697031d5de8f0ca9",
-   "lastmod": "2026-11-30"
+   "hash": "5756ce22182c5e8d",
+   "lastmod": "2026-12-13"
   },
   "pylos-greece": {
    "id": "Q7263152",
-   "hash": "1d19e6f8095ab621",
-   "lastmod": "2026-11-30"
+   "hash": "3184b57f0db87d20",
+   "lastmod": "2026-12-13"
   },
   "pyongyang-north-korea": {
    "id": "Q18808",
-   "hash": "c39f0db0dfdfc0bc",
-   "lastmod": "2026-11-23"
+   "hash": "2b7086f1fe6474f6",
+   "lastmod": "2026-12-13"
   },
   "qamishli-syria": {
    "id": "Q212757",
-   "hash": "d3975c72383c5e37",
-   "lastmod": "2026-11-17"
+   "hash": "9de240322621dd3b",
+   "lastmod": "2026-12-13"
   },
   "quebec-city-quebec": {
    "id": "Q2145",
-   "hash": "9db59e49eafbf602",
-   "lastmod": "2026-11-30"
+   "hash": "86c96a8476451c61",
+   "lastmod": "2026-12-13"
   },
   "queens-new-york": {
    "id": "Q18424",
@@ -4392,23 +4377,23 @@
   },
   "quetta-pakistan": {
    "id": "Q185458",
-   "hash": "45625d8955697043",
-   "lastmod": "2026-11-30"
+   "hash": "36f829b67582ae27",
+   "lastmod": "2026-12-13"
   },
   "quiberon-france": {
    "id": "Q128783",
-   "hash": "f93c305be39edf61",
-   "lastmod": "2026-11-17"
+   "hash": "61fa98cc421a1349",
+   "lastmod": "2026-12-13"
   },
   "quilmes-argentina": {
    "id": "Q828782",
-   "hash": "b4eb096b49cb1304",
-   "lastmod": "2026-11-30"
+   "hash": "346a3be64a7fb6a1",
+   "lastmod": "2026-12-13"
   },
   "quistello-italy": {
    "id": "Q42210",
-   "hash": "9339ae5ed574874e",
-   "lastmod": "2026-11-17"
+   "hash": "b4d5d245708ea702",
+   "lastmod": "2026-12-13"
   },
   "ra-anana-israel": {
    "id": "Q309164",
@@ -4417,8 +4402,8 @@
   },
   "rabaul-papua-new-guinea": {
    "id": "Q218768",
-   "hash": "a5971de0253d2b1c",
-   "lastmod": "2026-11-17"
+   "hash": "3e20543e897ec6c0",
+   "lastmod": "2026-12-13"
   },
   "rafah-palestine": {
    "id": "Q172343",
@@ -4427,13 +4412,13 @@
   },
   "rakvere-estonia": {
    "id": "Q191889",
-   "hash": "00259c3a4029b2f9",
-   "lastmod": "2026-11-30"
+   "hash": "97b35c0881086e3a",
+   "lastmod": "2026-12-13"
   },
   "ramadi-iraq": {
    "id": "Q192961",
-   "hash": "f066c24a135a5e87",
-   "lastmod": "2026-11-17"
+   "hash": "b9d0c69360475cd7",
+   "lastmod": "2026-12-13"
   },
   "ramallah-palestine": {
    "id": "Q158119",
@@ -4442,83 +4427,83 @@
   },
   "rapallo-italy": {
    "id": "Q210098",
-   "hash": "f9b81e5a71ef284f",
-   "lastmod": "2026-11-23"
+   "hash": "83731fa24ae7c396",
+   "lastmod": "2026-12-13"
   },
   "raqqa-syria": {
    "id": "Q283368",
-   "hash": "a4fd49c59b79e2e9",
-   "lastmod": "2026-11-17"
+   "hash": "e866f8d893eff972",
+   "lastmod": "2026-12-13"
   },
   "rastatt-germany": {
    "id": "Q6874",
-   "hash": "0076896647d07b0a",
-   "lastmod": "2026-11-30"
+   "hash": "192f676a8aae3ac7",
+   "lastmod": "2026-12-13"
   },
   "ravenna-italy": {
    "id": "Q13364",
-   "hash": "69a01fc779af3891",
-   "lastmod": "2026-11-17"
+   "hash": "5759f84c76e7e3ca",
+   "lastmod": "2026-12-13"
   },
   "raymond-mississippi": {
    "id": "Q1779125",
-   "hash": "349c894118b26597",
-   "lastmod": "2026-11-17"
+   "hash": "b85c8fca5a28909c",
+   "lastmod": "2026-12-13"
   },
   "reading-england": {
    "id": "Q161491",
-   "hash": "858fd1873e9ab5e3",
-   "lastmod": "2026-11-30"
+   "hash": "e2144ef78240a1ca",
+   "lastmod": "2026-12-13"
   },
   "recife-brazil": {
    "id": "Q48344",
-   "hash": "65ddbfaca3c33f39",
-   "lastmod": "2026-11-17"
+   "hash": "3942738757de2068",
+   "lastmod": "2026-12-13"
   },
   "reggio-calabria-italy": {
    "id": "Q8471",
-   "hash": "c588e0fffd113058",
-   "lastmod": "2026-11-17"
+   "hash": "bfc2f861b4c0cf4f",
+   "lastmod": "2026-12-13"
   },
   "reimerswaal-netherlands": {
    "id": "Q10078",
-   "hash": "3b1f02f5cc5dec35",
-   "lastmod": "2026-11-17"
+   "hash": "965db84ccb6fc071",
+   "lastmod": "2026-12-13"
   },
   "reims-france": {
    "id": "Q41876",
-   "hash": "6501850a93de74bd",
-   "lastmod": "2026-11-30"
+   "hash": "1253161aabba0151",
+   "lastmod": "2026-12-13"
   },
   "remagen-germany": {
    "id": "Q486548",
-   "hash": "97eda0f5248cb516",
-   "lastmod": "2026-11-30"
+   "hash": "92a57a2e8aa100b1",
+   "lastmod": "2026-12-13"
   },
   "retz-austria": {
    "id": "Q140180",
-   "hash": "fb8a7bd92cc00927",
-   "lastmod": "2026-11-17"
+   "hash": "08225b152be9c362",
+   "lastmod": "2026-12-13"
   },
   "reus-spain": {
    "id": "Q487096",
-   "hash": "08e87c9532d15fd6",
-   "lastmod": "2026-11-30"
+   "hash": "43846ad2b444c8ca",
+   "lastmod": "2026-12-13"
   },
   "reykjavik-iceland": {
    "id": "Q1764",
-   "hash": "8d49907f07876b10",
-   "lastmod": "2026-11-30"
+   "hash": "b6363c38a502cbd3",
+   "lastmod": "2026-12-13"
   },
   "rheinberg-germany": {
    "id": "Q16086",
-   "hash": "4a111b9f0af9e817",
-   "lastmod": "2026-11-30"
+   "hash": "96ccfefd19884dcc",
+   "lastmod": "2026-12-13"
   },
   "rheinfelden-germany": {
    "id": "Q16077",
-   "hash": "31db045989e58de7",
-   "lastmod": "2026-11-17"
+   "hash": "8bf71f4b645036c3",
+   "lastmod": "2026-12-13"
   },
   "rho-italy": {
    "id": "Q42784",
@@ -4527,8 +4512,8 @@
   },
   "rhodes-greece": {
    "id": "Q43048",
-   "hash": "04c1eb08bf670425",
-   "lastmod": "2026-11-17"
+   "hash": "717d64cd423074c0",
+   "lastmod": "2026-12-13"
   },
   "richmond-virginia": {
    "id": "Q43421",
@@ -4542,13 +4527,13 @@
   },
   "rimini-italy": {
    "id": "Q13369",
-   "hash": "7c98a94b2a37374c",
-   "lastmod": "2026-11-17"
+   "hash": "3358086d1b8a467e",
+   "lastmod": "2026-12-13"
   },
   "rio-de-janeiro-brazil": {
    "id": "Q8678",
-   "hash": "b02198b7e63b4485",
-   "lastmod": "2026-11-30"
+   "hash": "e3d038ff82d4e412",
+   "lastmod": "2026-12-13"
   },
   "rishon-lezion-israel": {
    "id": "Q201051",
@@ -4557,8 +4542,8 @@
   },
   "rivoli-italy": {
    "id": "Q10231",
-   "hash": "c7c1259ee1cfad8d",
-   "lastmod": "2026-11-17"
+   "hash": "89b37a78064929f5",
+   "lastmod": "2026-12-13"
   },
   "rockville-maryland": {
    "id": "Q327022",
@@ -4567,43 +4552,43 @@
   },
   "rome-italy": {
    "id": "Q220",
-   "hash": "ad2e7901eb0f16b2",
-   "lastmod": "2026-11-30"
+   "hash": "b200d083ff7a9591",
+   "lastmod": "2026-12-13"
   },
   "rometta-italy": {
    "id": "Q139826",
-   "hash": "a7604ac4e3b5bd1e",
-   "lastmod": "2026-11-17"
+   "hash": "ce45300bea9fe22d",
+   "lastmod": "2026-12-13"
   },
   "roses-spain": {
    "id": "Q11822",
-   "hash": "7236b1ed30ee5228",
-   "lastmod": "2026-11-30"
+   "hash": "eb583dc557bb4147",
+   "lastmod": "2026-12-13"
   },
   "rotterdam-netherlands": {
    "id": "Q34370",
-   "hash": "f7eefe970a3d73a5",
-   "lastmod": "2026-11-30"
+   "hash": "3435942160de44a7",
+   "lastmod": "2026-12-13"
   },
   "rouen-france": {
    "id": "Q30974",
-   "hash": "a12a43a7d65ebf52",
-   "lastmod": "2026-11-30"
+   "hash": "e69d956431ed27bf",
+   "lastmod": "2026-12-13"
   },
   "rovereto-italy": {
    "id": "Q279373",
-   "hash": "913b6bbfc14c8244",
-   "lastmod": "2026-11-17"
+   "hash": "0eac755a4b716fe7",
+   "lastmod": "2026-12-13"
   },
   "saarbrucken-germany": {
    "id": "Q1724",
-   "hash": "774a6155b0b3ade3",
-   "lastmod": "2026-11-17"
+   "hash": "2e747a86ac9a6a1c",
+   "lastmod": "2026-12-13"
   },
   "sabac-serbia": {
    "id": "Q204472",
-   "hash": "d8cfd9d49350b949",
-   "lastmod": "2026-11-17"
+   "hash": "530a8bb02c8309e6",
+   "lastmod": "2026-12-13"
   },
   "sabadell-spain": {
    "id": "Q12258",
@@ -4612,133 +4597,138 @@
   },
   "sacramento-california": {
    "id": "Q18013",
-   "hash": "ca6771100fdbd113",
-   "lastmod": "2026-11-30"
+   "hash": "3501199c3f241e77",
+   "lastmod": "2026-12-13"
   },
   "safed-israel": {
    "id": "Q188336",
-   "hash": "4e1a109d36f2e972",
-   "lastmod": "2026-11-30"
+   "hash": "4ded9c8d062e152c",
+   "lastmod": "2026-12-13"
   },
   "sagunto-spain": {
    "id": "Q47483",
-   "hash": "2d6c56bfe82f1d12",
-   "lastmod": "2026-11-30"
+   "hash": "6080440dd02429d2",
+   "lastmod": "2026-12-13"
   },
   "saint-dizier-france": {
    "id": "Q208310",
-   "hash": "3fe1580f2bd8d595",
-   "lastmod": "2026-11-17"
+   "hash": "9a2743992259b0e6",
+   "lastmod": "2026-12-13"
   },
   "saint-jean-d-angely-france": {
    "id": "Q348807",
-   "hash": "68d0e23587082745",
-   "lastmod": "2026-11-17"
+   "hash": "8d9584fc9bce6294",
+   "lastmod": "2026-12-13"
   },
   "saint-lo-france": {
    "id": "Q181704",
-   "hash": "bda54e80f8895319",
-   "lastmod": "2026-11-30"
+   "hash": "420f271eca069d91",
+   "lastmod": "2026-12-13"
   },
   "saint-malo-france": {
    "id": "Q163108",
-   "hash": "565cf5fdaa1817fc",
-   "lastmod": "2026-11-30"
+   "hash": "a91ef65aa8bc4bc3",
+   "lastmod": "2026-12-13"
   },
   "saint-martin-de-re-france": {
    "id": "Q845987",
-   "hash": "3e2433dcc0c3b2cf",
-   "lastmod": "2026-11-17"
+   "hash": "fc84ad9381d2aeef",
+   "lastmod": "2026-12-13"
   },
   "saint-mihiel-france": {
    "id": "Q194932",
-   "hash": "6c022a02b7e8010f",
-   "lastmod": "2026-11-17"
+   "hash": "b733364bc5c77453",
+   "lastmod": "2026-12-13"
   },
   "saint-omer-france": {
    "id": "Q208793",
-   "hash": "97f0ae8e1d4d794e",
-   "lastmod": "2026-11-17"
+   "hash": "869561a264fdf080",
+   "lastmod": "2026-12-13"
   },
   "saint-petersburg-russia": {
    "id": "Q656",
-   "hash": "a9921a4ec6c27f98",
-   "lastmod": "2026-11-30"
+   "hash": "7a8801914349fbaa",
+   "lastmod": "2026-12-13"
   },
   "saint-quentin-france": {
    "id": "Q182744",
-   "hash": "96a87de24abb8cb7",
-   "lastmod": "2026-11-17"
+   "hash": "6df02f64764bcdf8",
+   "lastmod": "2026-12-13"
   },
   "saintes-france": {
    "id": "Q191126",
-   "hash": "c3cdea27e90839bd",
-   "lastmod": "2026-11-17"
+   "hash": "0793329130c934ca",
+   "lastmod": "2026-12-13"
   },
   "saitama-japan": {
    "id": "Q134635",
-   "hash": "30ae6e49d9c42475",
-   "lastmod": "2026-11-30"
+   "hash": "053388e1f322d8b1",
+   "lastmod": "2026-12-13"
   },
   "sakai-japan": {
    "id": "Q193428",
-   "hash": "5834c716d07b944b",
-   "lastmod": "2026-11-23"
+   "hash": "59813f6434aab0cf",
+   "lastmod": "2026-12-13"
   },
   "salamanca-spain": {
    "id": "Q15695",
-   "hash": "de363a33a24b210f",
-   "lastmod": "2026-11-17"
+   "hash": "4573f68025eb0bc5",
+   "lastmod": "2026-12-13"
   },
   "sale-morocco": {
    "id": "Q466046",
-   "hash": "3d76e2bc0f3c30e8",
-   "lastmod": "2026-11-30"
+   "hash": "fd5baaa8d6976ab0",
+   "lastmod": "2026-12-13"
   },
   "salem-massachusetts": {
    "id": "Q54140",
-   "hash": "777a2d301d8a4d78",
-   "lastmod": "2026-11-30"
+   "hash": "0a1b19d31f1e0eae",
+   "lastmod": "2026-12-13"
   },
   "salerno-italy": {
    "id": "Q1083",
-   "hash": "72d9607fff7d78cd",
-   "lastmod": "2026-11-30"
+   "hash": "63caef3fb064b020",
+   "lastmod": "2026-12-13"
   },
   "salo-italy": {
    "id": "Q111705",
-   "hash": "234338866aef6d8c",
-   "lastmod": "2026-11-17"
+   "hash": "1bafd6540a17e216",
+   "lastmod": "2026-12-13"
   },
   "salvador-bahia": {
    "id": "Q36947",
-   "hash": "06328114b39bbb06",
-   "lastmod": "2026-11-17"
+   "hash": "bef646c522f0ccef",
+   "lastmod": "2026-12-13"
   },
   "samarkand-uzbekistan": {
    "id": "Q5753",
-   "hash": "34e57e1a9b3548ce",
-   "lastmod": "2026-11-17"
+   "hash": "45fd2c9a63a51c2f",
+   "lastmod": "2026-12-13"
+  },
+  "san-antonio-texas": {
+   "id": "Q975",
+   "hash": "70e2779ee1df0514",
+   "lastmod": "2026-12-13"
   },
   "san-francisco-california": {
    "id": "Q62",
-   "hash": "797a4f52675d1e19",
-   "lastmod": "2026-11-30"
+   "hash": "a87373f38e3be81e",
+   "lastmod": "2026-12-13"
   },
   "san-gabriel-california": {
    "id": "Q953437",
-   "hash": "91817ad32918d5bd",
-   "lastmod": "2026-11-30"
+   "hash": "b98935e8e2aa324b",
+   "lastmod": "2026-12-13"
   },
   "san-marino-san-marino": {
    "id": "Q1848",
-   "hash": "d81b8d9733e3f4b1",
-   "lastmod": "2026-11-17"
+   "hash": "66f7b9eed71bf8ed",
+   "lastmod": "2026-12-13"
   },
   "san-salvador-el-salvador": {
    "id": "Q3110",
-   "hash": "e2f8fa708234e8ae",
-   "lastmod": "2026-11-17"
+   "hash": "273153b1035ca4a0",
+   "lastmod": "2026-12-13"
   },
   "san-sebastian-de-los-reyes-spain": {
    "id": "Q484717",
@@ -4747,98 +4737,98 @@
   },
   "san-sebastian-spain": {
    "id": "Q10313",
-   "hash": "7d30bb796de1b59b",
-   "lastmod": "2026-11-17"
+   "hash": "4c108fb7c4395ebb",
+   "lastmod": "2026-12-13"
   },
   "sanaa-yemen": {
    "id": "Q2471",
-   "hash": "a0fdff232734cf4b",
-   "lastmod": "2026-11-30"
+   "hash": "b61248325bb4ea55",
+   "lastmod": "2026-12-13"
   },
   "sant-llorenc-de-la-muga-spain": {
    "id": "Q11832",
-   "hash": "19ef35dc0d75327a",
-   "lastmod": "2026-11-30"
+   "hash": "919776492e7ae26c",
+   "lastmod": "2026-12-13"
   },
   "santa-cruz-de-tenerife-spain": {
    "id": "Q14328",
-   "hash": "fae52153bdfdea33",
-   "lastmod": "2026-11-17"
+   "hash": "4dad860b9ef79841",
+   "lastmod": "2026-12-13"
   },
   "santa-fe-new-mexico": {
    "id": "Q38555",
-   "hash": "dc252755727a69d5",
-   "lastmod": "2026-11-30"
+   "hash": "2d0c7cad757f8af7",
+   "lastmod": "2026-12-13"
   },
   "santarem-portugal": {
    "id": "Q273877",
-   "hash": "d5e5b574a13d09e9",
-   "lastmod": "2026-11-17"
+   "hash": "c55a7b2c2c041ad9",
+   "lastmod": "2026-12-13"
   },
   "santiago-chile": {
    "id": "Q2887",
-   "hash": "a26c67ffd43ced0d",
-   "lastmod": "2026-11-23"
+   "hash": "94ec390682523b2a",
+   "lastmod": "2026-12-13"
   },
   "santiago-de-cuba-cuba": {
    "id": "Q117040",
-   "hash": "618081501c6b9f98",
-   "lastmod": "2026-11-17"
+   "hash": "dd36e3c39bfbb0a2",
+   "lastmod": "2026-12-13"
   },
   "santo-domingo-dominican-republic": {
    "id": "Q34820",
-   "hash": "1d5d0e2e2c696cc7",
-   "lastmod": "2026-11-30"
+   "hash": "1270903d0ac3114d",
+   "lastmod": "2026-12-13"
   },
   "sarajevo-bosnia-and-herzegovina": {
    "id": "Q11194",
-   "hash": "c9103643c882c7eb",
-   "lastmod": "2026-11-30"
+   "hash": "4bbca79be1950520",
+   "lastmod": "2026-12-13"
   },
   "sardis-turkey": {
    "id": "Q232615",
-   "hash": "e097234e7b56acd7",
-   "lastmod": "2026-11-17"
+   "hash": "4349ccca90807c3e",
+   "lastmod": "2026-12-13"
   },
   "saumur-france": {
    "id": "Q193821",
-   "hash": "81ee9541ad7f3dd1",
-   "lastmod": "2026-11-23"
+   "hash": "789e688269daab5a",
+   "lastmod": "2026-12-13"
   },
   "savannah-georgia": {
    "id": "Q83813",
-   "hash": "916d680f899dcea4",
-   "lastmod": "2026-11-30"
+   "hash": "bc56a45cfc3d785d",
+   "lastmod": "2026-12-13"
   },
   "savenay-france": {
    "id": "Q816233",
-   "hash": "25960ad1d3de9638",
-   "lastmod": "2026-11-17"
+   "hash": "6880142795d62d66",
+   "lastmod": "2026-12-13"
   },
   "schaffhausen-switzerland": {
    "id": "Q9009",
-   "hash": "a55e6370d99366c3",
-   "lastmod": "2026-11-17"
+   "hash": "ea7539e55b410c1c",
+   "lastmod": "2026-12-13"
   },
   "schengen-luxembourg": {
    "id": "Q183841",
-   "hash": "9e32102011421b21",
-   "lastmod": "2026-11-23"
+   "hash": "d0406ed6222498f8",
+   "lastmod": "2026-12-13"
   },
   "schio-italy": {
    "id": "Q47262",
-   "hash": "35d62bdfb719906a",
-   "lastmod": "2026-11-17"
+   "hash": "faaf5ea9e8616b18",
+   "lastmod": "2026-12-13"
   },
   "schoonhoven-netherlands": {
    "id": "Q478036",
-   "hash": "4919761857651095",
-   "lastmod": "2026-11-17"
+   "hash": "1172b7b8a40f866d",
+   "lastmod": "2026-12-13"
   },
   "schwyz-switzerland": {
    "id": "Q68155",
-   "hash": "108d0cc4549ed849",
-   "lastmod": "2026-11-17"
+   "hash": "ff5b6d0e5d13cbe9",
+   "lastmod": "2026-12-13"
   },
   "sderot-israel": {
    "id": "Q123196",
@@ -4847,123 +4837,123 @@
   },
   "seattle-washington": {
    "id": "Q5083",
-   "hash": "4efe87ca40e10706",
-   "lastmod": "2026-11-17"
+   "hash": "c1614a244dfeea09",
+   "lastmod": "2026-12-13"
   },
   "sedan-france": {
    "id": "Q184371",
-   "hash": "f53aaab1890a8bd6",
-   "lastmod": "2026-11-23"
+   "hash": "0e62056125f53561",
+   "lastmod": "2026-12-13"
   },
   "seelow-germany": {
    "id": "Q587069",
-   "hash": "fd87b96027c68683",
-   "lastmod": "2026-11-17"
+   "hash": "99a5d6d4743d1ce7",
+   "lastmod": "2026-12-13"
   },
   "segre-france": {
    "id": "Q549330",
-   "hash": "2fc24284095f7d53",
-   "lastmod": "2026-11-17"
+   "hash": "70f43a9f6360108a",
+   "lastmod": "2026-12-13"
   },
   "selestat-france": {
    "id": "Q22737",
-   "hash": "14f9c06d9ae026b6",
-   "lastmod": "2026-11-30"
+   "hash": "b0d0ef04b5e7dc17",
+   "lastmod": "2026-12-13"
   },
   "seoul-south-korea": {
    "id": "Q8684",
-   "hash": "0718e246d3bb1356",
-   "lastmod": "2026-11-30"
+   "hash": "00b49741cb629497",
+   "lastmod": "2026-12-13"
   },
   "serres-greece": {
    "id": "Q206957",
-   "hash": "f5b00b9e4d9beabb",
-   "lastmod": "2026-11-17"
+   "hash": "a60e40e961855d53",
+   "lastmod": "2026-12-13"
   },
   "sevastopol-ukraine": {
    "id": "Q7525",
-   "hash": "2c7368787fbf8169",
-   "lastmod": "2026-11-17"
+   "hash": "d644c91b16379276",
+   "lastmod": "2026-12-13"
   },
   "seville-spain": {
    "id": "Q8717",
-   "hash": "48ddc12d8f7d4aab",
-   "lastmod": "2026-11-17"
+   "hash": "72228ef10a070cbf",
+   "lastmod": "2026-12-13"
   },
   "shali-russia": {
    "id": "Q198163",
-   "hash": "85cb22e7d908935b",
-   "lastmod": "2026-11-23"
+   "hash": "7a014cf439024b53",
+   "lastmod": "2026-12-13"
   },
   "shamakhi-azerbaijan": {
    "id": "Q388224",
-   "hash": "8c65bba4563df823",
-   "lastmod": "2026-11-17"
+   "hash": "6328cd685dd419c7",
+   "lastmod": "2026-12-13"
   },
   "shanghai-people-s-republic-of-china": {
    "id": "Q8686",
-   "hash": "b687e178e8b0a592",
-   "lastmod": "2026-11-30"
+   "hash": "e8842194442860f2",
+   "lastmod": "2026-12-13"
   },
   "shenzhen-people-s-republic-of-china": {
    "id": "Q15174",
-   "hash": "7738984dd7ad23b8",
-   "lastmod": "2026-11-23"
+   "hash": "eb47c9505a8d627d",
+   "lastmod": "2026-12-13"
   },
   "shimonoseki-japan": {
    "id": "Q203308",
-   "hash": "4cd6d8a2207e18ec",
-   "lastmod": "2026-11-17"
+   "hash": "4b3fbf0c424727f7",
+   "lastmod": "2026-12-13"
   },
   "shrewsbury-england": {
    "id": "Q201970",
-   "hash": "5ad7b02cd256066e",
-   "lastmod": "2026-11-17"
+   "hash": "8779467a5a987473",
+   "lastmod": "2026-12-13"
   },
   "shusha-azerbaijan": {
    "id": "Q158903",
-   "hash": "bbfba8418381c92e",
-   "lastmod": "2026-11-17"
+   "hash": "756c6cd264d3f512",
+   "lastmod": "2026-12-13"
   },
   "sidon-lebanon": {
    "id": "Q163490",
-   "hash": "1bf978225378a162",
-   "lastmod": "2026-11-30"
+   "hash": "691268fba2bfb32d",
+   "lastmod": "2026-12-13"
   },
   "silistra-bulgaria": {
    "id": "Q182428",
-   "hash": "496df224ac1838d1",
-   "lastmod": "2026-11-17"
+   "hash": "422f4808c083500f",
+   "lastmod": "2026-12-13"
   },
   "sillamae-estonia": {
    "id": "Q207748",
-   "hash": "d00eaa8ac19e22cf",
-   "lastmod": "2026-11-30"
+   "hash": "39bb25e183349b64",
+   "lastmod": "2026-12-13"
   },
   "simancas-spain": {
    "id": "Q986572",
-   "hash": "e49822fde5e5d145",
-   "lastmod": "2026-11-23"
+   "hash": "94f697a8e516aa6d",
+   "lastmod": "2026-12-13"
   },
   "simferopol-ukraine": {
    "id": "Q19566",
-   "hash": "d07ce9edee9c5a28",
-   "lastmod": "2026-11-23"
+   "hash": "278a69d3d5387645",
+   "lastmod": "2026-12-13"
   },
   "singapore-singapore": {
    "id": "Q334",
-   "hash": "e2a9d2d950e057ae",
-   "lastmod": "2026-11-23"
+   "hash": "03b604d8fe3483e0",
+   "lastmod": "2026-12-13"
   },
   "sinjar-iraq": {
    "id": "Q955690",
-   "hash": "3c2746f6b454a309",
-   "lastmod": "2026-11-17"
+   "hash": "622891755c2d3203",
+   "lastmod": "2026-12-13"
   },
   "sinsheim-germany": {
    "id": "Q14950",
-   "hash": "d6831f1b1ae0a055",
-   "lastmod": "2026-11-30"
+   "hash": "e0d8bdb2d1649ada",
+   "lastmod": "2026-12-13"
   },
   "sint-niklaas-belgium": {
    "id": "Q13127",
@@ -4972,53 +4962,53 @@
   },
   "sint-truiden-belgium": {
    "id": "Q37792",
-   "hash": "20bebfb0a7bba9a1",
-   "lastmod": "2026-11-30"
+   "hash": "9c773fe2d3760727",
+   "lastmod": "2026-12-13"
   },
   "sintra-portugal": {
    "id": "Q190187",
-   "hash": "30445a2cb3f6bf5d",
-   "lastmod": "2026-11-23"
+   "hash": "8321904c6f4381bc",
+   "lastmod": "2026-12-13"
   },
   "sirmium-serbia": {
    "id": "Q833060",
-   "hash": "e52bb792a52cca93",
-   "lastmod": "2026-11-30"
+   "hash": "fe807809211bba43",
+   "lastmod": "2026-12-13"
   },
   "sisak-croatia": {
    "id": "Q192119",
-   "hash": "a656b5df80d6b716",
-   "lastmod": "2026-11-17"
+   "hash": "5761c8d64f33aa77",
+   "lastmod": "2026-12-13"
   },
   "sloviansk-ukraine": {
    "id": "Q33581",
-   "hash": "5bc7de6578e98afd",
-   "lastmod": "2026-11-17"
+   "hash": "bd599b6dc6f6f1ae",
+   "lastmod": "2026-12-13"
   },
   "sluis-netherlands": {
    "id": "Q10080",
-   "hash": "371116cdf2f529d8",
-   "lastmod": "2026-11-30"
+   "hash": "d1b004e375268da3",
+   "lastmod": "2026-12-13"
   },
   "smolensk-russia": {
    "id": "Q2337",
-   "hash": "0d988320f393ecb0",
-   "lastmod": "2026-11-17"
+   "hash": "82626d3fac6b781d",
+   "lastmod": "2026-12-13"
   },
   "sofia-bulgaria": {
    "id": "Q472",
-   "hash": "b7427b82e4eb3a27",
-   "lastmod": "2026-11-17"
+   "hash": "148a85675aa1a1a7",
+   "lastmod": "2026-12-13"
   },
   "soissons-france": {
    "id": "Q167152",
-   "hash": "6d32cd9fcfb8649e",
-   "lastmod": "2026-11-30"
+   "hash": "b0ad6746d14a27a4",
+   "lastmod": "2026-12-13"
   },
   "soledar-ukraine": {
    "id": "Q2399843",
-   "hash": "25bbf4e76d6ff381",
-   "lastmod": "2026-11-17"
+   "hash": "53dd592c5bf6f2dd",
+   "lastmod": "2026-12-13"
   },
   "solferino-italy": {
    "id": "Q42788",
@@ -5027,53 +5017,53 @@
   },
   "solingen-germany": {
    "id": "Q2942",
-   "hash": "79b5f23f36354976",
-   "lastmod": "2026-11-17"
+   "hash": "9e13b380dad81035",
+   "lastmod": "2026-12-13"
   },
   "sosnowiec-poland": {
    "id": "Q105060",
-   "hash": "e6be2192335a823d",
-   "lastmod": "2026-11-17"
+   "hash": "8924aa4dc260c73c",
+   "lastmod": "2026-12-13"
   },
   "spanish-fort-alabama": {
    "id": "Q79945",
-   "hash": "f4048daffbc29d22",
-   "lastmod": "2026-11-30"
+   "hash": "1f8975ef2408a56f",
+   "lastmod": "2026-12-13"
   },
   "spokane-washington": {
    "id": "Q187805",
-   "hash": "f6a7c75b168e137c",
-   "lastmod": "2026-11-17"
+   "hash": "427319af26db7567",
+   "lastmod": "2026-12-13"
   },
   "springfield-missouri": {
    "id": "Q135615",
-   "hash": "6f55c3570d1e8595",
-   "lastmod": "2026-11-17"
+   "hash": "8f489d159eac7e45",
+   "lastmod": "2026-12-13"
   },
   "srebrenica-bosnia-and-herzegovina": {
    "id": "Q156053",
-   "hash": "897e661ef05b4925",
-   "lastmod": "2026-11-17"
+   "hash": "9d3f7dda16ae9973",
+   "lastmod": "2026-12-13"
   },
   "srinagar-jammu-and-kashmir": {
    "id": "Q170115",
-   "hash": "85363ac9055166f3",
-   "lastmod": "2026-11-17"
+   "hash": "58d72fabfed41edb",
+   "lastmod": "2026-12-13"
   },
   "st-albans-england": {
    "id": "Q6226",
-   "hash": "705e5cf5f160d5b9",
-   "lastmod": "2026-11-30"
+   "hash": "4572ea833a8bc2af",
+   "lastmod": "2026-12-13"
   },
   "st-louis-missouri": {
    "id": "Q38022",
-   "hash": "9fdca84aad3d60d1",
-   "lastmod": "2026-11-30"
+   "hash": "e96b5d7f67efb06a",
+   "lastmod": "2026-12-13"
   },
   "stadtlohn-germany": {
    "id": "Q200567",
-   "hash": "459ded5c5e77beff",
-   "lastmod": "2026-11-17"
+   "hash": "a3514090f3a55e02",
+   "lastmod": "2026-12-13"
   },
   "staten-island-new-york": {
    "id": "Q18432",
@@ -5082,23 +5072,23 @@
   },
   "stirling-scotland": {
    "id": "Q182923",
-   "hash": "01990ed5c0035169",
-   "lastmod": "2026-11-23"
+   "hash": "ce249c1abb89d1fb",
+   "lastmod": "2026-12-13"
   },
   "stockerau-austria": {
    "id": "Q494283",
-   "hash": "bfd8db129f6d9bf0",
-   "lastmod": "2026-11-30"
+   "hash": "56d2c7446fcea1b7",
+   "lastmod": "2026-12-13"
   },
   "stockholm-sweden": {
    "id": "Q1754",
-   "hash": "03850e2fc08844e1",
-   "lastmod": "2026-11-30"
+   "hash": "8deca3cb223ef002",
+   "lastmod": "2026-12-13"
   },
   "stralsund-germany": {
    "id": "Q4065",
-   "hash": "6cadf121a5f33d5d",
-   "lastmod": "2026-11-17"
+   "hash": "e23db88d9f440db5",
+   "lastmod": "2026-12-13"
   },
   "strasbourg-france": {
    "id": "Q6602",
@@ -5107,113 +5097,118 @@
   },
   "suffolk-virginia": {
    "id": "Q342428",
-   "hash": "4bfe4e178d6c8ec3",
-   "lastmod": "2026-11-17"
+   "hash": "c6b33852ad12848a",
+   "lastmod": "2026-12-13"
   },
   "surat-gujarat": {
    "id": "Q4629",
-   "hash": "e446964995d548b7",
-   "lastmod": "2026-11-30"
+   "hash": "712276fc9b6fd2d1",
+   "lastmod": "2026-12-13"
   },
   "swindon-england": {
    "id": "Q200942",
-   "hash": "1ef30dd0761e3730",
-   "lastmod": "2026-11-17"
+   "hash": "aff62262d2daf019",
+   "lastmod": "2026-12-13"
   },
   "sydney-new-south-wales": {
    "id": "Q3130",
-   "hash": "1feba1e8afa43230",
-   "lastmod": "2026-11-17"
+   "hash": "21a3896b74bb89b9",
+   "lastmod": "2026-12-13"
   },
   "syracuse-italy": {
    "id": "Q13670",
-   "hash": "904ed267aca13aff",
-   "lastmod": "2026-11-17"
+   "hash": "371c6e12066fdc6f",
+   "lastmod": "2026-12-13"
   },
   "szekesfehervar-hungary": {
    "id": "Q130212",
-   "hash": "c5fdbd294d4a0f57",
-   "lastmod": "2026-11-30"
+   "hash": "2962f115f2731c65",
+   "lastmod": "2026-12-13"
   },
   "tabor-czech-republic": {
    "id": "Q193721",
-   "hash": "6d68776c5e70bb00",
-   "lastmod": "2026-11-17"
+   "hash": "0eb8dfa3871f28bf",
+   "lastmod": "2026-12-13"
   },
   "tabriz-iran": {
    "id": "Q80053",
-   "hash": "739e9ec9b956be50",
-   "lastmod": "2026-11-30"
+   "hash": "98686e17f6c17f79",
+   "lastmod": "2026-12-13"
   },
   "tallinn-estonia": {
    "id": "Q1770",
-   "hash": "63ad7e411b99609d",
-   "lastmod": "2026-11-30"
+   "hash": "e90ce84429b53e41",
+   "lastmod": "2026-12-13"
+  },
+  "tampa-florida": {
+   "id": "Q49255",
+   "hash": "6a0cdd7b6acb8e6f",
+   "lastmod": "2026-12-13"
   },
   "tangerang-indonesia": {
    "id": "Q10127",
-   "hash": "5cb602f9e4438843",
-   "lastmod": "2026-11-23"
+   "hash": "778cf277f8b840d7",
+   "lastmod": "2026-12-13"
   },
   "taormina-italy": {
    "id": "Q199952",
-   "hash": "543b148aea5f170e",
-   "lastmod": "2026-11-17"
+   "hash": "4283ebfa327c2935",
+   "lastmod": "2026-12-13"
   },
   "tapa-estonia": {
    "id": "Q650577",
-   "hash": "b5e5aff690a2f0ce",
-   "lastmod": "2026-11-30"
+   "hash": "700f2b52ffeaa78d",
+   "lastmod": "2026-12-13"
   },
   "taranto-italy": {
    "id": "Q13498",
-   "hash": "90ecbc7d94892d7d",
-   "lastmod": "2026-11-17"
+   "hash": "6fedea4ac58743a7",
+   "lastmod": "2026-12-13"
   },
   "tarifa-spain": {
    "id": "Q222702",
-   "hash": "81aa607612c4c8bc",
-   "lastmod": "2026-11-17"
+   "hash": "9ca567c4044b5be8",
+   "lastmod": "2026-12-13"
   },
   "tarnow-poland": {
    "id": "Q106281",
-   "hash": "3eaf1eabe732f2a3",
-   "lastmod": "2026-11-17"
+   "hash": "a0f2f35a4c11ab5e",
+   "lastmod": "2026-12-13"
   },
   "tarragona-spain": {
    "id": "Q15088",
-   "hash": "9f29cf4b166a6e26",
-   "lastmod": "2026-11-30"
+   "hash": "7078fcfceacb5343",
+   "lastmod": "2026-12-13"
   },
   "tartu-estonia": {
    "id": "Q13972",
-   "hash": "c23d7e99b23ec792",
-   "lastmod": "2026-11-30"
+   "hash": "1d974bcb769c2b1d",
+   "lastmod": "2026-12-13"
   },
   "tashkent-uzbekistan": {
    "id": "Q269",
-   "hash": "e185cf7b7c2ced7a",
-   "lastmod": "2026-11-30"
+   "hash": "a4da760c8bbd8878",
+   "lastmod": "2026-12-13"
   },
   "tauberbischofsheim-germany": {
    "id": "Q61724",
-   "hash": "a912fc05b221d4b9",
-   "lastmod": "2026-11-17"
+   "hash": "6db7a31bd14cbe52",
+   "lastmod": "2026-12-13"
   },
   "taunton-england": {
    "id": "Q845619",
-   "hash": "801d049a823c1acc",
-   "lastmod": "2026-11-30"
+   "hash": "98a7dc6a89f6dcfc",
+   "lastmod": "2026-12-13"
   },
   "tbilisi-georgia": {
    "id": "Q994",
-   "hash": "fa4f5bcb3ed181ca",
-   "lastmod": "2026-11-17"
+   "hash": "c79ffe8de1f9ba16",
+   "lastmod": "2026-12-13"
   },
   "tehran-iran": {
    "id": "Q3616",
-   "hash": "1b6b41f7f27e11c8",
-   "lastmod": "2026-11-30"
+   "hash": "d87bf4e38b718706",
+   "lastmod": "2026-12-13"
   },
   "tel-aviv-israel": {
    "id": "Q33935",
@@ -5222,8 +5217,8 @@
   },
   "teplice-czech-republic": {
    "id": "Q146342",
-   "hash": "5fccc17f0c7f36f3",
-   "lastmod": "2026-11-17"
+   "hash": "122dbaf93c351a28",
+   "lastmod": "2026-12-13"
   },
   "the-bronx-new-york": {
    "id": "Q18426",
@@ -5237,58 +5232,58 @@
   },
   "thebes-greece": {
    "id": "Q5760",
-   "hash": "a1ce1b6e15dac226",
-   "lastmod": "2026-11-30"
+   "hash": "8e351de43aaba77d",
+   "lastmod": "2026-12-13"
   },
   "thessaloniki-greece": {
    "id": "Q17151",
-   "hash": "3056859d236689d2",
-   "lastmod": "2026-11-17"
+   "hash": "8864f74e7cc4ea2d",
+   "lastmod": "2026-12-13"
   },
   "thionville-france": {
    "id": "Q22640",
-   "hash": "1d8fbe47f22ea121",
-   "lastmod": "2026-11-17"
+   "hash": "5f3e65a6476a3dcb",
+   "lastmod": "2026-12-13"
   },
   "thouars-france": {
    "id": "Q279681",
-   "hash": "573247f7f4256804",
-   "lastmod": "2026-11-23"
+   "hash": "a2f3626a72eedd41",
+   "lastmod": "2026-12-13"
   },
   "tiberias-israel": {
    "id": "Q151920",
-   "hash": "771f86d49cbcfbfe",
-   "lastmod": "2026-11-30"
+   "hash": "c6254b7b61a754d9",
+   "lastmod": "2026-12-13"
   },
   "tikrit-iraq": {
    "id": "Q165444",
-   "hash": "d552bc341c1d2795",
-   "lastmod": "2026-11-30"
+   "hash": "f0d8711f7b54ef8d",
+   "lastmod": "2026-12-13"
   },
   "tilburg-netherlands": {
    "id": "Q26430",
-   "hash": "5ee58d1998326c3b",
-   "lastmod": "2026-11-17"
+   "hash": "6faed14a488a7ca7",
+   "lastmod": "2026-12-13"
   },
   "timbuktu-mali": {
    "id": "Q9427",
-   "hash": "aa9a49cd52ae356a",
-   "lastmod": "2026-11-17"
+   "hash": "3319cc5c47b08b7c",
+   "lastmod": "2026-12-13"
   },
   "tiraspol-moldova": {
    "id": "Q132572",
-   "hash": "f498c2a5c866e862",
-   "lastmod": "2026-11-17"
+   "hash": "93b8898e34d0eacb",
+   "lastmod": "2026-12-13"
   },
   "tlemcen-algeria": {
    "id": "Q185134",
-   "hash": "cd95699a58e0726a",
-   "lastmod": "2026-11-17"
+   "hash": "b0461f1410833bd5",
+   "lastmod": "2026-12-13"
   },
   "tobruk-libya": {
    "id": "Q182092",
-   "hash": "5ee4c0bab0ec566d",
-   "lastmod": "2026-11-17"
+   "hash": "7653033892a55ea5",
+   "lastmod": "2026-12-13"
   },
   "tokyo-japan": {
    "id": "Q1490",
@@ -5297,73 +5292,73 @@
   },
   "toledo-spain": {
    "id": "Q5836",
-   "hash": "35af09b0bea47b38",
-   "lastmod": "2026-11-17"
+   "hash": "f9b403b70a9feff0",
+   "lastmod": "2026-12-13"
   },
   "tolentino-italy": {
    "id": "Q94978",
-   "hash": "e2b427411f137942",
-   "lastmod": "2026-11-17"
+   "hash": "5fa07034629bcd48",
+   "lastmod": "2026-12-13"
   },
   "tolosa-spain": {
    "id": "Q497801",
-   "hash": "14dc597803148523",
-   "lastmod": "2026-11-17"
+   "hash": "89cf76fcf3c94edd",
+   "lastmod": "2026-12-13"
   },
   "tomaszow-lubelski-poland": {
    "id": "Q911009",
-   "hash": "c698ffc198e4f824",
-   "lastmod": "2026-11-17"
+   "hash": "f68d4bc1fb4c455c",
+   "lastmod": "2026-12-13"
   },
   "tordesillas-spain": {
    "id": "Q286004",
-   "hash": "8c45668956aa3e98",
-   "lastmod": "2026-11-23"
+   "hash": "044b65c7301eda5d",
+   "lastmod": "2026-12-13"
   },
   "torgau-germany": {
    "id": "Q12062",
-   "hash": "c500bf2da7e46894",
-   "lastmod": "2026-11-17"
+   "hash": "a6effcde39b55810",
+   "lastmod": "2026-12-13"
   },
   "toronto-ontario": {
    "id": "Q172",
-   "hash": "e3daf41df70dc885",
-   "lastmod": "2026-11-30"
+   "hash": "01e059136a6ec56c",
+   "lastmod": "2026-12-13"
   },
   "torreon-coahuila": {
    "id": "Q386991",
-   "hash": "9ab5c9ed9dc4b674",
-   "lastmod": "2026-11-17"
+   "hash": "ebe9294d812ea2e4",
+   "lastmod": "2026-12-13"
   },
   "tortona-italy": {
    "id": "Q17686",
-   "hash": "9af818e8be1b3c34",
-   "lastmod": "2026-11-17"
+   "hash": "32863151175e4340",
+   "lastmod": "2026-12-13"
   },
   "tortosa-spain": {
    "id": "Q12812",
-   "hash": "0f991c42e3d5b7b1",
-   "lastmod": "2026-11-30"
+   "hash": "37944e7f8cadb67e",
+   "lastmod": "2026-12-13"
   },
   "torun-poland": {
    "id": "Q47554",
-   "hash": "487c34088a80feaa",
-   "lastmod": "2026-11-17"
+   "hash": "a5c0c40094f16466",
+   "lastmod": "2026-12-13"
   },
   "toul-france": {
    "id": "Q154728",
-   "hash": "58007bd5d0431324",
-   "lastmod": "2026-11-17"
+   "hash": "981f8b4a59ebc685",
+   "lastmod": "2026-12-13"
   },
   "toulon-france": {
    "id": "Q44160",
-   "hash": "da4ba86a213f9d40",
-   "lastmod": "2026-11-17"
+   "hash": "56a22c92374f68ac",
+   "lastmod": "2026-12-13"
   },
   "toulouse-france": {
    "id": "Q7880",
-   "hash": "c26f3c8e955db7f8",
-   "lastmod": "2026-11-30"
+   "hash": "78bd0407109cfa4e",
+   "lastmod": "2026-12-13"
   },
   "tourcoing-france": {
    "id": "Q182481",
@@ -5377,43 +5372,43 @@
   },
   "toyohashi-japan": {
    "id": "Q336431",
-   "hash": "2f7383c1811d73e2",
-   "lastmod": "2026-11-17"
+   "hash": "0aca3f43b7ca1071",
+   "lastmod": "2026-12-13"
   },
   "toyota-japan": {
    "id": "Q201117",
-   "hash": "9f69a1f8a0fc8518",
-   "lastmod": "2026-11-17"
+   "hash": "956843b77c665a80",
+   "lastmod": "2026-12-13"
   },
   "trakai-lithuania": {
    "id": "Q191015",
-   "hash": "8ec48076715fd037",
-   "lastmod": "2026-11-17"
+   "hash": "8d5747a14e4337aa",
+   "lastmod": "2026-12-13"
   },
   "trapani-italy": {
    "id": "Q13664",
-   "hash": "37a30e53856fa19e",
-   "lastmod": "2026-11-17"
+   "hash": "adab580325ff71dd",
+   "lastmod": "2026-12-13"
   },
   "trenton-new-jersey": {
    "id": "Q25330",
-   "hash": "e9d84cfa6851a4f8",
-   "lastmod": "2026-11-30"
+   "hash": "f4625baa38d439d9",
+   "lastmod": "2026-12-13"
   },
   "trieste-italy": {
    "id": "Q546",
-   "hash": "580f8e046e3f8691",
-   "lastmod": "2026-11-30"
+   "hash": "9677c787177b9561",
+   "lastmod": "2026-12-13"
   },
   "tripoli-greece": {
    "id": "Q193409",
-   "hash": "8669fa7da4212285",
-   "lastmod": "2026-11-30"
+   "hash": "908b6b8c66caf9d2",
+   "lastmod": "2026-12-13"
   },
   "tripoli-lebanon": {
    "id": "Q168954",
-   "hash": "e1e32e65498aa40a",
-   "lastmod": "2026-11-17"
+   "hash": "6e85612be9396df7",
+   "lastmod": "2026-12-13"
   },
   "tripoli-libya": {
    "id": "Q3579",
@@ -5422,23 +5417,23 @@
   },
   "trostianets-ukraine": {
    "id": "Q606706",
-   "hash": "9615128caaecac26",
-   "lastmod": "2026-11-17"
+   "hash": "37d739deea5d0cca",
+   "lastmod": "2026-12-13"
   },
   "troy-turkey": {
    "id": "Q22647",
-   "hash": "5d6afc3b1e89a03a",
-   "lastmod": "2026-11-17"
+   "hash": "24c23ee4ab7ed06a",
+   "lastmod": "2026-12-13"
   },
   "tucson-arizona": {
    "id": "Q18575",
-   "hash": "d2b7cd5355edc39a",
-   "lastmod": "2026-11-30"
+   "hash": "114e258ba76026b6",
+   "lastmod": "2026-12-13"
   },
   "tudela-spain": {
    "id": "Q244747",
-   "hash": "397d9764b11b5ab6",
-   "lastmod": "2026-11-17"
+   "hash": "ae59a16d2d75d027",
+   "lastmod": "2026-12-13"
   },
   "tulkarm-palestine": {
    "id": "Q985531",
@@ -5452,88 +5447,88 @@
   },
   "turbigo-italy": {
    "id": "Q42984",
-   "hash": "ba2296c2d7d2b235",
-   "lastmod": "2026-11-17"
+   "hash": "57a2a3cb3df896ed",
+   "lastmod": "2026-12-13"
   },
   "turin-italy": {
    "id": "Q495",
-   "hash": "edc6f17dc0c613b2",
-   "lastmod": "2026-11-17"
+   "hash": "fada4a78cf033d32",
+   "lastmod": "2026-12-13"
   },
   "turku-finland": {
    "id": "Q38511",
-   "hash": "e42a9ce95a62736c",
-   "lastmod": "2026-11-30"
+   "hash": "ec448f9f0a96886c",
+   "lastmod": "2026-12-13"
   },
   "turnhout-belgium": {
    "id": "Q271783",
-   "hash": "b44b29bd2df8e0c8",
-   "lastmod": "2026-11-17"
+   "hash": "b05bc92b6703d28b",
+   "lastmod": "2026-12-13"
   },
   "tuttlingen-germany": {
    "id": "Q15987",
-   "hash": "755ec38bc006bffe",
-   "lastmod": "2026-11-17"
+   "hash": "5dd13c78ee5de0b7",
+   "lastmod": "2026-12-13"
   },
   "tuzla-bosnia-and-herzegovina": {
    "id": "Q174684",
-   "hash": "af9e1f757cf845cc",
-   "lastmod": "2026-11-17"
+   "hash": "45fb74e918bfee23",
+   "lastmod": "2026-12-13"
   },
   "tychy-poland": {
    "id": "Q11977",
-   "hash": "c28ed3d94bc6cac8",
-   "lastmod": "2026-11-30"
+   "hash": "bdd71f0443a4bbb6",
+   "lastmod": "2026-12-13"
   },
   "tyre-lebanon": {
    "id": "Q82070",
-   "hash": "a7f31eaac9119f02",
-   "lastmod": "2026-11-30"
+   "hash": "1e55e0fb48234e9a",
+   "lastmod": "2026-12-13"
   },
   "uddevalla-sweden": {
    "id": "Q27447",
-   "hash": "384d1ca22b8807aa",
-   "lastmod": "2026-11-23"
+   "hash": "de56f227ccb73a69",
+   "lastmod": "2026-12-13"
   },
   "ueda-japan": {
    "id": "Q844852",
-   "hash": "0f054938614b03f7",
-   "lastmod": "2026-11-17"
+   "hash": "9e5b5c2333b82dbc",
+   "lastmod": "2026-12-13"
   },
   "uijeongbu-south-korea": {
    "id": "Q42135",
-   "hash": "d51c223f95887f19",
-   "lastmod": "2026-11-17"
+   "hash": "ac42e1483528a14b",
+   "lastmod": "2026-12-13"
   },
   "uji-japan": {
    "id": "Q326956",
-   "hash": "de87bf182109b933",
-   "lastmod": "2026-11-30"
+   "hash": "c411a46940185a1c",
+   "lastmod": "2026-12-13"
   },
   "ulm-germany": {
    "id": "Q3012",
-   "hash": "8cbeddb08dfbb119",
-   "lastmod": "2026-11-17"
+   "hash": "6c25e233201d432d",
+   "lastmod": "2026-12-13"
   },
   "uppsala-sweden": {
    "id": "Q25286",
-   "hash": "a9af46b0d8c716b2",
-   "lastmod": "2026-11-30"
+   "hash": "8b4c600dc0fee900",
+   "lastmod": "2026-12-13"
   },
   "utrecht-netherlands": {
    "id": "Q803",
-   "hash": "a68bb15d11c9a402",
-   "lastmod": "2026-11-30"
+   "hash": "164862f061e9b927",
+   "lastmod": "2026-12-13"
   },
   "vac-hungary": {
    "id": "Q207408",
-   "hash": "7c1f2b2d21c89e45",
-   "lastmod": "2026-11-30"
+   "hash": "f6a04c7686e6d1bb",
+   "lastmod": "2026-12-13"
   },
   "valencia-spain": {
    "id": "Q8818",
-   "hash": "5599f64c328335bb",
-   "lastmod": "2026-11-30"
+   "hash": "cddf245a81f40485",
+   "lastmod": "2026-12-13"
   },
   "valenciennes-france": {
    "id": "Q163795",
@@ -5547,68 +5542,68 @@
   },
   "valls-spain": {
    "id": "Q825883",
-   "hash": "a2c66000e34ba6b5",
-   "lastmod": "2026-11-17"
+   "hash": "14642c6150d52043",
+   "lastmod": "2026-12-13"
   },
   "van-turkey": {
    "id": "Q83061",
-   "hash": "eda291d22ef1e9d7",
-   "lastmod": "2026-11-17"
+   "hash": "e84cc643fc681ccf",
+   "lastmod": "2026-12-13"
   },
   "vancouver-british-columbia": {
    "id": "Q24639",
-   "hash": "77a9f5fbb6ecb591",
-   "lastmod": "2026-11-30"
+   "hash": "a020cc7e56f285e3",
+   "lastmod": "2026-12-13"
   },
   "vannes-france": {
    "id": "Q6593",
-   "hash": "277614cb9aeaedc0",
-   "lastmod": "2026-11-23"
+   "hash": "0ed8934bc4b2c790",
+   "lastmod": "2026-12-13"
   },
   "varazdin-croatia": {
    "id": "Q5420",
-   "hash": "37365234058f1932",
-   "lastmod": "2026-11-17"
+   "hash": "9e44b6ffed5c73f1",
+   "lastmod": "2026-12-13"
   },
   "varese-italy": {
    "id": "Q6285",
-   "hash": "c9986e4ca82f2c89",
-   "lastmod": "2026-11-23"
+   "hash": "8ae67183661d2546",
+   "lastmod": "2026-12-13"
   },
   "varna-bulgaria": {
    "id": "Q6506",
-   "hash": "7008c4c1415d5990",
-   "lastmod": "2026-11-17"
+   "hash": "94fcb7cbccf988d7",
+   "lastmod": "2026-12-13"
   },
   "vasteras-sweden": {
    "id": "Q25412",
-   "hash": "6e5cba7b2ac5e0ab",
-   "lastmod": "2026-11-30"
+   "hash": "4fc9799c8105b779",
+   "lastmod": "2026-12-13"
   },
   "veii-italy": {
    "id": "Q677935",
-   "hash": "144289775d076ba1",
-   "lastmod": "2026-11-30"
+   "hash": "7f8c244ce0953bae",
+   "lastmod": "2026-12-13"
   },
   "vejle-denmark": {
    "id": "Q27116",
-   "hash": "ad181474ee694bb0",
-   "lastmod": "2026-11-17"
+   "hash": "5b199fc119e6b52e",
+   "lastmod": "2026-12-13"
   },
   "velletri-italy": {
    "id": "Q189236",
-   "hash": "5d6354d66a7ab06f",
-   "lastmod": "2026-11-30"
+   "hash": "bf56d7b20a8f98aa",
+   "lastmod": "2026-12-13"
   },
   "venlo-netherlands": {
    "id": "Q9777",
-   "hash": "37597de28cb0a60c",
-   "lastmod": "2026-11-17"
+   "hash": "72af2169305d62e9",
+   "lastmod": "2026-12-13"
   },
   "veracruz-mexico": {
    "id": "Q173270",
-   "hash": "30a6d7f00b432a16",
-   "lastmod": "2026-11-17"
+   "hash": "1715d1bbfac83441",
+   "lastmod": "2026-12-13"
   },
   "verdun-france": {
    "id": "Q154748",
@@ -5622,33 +5617,38 @@
   },
   "versailles-france": {
    "id": "Q621",
-   "hash": "8c4714166f2105f6",
-   "lastmod": "2026-11-30"
+   "hash": "8996717ed6e10e78",
+   "lastmod": "2026-12-13"
   },
   "vianden-luxembourg": {
    "id": "Q836082",
-   "hash": "1c2e2b8d98e9820b",
-   "lastmod": "2026-11-17"
+   "hash": "3a570b34476b36f8",
+   "lastmod": "2026-12-13"
   },
   "vicksburg-mississippi": {
    "id": "Q493787",
-   "hash": "4ee05585a85b4994",
-   "lastmod": "2026-11-17"
+   "hash": "0094534b2c7f97a2",
+   "lastmod": "2026-12-13"
   },
   "vienna-austria": {
    "id": "Q1741",
-   "hash": "9234f7a75a9b2b26",
-   "lastmod": "2026-11-30"
+   "hash": "3e4689a85a6795a7",
+   "lastmod": "2026-12-13"
+  },
+  "vignola-italy": {
+   "id": "Q100111",
+   "hash": "afb522f87f93b8dd",
+   "lastmod": "2026-12-13"
   },
   "vigo-spain": {
    "id": "Q8745",
-   "hash": "873b4e5ba01b8b56",
-   "lastmod": "2026-11-17"
+   "hash": "2a6ef519071115ed",
+   "lastmod": "2026-12-13"
   },
   "viljandi-estonia": {
    "id": "Q44840",
-   "hash": "2ba6babcb2ea5eed",
-   "lastmod": "2026-11-30"
+   "hash": "9de138285d242e9d",
+   "lastmod": "2026-12-13"
   },
   "villers-bretonneux-france": {
    "id": "Q677163",
@@ -5657,78 +5657,78 @@
   },
   "vilnius-lithuania": {
    "id": "Q216",
-   "hash": "558cd39e0be55484",
-   "lastmod": "2026-11-17"
+   "hash": "cf0ab3124e775723",
+   "lastmod": "2026-12-13"
   },
   "visegrad-bosnia-and-herzegovina": {
    "id": "Q239266",
-   "hash": "b319cb3aeea97cc7",
-   "lastmod": "2026-11-17"
+   "hash": "83a8ce488b59eda2",
+   "lastmod": "2026-12-13"
   },
   "vitebsk-belarus": {
    "id": "Q102217",
-   "hash": "19afb9cb2a89fcb9",
-   "lastmod": "2026-11-17"
+   "hash": "5247dc4452384b3d",
+   "lastmod": "2026-12-13"
   },
   "viterbo-italy": {
    "id": "Q13395",
-   "hash": "5f1e30d0c4ab27a6",
-   "lastmod": "2026-11-30"
+   "hash": "77cfc0787bc14bb6",
+   "lastmod": "2026-12-13"
   },
   "vittorio-veneto-italy": {
    "id": "Q47578",
-   "hash": "c076c1841d3a7a93",
-   "lastmod": "2026-11-17"
+   "hash": "ee9a1a4ba49d1bbe",
+   "lastmod": "2026-12-13"
   },
   "vladikavkaz-russia": {
    "id": "Q5239",
-   "hash": "074ef361e7df9e7f",
-   "lastmod": "2026-11-23"
+   "hash": "1eea83f485dd9400",
+   "lastmod": "2026-12-13"
   },
   "vlotho-germany": {
    "id": "Q53907",
-   "hash": "7cb16e0926071a6f",
-   "lastmod": "2026-11-17"
+   "hash": "a006a785ac045aac",
+   "lastmod": "2026-12-13"
   },
   "volgograd-russia": {
    "id": "Q914",
-   "hash": "e456171123aa29b4",
-   "lastmod": "2026-11-17"
+   "hash": "76f0759e40bddd7e",
+   "lastmod": "2026-12-13"
   },
   "vukovar-croatia": {
    "id": "Q5867",
-   "hash": "a7a77e39c7d9038d",
-   "lastmod": "2026-11-17"
+   "hash": "f0018dc201322981",
+   "lastmod": "2026-12-13"
   },
   "vyborg-russia": {
    "id": "Q14657",
-   "hash": "0754636666919fb3",
-   "lastmod": "2026-11-17"
+   "hash": "88e90b7852fb4828",
+   "lastmod": "2026-12-13"
   },
   "w-rth-france": {
    "id": "Q22762",
-   "hash": "a150cdb5bb3fef7f",
-   "lastmod": "2026-11-17"
+   "hash": "cb961f7dc133b3c8",
+   "lastmod": "2026-12-13"
   },
   "wakefield-england": {
    "id": "Q216638",
-   "hash": "f3206708ad1a05b2",
-   "lastmod": "2026-11-17"
+   "hash": "c3e352b6e29581d9",
+   "lastmod": "2026-12-13"
   },
   "warangal-telangana": {
    "id": "Q25563103",
-   "hash": "f2628056caffb926",
-   "lastmod": "2026-11-17"
+   "hash": "84954b3934e65ad3",
+   "lastmod": "2026-12-13"
   },
   "warrington-england": {
    "id": "Q215733",
-   "hash": "b082753c9fd73d37",
-   "lastmod": "2026-11-30"
+   "hash": "2e4add685cb1eaff",
+   "lastmod": "2026-12-13"
   },
   "warsaw-poland": {
    "id": "Q270",
-   "hash": "af0134a04da907e2",
-   "lastmod": "2026-11-30"
+   "hash": "c502922247f61fc9",
+   "lastmod": "2026-12-13"
   },
   "washington-d-c-district-of-columbia": {
    "id": "Q61",
@@ -5737,8 +5737,8 @@
   },
   "waterford-ireland": {
    "id": "Q183551",
-   "hash": "9a8df92ccd186292",
-   "lastmod": "2026-11-17"
+   "hash": "1a2791f2d6c9fa6b",
+   "lastmod": "2026-12-13"
   },
   "waterloo-belgium": {
    "id": "Q179034",
@@ -5752,178 +5752,178 @@
   },
   "weiterstadt-germany": {
    "id": "Q285140",
-   "hash": "45397ed1c83af894",
-   "lastmod": "2026-11-30"
+   "hash": "28262fd79a5c6290",
+   "lastmod": "2026-12-13"
   },
   "wellington-new-zealand": {
    "id": "Q23661",
-   "hash": "9d73e932384bae07",
-   "lastmod": "2026-11-30"
+   "hash": "b72ac168a77a316c",
+   "lastmod": "2026-12-13"
   },
   "wertingen-germany": {
    "id": "Q502930",
-   "hash": "085e95e3cd0fe959",
-   "lastmod": "2026-11-17"
+   "hash": "b7f1687b73b109a1",
+   "lastmod": "2026-12-13"
   },
   "wexford-ireland": {
    "id": "Q209126",
-   "hash": "0f64ce08fca6e71e",
-   "lastmod": "2026-11-23"
+   "hash": "da9980d09c9f624d",
+   "lastmod": "2026-12-13"
   },
   "white-plains-new-york": {
    "id": "Q462177",
-   "hash": "9932dd19584c257b",
-   "lastmod": "2026-11-30"
+   "hash": "2eaff05cf96b7dca",
+   "lastmod": "2026-12-13"
   },
   "wielun-poland": {
    "id": "Q101530",
-   "hash": "6f8249b50d594c20",
-   "lastmod": "2026-11-17"
+   "hash": "e8424286d8e98531",
+   "lastmod": "2026-12-13"
   },
   "wiesloch-germany": {
    "id": "Q22874",
-   "hash": "ef3a223cb46a7516",
-   "lastmod": "2026-11-30"
+   "hash": "4a86d77cf3ba72ae",
+   "lastmod": "2026-12-13"
   },
   "wigan-england": {
    "id": "Q208143",
-   "hash": "863283841f8f81bd",
-   "lastmod": "2026-11-30"
+   "hash": "e2ebe1bc0c982a0e",
+   "lastmod": "2026-12-13"
   },
   "williamsburg-virginia": {
    "id": "Q492346",
-   "hash": "9ebb6788f44804fb",
-   "lastmod": "2026-11-17"
+   "hash": "13fe47691e378442",
+   "lastmod": "2026-12-13"
   },
   "wilmington-north-carolina": {
    "id": "Q659400",
-   "hash": "11938c965236c86f",
-   "lastmod": "2026-11-17"
+   "hash": "3d14c96e3b3d4283",
+   "lastmod": "2026-12-13"
   },
   "winchester-england": {
    "id": "Q172157",
-   "hash": "244c6c9ca46193fc",
-   "lastmod": "2026-11-30"
+   "hash": "23c40aa824a762d3",
+   "lastmod": "2026-12-13"
   },
   "winchester-virginia": {
    "id": "Q492355",
-   "hash": "28c463561969a26a",
-   "lastmod": "2026-11-17"
+   "hash": "491fe6298ee0a198",
+   "lastmod": "2026-12-13"
   },
   "winterthur-switzerland": {
    "id": "Q9125",
-   "hash": "052d3d31d39315e9",
-   "lastmod": "2026-11-30"
+   "hash": "c94c17eec52d5493",
+   "lastmod": "2026-12-13"
   },
   "wissembourg-france": {
    "id": "Q22636",
-   "hash": "9fb9ccedc3b2b860",
-   "lastmod": "2026-11-17"
+   "hash": "d54a7320ce63834a",
+   "lastmod": "2026-12-13"
   },
   "witten-germany": {
    "id": "Q3764",
-   "hash": "117d69c001802255",
-   "lastmod": "2026-11-23"
+   "hash": "2ab829fe39c3a64f",
+   "lastmod": "2026-12-13"
   },
   "woerden-netherlands": {
    "id": "Q5128",
-   "hash": "58c1b4007cff1594",
-   "lastmod": "2026-11-17"
+   "hash": "80d80e8466675329",
+   "lastmod": "2026-12-13"
   },
   "wolgast-germany": {
    "id": "Q492543",
-   "hash": "fc3c451775d8f612",
-   "lastmod": "2026-11-17"
+   "hash": "fa146a7997d5ac19",
+   "lastmod": "2026-12-13"
   },
   "wolverhampton-england": {
    "id": "Q126269",
-   "hash": "9a6dea432f72ec3f",
-   "lastmod": "2026-11-30"
+   "hash": "968a494f2697847b",
+   "lastmod": "2026-12-13"
   },
   "worcester-england": {
    "id": "Q1646181",
-   "hash": "8803f4cd4dcbcefc",
-   "lastmod": "2026-11-23"
+   "hash": "68ad1732d68f64ba",
+   "lastmod": "2026-12-13"
   },
   "worms-germany": {
    "id": "Q3852",
-   "hash": "a99638319c698b00",
-   "lastmod": "2026-11-17"
+   "hash": "4749ccb6e7781fd3",
+   "lastmod": "2026-12-13"
   },
   "wroc-aw-poland": {
    "id": "Q1799",
-   "hash": "39a3bda27430b448",
-   "lastmod": "2026-11-17"
+   "hash": "3c069cedb90ecfca",
+   "lastmod": "2026-12-13"
   },
   "wuhan-people-s-republic-of-china": {
    "id": "Q11746",
-   "hash": "f67aa7ea0dce103a",
-   "lastmod": "2026-11-17"
+   "hash": "3f06ed85623a8386",
+   "lastmod": "2026-12-13"
   },
   "wurzburg-germany": {
    "id": "Q2999",
-   "hash": "99511d80789baf30",
-   "lastmod": "2026-11-30"
+   "hash": "8a1daf577a46a8ac",
+   "lastmod": "2026-12-13"
   },
   "xanten-germany": {
    "id": "Q162890",
-   "hash": "eb74ae569cde44c7",
-   "lastmod": "2026-11-30"
+   "hash": "a7baefb0113e3f6c",
+   "lastmod": "2026-12-13"
   },
   "xativa-spain": {
    "id": "Q738013",
-   "hash": "5eb56a6dc99dee74",
-   "lastmod": "2026-11-30"
+   "hash": "09158a9b99f67508",
+   "lastmod": "2026-12-13"
   },
   "xiamen-people-s-republic-of-china": {
    "id": "Q68744",
-   "hash": "cbab5d2e87928717",
-   "lastmod": "2026-11-17"
+   "hash": "a2eed2f693c62a95",
+   "lastmod": "2026-12-13"
   },
   "xiangyang-people-s-republic-of-china": {
    "id": "Q71284",
-   "hash": "1b2975a83f13d545",
-   "lastmod": "2026-11-17"
+   "hash": "e33d9fd43765b4be",
+   "lastmod": "2026-12-13"
   },
   "y-france": {
    "id": "Q240431",
-   "hash": "9dbeed25b75d4b2c",
-   "lastmod": "2026-11-17"
+   "hash": "18814e53019289db",
+   "lastmod": "2026-12-13"
   },
   "yangon-myanmar": {
    "id": "Q37995",
-   "hash": "65831bcd2423bd0c",
-   "lastmod": "2026-11-17"
+   "hash": "cada596e80c49769",
+   "lastmod": "2026-12-13"
   },
   "yerevan-armenia": {
    "id": "Q1953",
-   "hash": "6ca653a179f9c80d",
-   "lastmod": "2026-11-30"
+   "hash": "9eb252fddded1e94",
+   "lastmod": "2026-12-13"
   },
   "yogyakarta-indonesia": {
    "id": "Q7568",
-   "hash": "c7d11345b0174ee5",
-   "lastmod": "2026-11-23"
+   "hash": "96e5df2a7ba890f1",
+   "lastmod": "2026-12-13"
   },
   "yokohama-japan": {
    "id": "Q38283",
-   "hash": "639412a6523821f5",
-   "lastmod": "2026-11-30"
+   "hash": "c2480ae615063272",
+   "lastmod": "2026-12-13"
   },
   "yokosuka-japan": {
    "id": "Q200578",
-   "hash": "28dba34e8e08aad9",
-   "lastmod": "2026-11-30"
+   "hash": "d8e9a0130aea79cf",
+   "lastmod": "2026-12-13"
   },
   "york-england": {
    "id": "Q42462",
-   "hash": "6447d628c5f0ba62",
-   "lastmod": "2026-11-30"
+   "hash": "f9018a5a5216be8a",
+   "lastmod": "2026-12-13"
   },
   "yorktown-virginia": {
    "id": "Q938699",
-   "hash": "bec51c9ffefee1dd",
-   "lastmod": "2026-11-17"
+   "hash": "24a93a0d1f899faa",
+   "lastmod": "2026-12-13"
   },
   "ypres-belgium": {
    "id": "Q102728",
@@ -5932,78 +5932,78 @@
   },
   "zaanstad-netherlands": {
    "id": "Q9978",
-   "hash": "2c75b3148ac7846d",
-   "lastmod": "2026-11-17"
+   "hash": "6122d2734e8b9e96",
+   "lastmod": "2026-12-13"
   },
   "zadar-croatia": {
    "id": "Q3370",
-   "hash": "b63c22857d90cb78",
-   "lastmod": "2026-11-17"
+   "hash": "d912d59a64a93297",
+   "lastmod": "2026-12-13"
   },
   "zagreb-croatia": {
    "id": "Q1435",
-   "hash": "98110bded0e1fd5f",
-   "lastmod": "2026-11-30"
+   "hash": "c6f766843fb55484",
+   "lastmod": "2026-12-13"
   },
   "zaltbommel-netherlands": {
    "id": "Q1532373",
-   "hash": "b27c7c0f877aa1e8",
-   "lastmod": "2026-11-17"
+   "hash": "090cdcdbd1893fba",
+   "lastmod": "2026-12-13"
   },
   "zamosc-poland": {
    "id": "Q145972",
-   "hash": "011d4755e370b6cd",
-   "lastmod": "2026-11-17"
+   "hash": "7972a503b7ac5c37",
+   "lastmod": "2026-12-13"
   },
   "zaragoza-spain": {
    "id": "Q10305",
-   "hash": "4bce61a4d71adf08",
-   "lastmod": "2026-11-30"
+   "hash": "3e7520764ace1a4b",
+   "lastmod": "2026-12-13"
   },
   "zarautz-spain": {
    "id": "Q147774",
-   "hash": "a6cb2bd381006f42",
-   "lastmod": "2026-11-30"
+   "hash": "e7ac2220855aebaf",
+   "lastmod": "2026-12-13"
   },
   "zenica-bosnia-and-herzegovina": {
    "id": "Q184046",
-   "hash": "9fe637f846c3c5f8",
-   "lastmod": "2026-11-30"
+   "hash": "e5389f5ba47e9f25",
+   "lastmod": "2026-12-13"
   },
   "znojmo-czech-republic": {
    "id": "Q214956",
-   "hash": "497024e2e5d9838a",
-   "lastmod": "2026-11-17"
+   "hash": "c247002aab0bbb1d",
+   "lastmod": "2026-12-13"
   },
   "zolochiv-ukraine": {
    "id": "Q623594",
-   "hash": "e340746d45b97859",
-   "lastmod": "2026-11-17"
+   "hash": "018eaa37a099aa45",
+   "lastmod": "2026-12-13"
   },
   "zug-switzerland": {
    "id": "Q68144",
-   "hash": "4af8b99dd9134aeb",
-   "lastmod": "2026-11-30"
+   "hash": "df1b0cfeeacc944d",
+   "lastmod": "2026-12-13"
   },
   "zurich-switzerland": {
    "id": "Q72",
-   "hash": "0df314c2e0adfd71",
-   "lastmod": "2026-11-30"
+   "hash": "4124cef1292ddf4f",
+   "lastmod": "2026-12-13"
   },
   "zusmarshausen-germany": {
    "id": "Q230860",
-   "hash": "f81841b4d51a3454",
-   "lastmod": "2026-11-17"
+   "hash": "27d503f4942ca88d",
+   "lastmod": "2026-12-13"
   },
   "zutphen-netherlands": {
    "id": "Q109535",
-   "hash": "3dc35a42a5bc08a5",
-   "lastmod": "2026-11-30"
+   "hash": "31a82864b7f6535c",
+   "lastmod": "2026-12-13"
   },
   "zvornik-bosnia-and-herzegovina": {
    "id": "Q231517",
-   "hash": "e657ce9510b63c78",
-   "lastmod": "2026-11-17"
+   "hash": "3a8dfcab59393b1b",
+   "lastmod": "2026-12-13"
   }
  },
  "redirects": {
@@ -6033,7 +6033,6 @@
   "aire-sur-la-lys-france": "/?lat=50.6386&lon=2.3967&label=Aire-sur-la-Lys%2C%20France&r=25",
   "alfonsine-italy": "/?lat=44.5061&lon=12.0411&label=Alfonsine%2C%20Italy&r=25",
   "allemant-france": "/?lat=49.4611&lon=3.4536&label=Allemant%2C%20France&r=25",
-  "almeria-spain": "/?lat=36.8417&lon=-2.4639&label=Almer%C3%ADa%2C%20Spain&r=25",
   "antony-france": "/?lat=48.7533&lon=2.2967&label=Antony%2C%20France&r=25",
   "anzola-dell-emilia-italy": "/?lat=44.5472&lon=11.1956&label=Anzola%20dell&#39;Emilia%2C%20Italy&r=25",
   "arenzano-italy": "/?lat=44.4035&lon=8.6827&label=Arenzano%2C%20Italy&r=25",
@@ -6058,11 +6057,11 @@
   "bichancourt-france": "/?lat=49.5794&lon=3.2147&label=Bichancourt%2C%20France&r=25",
   "bohain-en-vermandois-france": "/?lat=49.9864&lon=3.4547&label=Bohain-en-Vermandois%2C%20France&r=25",
   "bossolasco-italy": "/?lat=44.5333&lon=8.05&label=Bossolasco%2C%20Italy&r=25",
+  "boulogne-sur-mer-france": "/?lat=50.7256&lon=1.6139&label=Boulogne-sur-Mer%2C%20France&r=25",
   "bretteville-sur-laize-france": "/?lat=49.045&lon=-0.325&label=Bretteville-sur-Laize%2C%20France&r=25",
   "bruay-la-buissiere-france": "/?lat=50.4811&lon=2.5478&label=Bruay-la-Buissi%C3%A8re%2C%20France&r=25",
   "bruchsal-germany": "/?lat=49.1333&lon=8.6&label=Bruchsal%2C%20Germany&r=25",
   "brunoy-france": "/?lat=48.6981&lon=2.5033&label=Brunoy%2C%20France&r=25",
-  "bucha-ukraine": "/?lat=50.5486&lon=30.2208&label=Bucha%2C%20Ukraine&r=25",
   "busalla-italy": "/?lat=44.571&lon=8.9453&label=Busalla%2C%20Italy&r=25",
   "cabourg-france": "/?lat=49.2883&lon=-0.1164&label=Cabourg%2C%20France&r=25",
   "caesarea-maritima-israel": "/?lat=32.5011&lon=34.8923&label=Caesarea%20Maritima%2C%20Israel&r=25",
@@ -6119,10 +6118,12 @@
   "guebwiller-france": "/?lat=47.9075&lon=7.2103&label=Guebwiller%2C%20France&r=25",
   "hagerstown-maryland": "/?lat=39.6428&lon=-77.72&label=Hagerstown%2C%20Maryland&r=25",
   "harrogate-england": "/?lat=53.9919&lon=-1.5378&label=Harrogate%2C%20England&r=25",
+  "hel-poland": "/?lat=54.6167&lon=18.7833&label=Hel%2C%20Poland&r=25",
   "hirakata-japan": "/?lat=34.8144&lon=135.6506&label=Hirakata%2C%20Japan&r=25",
   "ichinomiya-japan": "/?lat=35.3039&lon=136.8031&label=Ichinomiya%2C%20Japan&r=25",
   "inuyama-japan": "/?lat=35.3786&lon=136.9445&label=Inuyama%2C%20Japan&r=25",
   "ioannina-greece": "/?lat=39.6636&lon=20.8522&label=Ioannina%2C%20Greece&r=25",
+  "irpin-ukraine": "/?lat=50.5167&lon=30.25&label=Irpin%2C%20Ukraine&r=25",
   "isola-della-scala-italy": "/?lat=45.2692&lon=11.0107&label=Isola%20della%20Scala%2C%20Italy&r=25",
   "jounieh-lebanon": "/?lat=33.9697&lon=35.6156&label=Jounieh%2C%20Lebanon&r=25",
   "kasugai-japan": "/?lat=35.2475&lon=136.9722&label=Kasugai%2C%20Japan&r=25",
@@ -6133,11 +6134,13 @@
   "krzeszowice-poland": "/?lat=50.1333&lon=19.6333&label=Krzeszowice%2C%20Poland&r=25",
   "la-guaira-venezuela": "/?lat=10.6&lon=-66.9331&label=La%20Guaira%2C%20Venezuela&r=25",
   "la-louviere-belgium": "/?lat=50.4778&lon=4.1881&label=La%20Louvi%C3%A8re%2C%20Belgium&r=25",
+  "landau-in-der-pfalz-germany": "/?lat=49.1994&lon=8.1231&label=Landau%20in%20der%20Pfalz%2C%20Germany&r=25",
   "lauingen-germany": "/?lat=48.5667&lon=10.4333&label=Lauingen%2C%20Germany&r=25",
   "les-ulis-france": "/?lat=48.6822&lon=2.1675&label=Les%20Ulis%2C%20France&r=25",
   "lokeren-belgium": "/?lat=51.1&lon=3.9833&label=Lokeren%2C%20Belgium&r=25",
   "lorsch-germany": "/?lat=49.6539&lon=8.5675&label=Lorsch%2C%20Germany&r=25",
   "lugo-italy": "/?lat=44.4167&lon=11.9167&label=Lugo%2C%20Italy&r=25",
+  "malmedy-belgium": "/?lat=50.4239&lon=6.0258&label=Malmedy%2C%20Belgium&r=25",
   "marano-ticino-italy": "/?lat=45.6333&lon=8.6333&label=Marano%20Ticino%2C%20Italy&r=25",
   "marcaria-italy": "/?lat=45.1167&lon=10.5333&label=Marcaria%2C%20Italy&r=25",
   "matsudo-japan": "/?lat=35.7876&lon=139.9032&label=Matsudo%2C%20Japan&r=25",
@@ -6158,6 +6161,9 @@
   "oslo-norway": "/?lat=59.9133&lon=10.7389&label=Oslo%2C%20Norway&r=25",
   "ostiano-italy": "/?lat=45.2167&lon=10.25&label=Ostiano%2C%20Italy&r=25",
   "ostiglia-italy": "/?lat=45.0704&lon=11.1364&label=Ostiglia%2C%20Italy&r=25",
+  "otsu-japan": "/?lat=35.0178&lon=135.8548&label=Otsu%2C%20Japan&r=25",
+  "owicz-poland": "/?lat=52.1&lon=19.9333&label=%C5%81owicz%2C%20Poland&r=25",
+  "palma-spain": "/?lat=39.5667&lon=2.6497&label=Palma%2C%20Spain&r=25",
   "paullo-italy": "/?lat=45.4167&lon=9.4&label=Paullo%2C%20Italy&r=25",
   "piana-degli-albanesi-italy": "/?lat=38&lon=13.2833&label=Piana%20degli%20Albanesi%2C%20Italy&r=25",
   "poirino-italy": "/?lat=44.9208&lon=7.8469&label=Poirino%2C%20Italy&r=25",
@@ -6201,7 +6207,6 @@
   "verviers-belgium": "/?lat=50.5833&lon=5.85&label=Verviers%2C%20Belgium&r=25",
   "vicolungo-italy": "/?lat=45.4833&lon=8.4667&label=Vicolungo%2C%20Italy&r=25",
   "viersen-germany": "/?lat=51.2556&lon=6.3917&label=Viersen%2C%20Germany&r=25",
-  "vignola-italy": "/?lat=44.4808&lon=11.0022&label=Vignola%2C%20Italy&r=25",
   "viladecans-spain": "/?lat=41.3158&lon=2.0194&label=Viladecans%2C%20Spain&r=25",
   "villafranca-di-verona-italy": "/?lat=45.35&lon=10.85&label=Villafranca%20di%20Verona%2C%20Italy&r=25",
   "villers-bocage-france": "/?lat=49.0789&lon=-0.6564&label=Villers-Bocage%2C%20France&r=25",
