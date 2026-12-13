@@ -27,6 +27,7 @@
 import { writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
+import { sleep, retrier } from "./qlever.mjs";
 
 const OUT_DIR = "data/places";
 const ENDPOINT = "https://qlever.dev/api/wikidata";
@@ -57,7 +58,6 @@ const PLACES = `{
       BIND("lake" AS ?kind)
     }`;
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Same RFC 4180 parser as build-figure-tiles.mjs (indexOf-based, so it
 // copes with a few hundred thousand rows).
@@ -110,16 +110,18 @@ function parseCsv(text) {
 }
 
 async function query(name, body) {
-  for (let attempt = 1; ; attempt++) {
+  const wait = retrier(name);
+  for (;;) {
     const started = Date.now();
-    let problem;
+    let problem, text, retryAfter;
     try {
       const res = await fetch(ENDPOINT, {
         method: "POST",
         headers: { "User-Agent": USER_AGENT, Accept: "text/csv", "Content-Type": "application/x-www-form-urlencoded" },
         body: "query=" + encodeURIComponent(PREFIXES + body),
       });
-      const text = await res.text();
+      text = await res.text();
+      retryAfter = res.headers.get("retry-after");
       if (res.ok) {
         const rows = parseCsv(text);
         console.log(`${name}: ${rows.length} rows in ${((Date.now() - started) / 1000).toFixed(1)}s`);
@@ -131,10 +133,8 @@ async function query(name, body) {
       if (err.message.includes("failed (")) throw err;
       problem = err.message;
     }
-    if (attempt >= 6) throw new Error(`${name} kept failing: ${problem}`);
-    const wait = 15000 * attempt;
-    console.warn(`  ${name}: ${problem}, retrying in ${wait / 1000}s`);
-    await sleep(wait);
+    // See scripts/qlever.mjs: as long as QLever asks, up to an hour.
+    await wait(problem, text, retryAfter);
   }
 }
 

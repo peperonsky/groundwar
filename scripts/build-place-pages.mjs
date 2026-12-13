@@ -33,9 +33,17 @@
 // (Paris wins over La Défense, Arras over the villages around it). The
 // MAX_PAGES best-known survivors become pages: people search for places
 // they've heard of, so fame (Wikipedia language editions) decides, not just
-// how dense the fighting was around some small village. Thin pages are what
-// search engines penalise, so the bar is deliberately high: raise MAX_PAGES
-// once Search Console shows these being indexed and ranking.
+// how dense the fighting was around some small village.
+//
+// Only the strongest LISTED_PAGES of them are offered to search engines:
+// every page with a hand-written article (content/articles), then the ones
+// with the most battles and events within RADIUS_KM. The rest carry
+// "noindex, follow" and stay out of sitemap.xml; they're still on the site,
+// in /places/ and linked from nearby pages, for visitors. A month after
+// launch Google had crawled most of the 1,200 and dropped nearly all of
+// them as thin ("Crawled - currently not indexed"), and it judges a whole
+// site partly by its weakest pages, so the site shows it its best ones.
+// Writing an article for a town's page puts that page on the list.
 //
 // The lists come from data the site already has (data/incidents,
 // data/figures), so the pages always agree with the interactive map. On top
@@ -46,6 +54,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
+import { sleep, retrier } from "./qlever.mjs";
 
 const SITE = "https://groundwar.app";
 const OUT_DIR = "places";
@@ -72,7 +81,6 @@ const SHOW_ADMIN1 = new Set(["United States", "Canada", "Australia", "India", "B
 
 // --- data loading -----------------------------------------------------
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function parseCsv(text) {
   const rows = [];
@@ -128,15 +136,17 @@ PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
 `;
 
 async function query(name, body) {
-  for (let attempt = 1; ; attempt++) {
-    let problem;
+  const wait = retrier(name);
+  for (;;) {
+    let problem, text, retryAfter;
     try {
       const res = await fetch(ENDPOINT, {
         method: "POST",
         headers: { "User-Agent": USER_AGENT, Accept: "text/csv", "Content-Type": "application/x-www-form-urlencoded" },
         body: "query=" + encodeURIComponent(PREFIXES + body),
       });
-      const text = await res.text();
+      text = await res.text();
+      retryAfter = res.headers.get("retry-after");
       if (res.ok && !text.startsWith("{")) {
         const rows = parseCsv(text);
         console.log(`${name}: ${rows.length} rows`);
@@ -148,9 +158,8 @@ async function query(name, body) {
       if (err.message.includes("failed (")) throw err;
       problem = err.message;
     }
-    if (attempt >= 6) throw new Error(`${name} kept failing: ${problem}`);
-    console.warn(`  ${name}: ${problem}, retrying in ${15 * attempt}s`);
-    await sleep(15000 * attempt);
+    // See scripts/qlever.mjs: as long as QLever asks, up to an hour.
+    await wait(problem, text, retryAfter);
   }
 }
 
@@ -621,7 +630,7 @@ const ON_THIS_DAY_SECTION = `  <section class="otd" data-on-this-day hidden>
     <ul class="items people" data-otd-born hidden></ul>
   </section>`;
 const longDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-function page({ title, description, canonical, body, jsonLd, scripts = "" }) {
+function page({ title, description, canonical, body, jsonLd, scripts = "", noindex = false }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -629,7 +638,7 @@ function page({ title, description, canonical, body, jsonLd, scripts = "" }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${esc(canonical)}">
+${noindex ? `<meta name="robots" content="noindex, follow">\n` : ""}<link rel="canonical" href="${esc(canonical)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Groundwar">
 <meta property="og:title" content="${esc(title)}">
@@ -785,7 +794,7 @@ ${article ? `  <article class="essay">\n    ${article}\n  </article>\n` : ""}${
     about: { "@type": "Place", name: display, geo: { "@type": "GeoCoordinates", latitude: pl.lat, longitude: pl.lon } },
     isPartOf: { "@type": "WebSite", name: "Groundwar", url: `${SITE}/` },
   };
-  return page({ title, description, canonical, body, jsonLd });
+  return page({ title, description, canonical, body, jsonLd, noindex: !listed.has(c) });
 }
 
 function indexPage() {
@@ -936,6 +945,19 @@ for (const day of DAYS) {
 }
 for (const f of readdirSync(OTD_DIR)) if (!DAYS.includes(f.replace(/\.json$/, ""))) unlinkSync(join(OTD_DIR, f));
 
+// --- which pages search engines are offered -------------------------------
+
+const LISTED_PAGES = 150;
+const hasArticle = (c) => existsSync(join(ARTICLES_DIR, `${c.slug}.html`));
+const withArticles = chosen.filter(hasArticle);
+const listed = new Set([
+  ...withArticles,
+  ...chosen
+    .filter((c) => !hasArticle(c))
+    .sort((a, b) => b.inc.length - a.inc.length || b.pl.s - a.pl.s || a.slug.localeCompare(b.slug))
+    .slice(0, Math.max(0, LISTED_PAGES - withArticles.length)),
+]);
+
 // --- writing -----------------------------------------------------------
 
 mkdirSync(OUT_DIR, { recursive: true });
@@ -1039,7 +1061,7 @@ const urls = [
   { loc: `${SITE}/`, lastmod: lastmodOf(`${SITE}/`, today), freq: "weekly", prio: "1.0" },
   { loc: `${SITE}/places/`, lastmod: manifest[""].lastmod, freq: "weekly", prio: "0.8" },
   ...chosen
-    .slice()
+    .filter((c) => listed.has(c))
     .sort((a, b) => a.slug.localeCompare(b.slug))
     .map((c) => ({ loc: `${SITE}/places/${c.slug}`, lastmod: manifest[c.slug].lastmod, freq: "monthly", prio: "0.6" })),
   { loc: `${SITE}/about`, lastmod: lastmodOf(`${SITE}/about`, today), freq: "monthly", prio: "0.5" },
@@ -1098,5 +1120,7 @@ console.log(
   `\n${scored.length} places qualify (${scored.filter((c) => c.battlefield).length} with a battle named after them, ` +
     `${chosen.filter((c) => c.battlefield).length} of those got pages); wrote ${chosen.length} pages ` +
     `(${counts[0]}–${counts[counts.length - 1]} battles/events each, median ${counts[counts.length >> 1]}; ` +
-    `${chosen[chosen.length - 1].pl.s}+ Wikipedia languages) and sitemap.xml with ${urls.length} URLs`
+    `${chosen[chosen.length - 1].pl.s}+ Wikipedia languages); ${listed.size} offered to search engines ` +
+    `(${withArticles.length} with articles, the rest ${Math.min(...[...listed].filter((c) => !hasArticle(c)).map((c) => c.inc.length))}+ battles/events), ` +
+    `the others noindex; sitemap.xml with ${urls.length} URLs`
 );

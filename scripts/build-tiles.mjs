@@ -22,6 +22,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
+import { sleep, retrier } from "./qlever.mjs";
 
 const CELL_DEG = 5;
 const OUT_DIR = "data/incidents";
@@ -72,20 +73,25 @@ const LOSS_EVENT_TYPES = readTypeList(appJs, "LOSS_EVENT_TYPES");
 // rate-limits bursts of requests, not the size of an answer.
 const BATCH = 8;
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
 async function sparql(query) {
-  for (let attempt = 1; ; attempt++) {
-    const res = await fetch(ENDPOINT, {
-      method: "POST",
-      headers: {
-        "User-Agent": USER_AGENT,
-        Accept: "application/sparql-results+json",
-        "Content-Type": "application/x-www-form-urlencoded",
-      },
-      body: "query=" + encodeURIComponent(PREFIXES + query),
-    });
-    const text = await res.text();
+  const wait = retrier("Wikidata query");
+  for (;;) {
+    let res, text;
+    try {
+      res = await fetch(ENDPOINT, {
+        method: "POST",
+        headers: {
+          "User-Agent": USER_AGENT,
+          Accept: "application/sparql-results+json",
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: "query=" + encodeURIComponent(PREFIXES + query),
+      });
+      text = await res.text();
+    } catch (err) {
+      await wait(err.message); // network trouble: worth another try
+      continue;
+    }
     let problem;
     if (res.ok) {
       // A 200 can still arrive cut off mid-stream (the endpoint has
@@ -101,12 +107,8 @@ async function sparql(query) {
     } else {
       problem = String(res.status);
     }
-    // Up to about four minutes in all: the endpoint's rate limit can take
-    // a while to clear, and its Retry-After (often 5s) is too eager for it.
-    if (attempt >= 6) throw new Error(`Wikidata query kept failing: ${problem}`);
-    const wait = Math.max(Number(res.headers.get("retry-after")) * 1000 || 0, 15000 * attempt);
-    console.warn(`  ${problem}, retrying in ${wait / 1000}s`);
-    await sleep(wait);
+    // See scripts/qlever.mjs: as long as QLever asks, up to an hour.
+    await wait(problem, text, res.headers.get("retry-after"));
   }
 }
 
